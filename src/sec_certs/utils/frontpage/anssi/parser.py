@@ -4,6 +4,7 @@ import re
 from typing import Any
 
 from sec_certs import constants
+from sec_certs.utils.frontpage.anssi.table import table_fields_structured, table_fields_text
 from sec_certs.utils.frontpage.base import (
     FrontpageParser,
     _clean_blocks,
@@ -209,16 +210,21 @@ def _signer(lines: list[str]) -> str | None:
 
 
 class AnssiFrontpageParser(FrontpageParser):
+    """Page one gives the id, product, date and signer; the summary table on pages 3-6 gives the rest."""
+
     certification_body = "ANSSI"
     scheme = "FR"
 
     def parse_structured(self, document: dict[str, Any]) -> dict[str, Any]:
         """Parse page one of a Docling document."""
-        return self._parse(_clean_blocks(_page_one_blocks(document)))
+        return {**self._parse(_clean_blocks(_page_one_blocks(document))), **table_fields_structured(document)}
 
     def parse_text(self, text: str, text_with_newlines: str) -> dict[str, Any]:
         """Parse page one of a pdftotext rendering."""
-        return self._parse(_clean_blocks(_page_one_lines(text_with_newlines)))
+        return {
+            **self._parse(_clean_blocks(_page_one_lines(text_with_newlines))),
+            **table_fields_text(text_with_newlines),
+        }
 
     def _parse(self, blocks: list[str]) -> dict[str, Any]:
         """Extract the ids, product, date and signer from the blocks of page one."""
