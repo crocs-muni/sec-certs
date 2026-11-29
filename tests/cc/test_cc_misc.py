@@ -25,6 +25,11 @@ def test_canonicalize_fr(n):
     assert canonicalize_n(n, "ANSSI-CC 2001/02-R01", "FR") == "ANSSI-CC-2001/02-R01"
     assert canonicalize_n(n, "ANSSI-CC 2001_02-M01", "FR") == "ANSSI-CC-2001/02-M01"
     assert canonicalize_n(n, "ANSSI-CC-PP-2013/58", "FR") == "ANSSI-CC-PP-2013/58"
+    assert canonicalize_n(n, "Certification report 2003/12", "FR") == "ANSSI-CC-2003/12"
+    assert canonicalize_n(n, "DCSSI-2004/35-M01", "FR") == "ANSSI-CC-2004/35-M01"
+    assert canonicalize_n(n, "ANSSI-CC-2021/20v2-M01", "FR") == "ANSSI-CC-2021/20v2-M01"
+    assert canonicalize_n(n, "ANSSI-CC-2017/42v2-S01", "FR") == "ANSSI-CC-2017/42v2-S01"
+    assert canonicalize_n(n, "DCSSI-2004/35v2-M01", "FR") == "ANSSI-CC-2004/35v2-M01"
 
 
 @pytest.mark.parametrize("n", [1, 2])
