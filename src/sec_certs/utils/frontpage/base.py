@@ -5,7 +5,8 @@ A report reaches a parser in the rendering of the configured PDF converter: the 
 document, in which page one is a list of text blocks, or the pdftotext output, in which page one is
 the text before the first form feed. A parser implements both `parse_structured` and `parse_text`;
 `parse` picks the one that matches `config.pdf_converter`. The Markdown that Docling writes to the
-text file has no page breaks, so it is never parsed as text.
+text file has no page breaks, so it is never parsed as text. A parser reads a later page only when the
+scheme's summary lives there (ANSSI's table), through `_page_lines` and `docling_layout.positioned_blocks`.
 """
 
 from __future__ import annotations
@@ -78,10 +79,17 @@ def _page_one_blocks(document: dict[str, Any]) -> list[str]:
     return [block["text"] for block in document.get("texts", []) if _is_page_one_content(block)]
 
 
+def _page_lines(text_with_newlines: str, page_no: int) -> list[str]:
+    """The non-blank lines of page `page_no` (1-based) of a pdftotext rendering, empty past its last page."""
+    pages = text_with_newlines.split("\f")
+    if not 1 <= page_no <= len(pages):
+        return []
+    return [line.strip() for line in pages[page_no - 1].splitlines() if line.strip()]
+
+
 def _page_one_lines(text_with_newlines: str) -> list[str]:
     """Split page one into one block per non-blank line, mirroring one Docling text block each."""
-    page_one = text_with_newlines.split("\f")[0]
-    return [line.strip() for line in page_one.splitlines() if line.strip()]
+    return _page_lines(text_with_newlines, 1)
 
 
 class FrontpageParser(ABC):
