@@ -4,14 +4,13 @@ import logging
 import os
 import re
 from collections import Counter
-from enum import Enum
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, no_type_check
 
 import numpy as np
 
 from sec_certs import constants
-from sec_certs.cert_rules import REGEXEC_SEP, cc_rules
+from sec_certs.cert_rules import cc_rules
 from sec_certs.constants import FILE_ERRORS_STRATEGY, LINE_SEPARATOR, MAX_ALLOWED_MATCH_LENGTH
 from sec_certs.utils.strings import normalize_whitespace
 
@@ -19,262 +18,6 @@ if TYPE_CHECKING:
     from sec_certs.document.base import DocumentView
 
 logger = logging.getLogger(__name__)
-
-
-@no_type_check
-def search_only_headers_anssi(filepath: Path):  # type: ignore # noqa: C901
-    # TODO: Please, refactor me. I reallyyyyyyyyyyyyy need it!!!!!!
-    class HEADER_TYPE(Enum):
-        HEADER_FULL = 1
-        HEADER_MISSING_CERT_ITEM_VERSION = 2
-        HEADER_MISSING_PROTECTION_PROFILES = 3
-        HEADER_DUPLICITIES = 4
-
-    rules_certificate_preface = [
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.*)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.*)Conformité à un profil de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeurs(.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)()Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeur (.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom des produits(.+)Référence/version des produits(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeur\\(s\\)(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom des produits(.+)Référence/version des produits(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeur (.+)Centre d'évaluation(.+)Accords de reconnaissance",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité aux profils de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeur\\(s\\)(.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité à un profil de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeur\\(s\\)(.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité à un profil de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeur (.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité à des profils de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeurs(.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité aux profils de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeurs(.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit \\(référence/version\\)(.+)Nom de la TOE \\(référence/version\\)(.+)Conformité à un profil de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeurs(.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité aux profil de protection(.+)Critères d’évaluation et version(.+)Niveau d’évaluation(.+)Développeur\\(s\\)(.+)Centre d’évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeur\\(s\\)(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit \\(référence/version\\)(.+)Nom de la TOE \\(référence/version\\)(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence du produit(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Conformité aux profils de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence/version du produit(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeurs(.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence/version du produit(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeur\\(s\\)(.+)dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence/version du produit(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeur (.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence/version du produit(.+)ConformitÃ© Ã  des profils de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeurs(.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit \\(rÃ©fÃ©rence/version\\)(.+)Nom de la TOE \\(rÃ©fÃ©rence/version\\)(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeurs(.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification Report(.+)Nom du produit(.+)Référence/version du produit(.*)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence/version du produit(.+)ConformitÃ© aux profisl de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeurs(.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence/version du produit(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeur (.+)Centres dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)Version du produit(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeur (.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence/version du produit(.+)ConformitÃ© aux profils de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeur\\(s\\)(.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)Versions du produit(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeur (.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "RÃ©fÃ©rence du rapport de certification(.+)Nom du produit(.+)RÃ©fÃ©rence du produit(.+)ConformitÃ© Ã  un profil de protection(.+)CritÃ¨res dâ€™Ã©valuation et version(.+)Niveau dâ€™Ã©valuation(.+)DÃ©veloppeurs(.+)Centre dâ€™Ã©valuation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification report reference(.+)Product name(.+)Product reference(.+)Protection profile conformity(.+)Evaluation criteria and version(.+)Evaluation level(.+)Developer (.+)Evaluation facility(.+)Recognition arrangements",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification report reference(.+)Product name(.+)Product reference(.+)Protection profile conformity(.+)Evaluation criteria and version(.+)Evaluation level(.+)Developer (.+)Evaluation facility(.+)Mutual Recognition Agreements",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification report reference(.+)Product name(.+)Product reference(.+)Protection profile conformity(.+)Evaluation criteria and version(.+)Evaluation level(.+)Developers(.+)Evaluation facility(.+)Recognition arrangements",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification report reference(.+)Product name(.+)Product reference(.+)Protection profile conformity(.+)Evaluation criteria and version(.+)Evaluation level(.+)Developer\\(s\\)(.+)Evaluation facility(.+)Recognition arrangements",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification report reference(.+)Products names(.+)Products references(.+)protection profile conformity(.+)Evaluation criteria and version(.+)Evaluation level(.+)Developers(.+)Evaluation facility(.+)Recognition arrangements",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification report reference(.+)Product name \\(reference / version\\)(.+)TOE name \\(reference / version\\)(.+)Protection profile conformity(.+)Evaluation criteria and version(.+)Evaluation level(.+)Developers(.+)Evaluation facility(.+)Recognition arrangements",
-        ),
-        (
-            HEADER_TYPE.HEADER_FULL,
-            "Certification report reference(.+)TOE name(.+)Product's reference/ version(.+)TOE's reference/ version(.+)Conformité à un profil de protection(.+)Evaluation criteria and version(.+)Evaluation level(.+)Developer (.+)Evaluation facility(.+)Recognition arrangements",
-        ),
-        # corrupted text (duplicities)
-        (
-            HEADER_TYPE.HEADER_DUPLICITIES,
-            "RÃ©fÃ©rencce du rapport de d certification n(.+)Nom du p produit(.+)RÃ©fÃ©rencce/version du produit(.+)ConformiitÃ© Ã  un profil de d protection(.+)CritÃ¨res d dâ€™Ã©valuation ett version(.+)Niveau dâ€™â€™Ã©valuation(.+)DÃ©velopp peurs(.+)Centre dâ€™â€™Ã©valuation(.+)Accords d de reconnaisssance applicab bles",
-        ),
-        # rules without product version
-        (
-            HEADER_TYPE.HEADER_MISSING_CERT_ITEM_VERSION,
-            "Référence du rapport de certification(.+)Nom et version du produit(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_MISSING_CERT_ITEM_VERSION,
-            "Référence du rapport de certification(.+)Nom et version du produit(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeur (.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        (
-            HEADER_TYPE.HEADER_MISSING_CERT_ITEM_VERSION,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Conformité à un profil de protection(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-        # rules without protection profile
-        (
-            HEADER_TYPE.HEADER_MISSING_PROTECTION_PROFILES,
-            "Référence du rapport de certification(.+)Nom du produit(.+)Référence/version du produit(.+)Critères d'évaluation et version(.+)Niveau d'évaluation(.+)Développeurs(.+)Centre d'évaluation(.+)Accords de reconnaissance applicables",
-        ),
-    ]
-
-    # statistics about rules success rate
-    num_rules_hits = {}
-    for rule in rules_certificate_preface:
-        num_rules_hits[rule[1]] = 0
-
-    items_found = {}  # type: ignore # noqa
-
-    try:
-        whole_text, whole_text_with_newlines, was_unicode_decode_error = load_text_file(filepath)
-
-        # for ANSII and DCSSI certificates, front page starts only on third page after 2 newpage signs
-        pos = whole_text.find("")
-        if pos != -1:
-            pos = whole_text.find("", pos)
-            if pos != -1:
-                whole_text = whole_text[pos:]
-
-        no_match_yet = True
-        other_rule_already_match = False
-        rule_index = -1
-        for rule in rules_certificate_preface:
-            rule_index += 1
-            rule_and_sep = rule[1] + REGEXEC_SEP
-
-            for m in re.finditer(rule_and_sep, whole_text):
-                if no_match_yet:
-                    items_found[constants.TAG_HEADER_MATCH_RULES] = []
-                    no_match_yet = False
-
-                # insert rule if at least one match for it was found
-                if rule not in items_found[constants.TAG_HEADER_MATCH_RULES]:
-                    items_found[constants.TAG_HEADER_MATCH_RULES].append(rule[1])
-
-                if not other_rule_already_match:
-                    other_rule_already_match = True
-                else:
-                    logger.warning(f"WARNING: multiple rules are matching same certification document: {filepath}")
-
-                num_rules_hits[rule[1]] += 1  # add hit to this rule
-                match_groups = m.groups()
-                index_next_item = 0
-                items_found[constants.TAG_CERT_ID] = normalize_match_string(match_groups[index_next_item])
-                index_next_item += 1
-
-                items_found[constants.TAG_CERT_ITEM] = normalize_match_string(match_groups[index_next_item])
-                index_next_item += 1
-
-                if rule[0] == HEADER_TYPE.HEADER_MISSING_CERT_ITEM_VERSION:
-                    items_found[constants.TAG_CERT_ITEM_VERSION] = ""
-                else:
-                    items_found[constants.TAG_CERT_ITEM_VERSION] = normalize_match_string(match_groups[index_next_item])
-                    index_next_item += 1
-
-                if rule[0] == HEADER_TYPE.HEADER_MISSING_PROTECTION_PROFILES:
-                    items_found[constants.TAG_REFERENCED_PROTECTION_PROFILES] = ""
-                else:
-                    items_found[constants.TAG_REFERENCED_PROTECTION_PROFILES] = normalize_match_string(
-                        match_groups[index_next_item]
-                    )
-                    index_next_item += 1
-
-                items_found[constants.TAG_CC_VERSION] = normalize_match_string(match_groups[index_next_item])
-                index_next_item += 1
-
-                items_found[constants.TAG_CC_SECURITY_LEVEL] = normalize_match_string(match_groups[index_next_item])
-                index_next_item += 1
-
-                items_found[constants.TAG_DEVELOPER] = normalize_match_string(match_groups[index_next_item])
-                index_next_item += 1
-
-                items_found[constants.TAG_CERT_LAB] = normalize_match_string(match_groups[index_next_item])
-                index_next_item += 1
-    except Exception as e:
-        relative_filepath = "/".join(str(filepath).split("/")[-4:])
-        error_msg = f"Failed to parse ANSSI frontpage headers from {relative_filepath}; {e}"
-        logger.error(error_msg)
-        raise ValueError(error_msg) from e
-
-    return items_found
 
 
 @no_type_check
@@ -539,6 +282,5 @@ def get_sums_for_rules_subset(dct: dict | None, path: str) -> dict[str, float]:
 
 
 scheme_frontpage_functions = {
-    "FR": search_only_headers_anssi,
     "US": search_only_headers_niap,
 }
