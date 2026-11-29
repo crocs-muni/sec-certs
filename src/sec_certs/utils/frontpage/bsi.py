@@ -97,10 +97,14 @@ class BSIFrontpageParser(FrontpageParser):
 
     def _parse(self, blocks: list[str]) -> dict[str, Any]:
         text = " ".join(blocks)
-        items_found: dict[str, Any] = {constants.TAG_CERT_LAB: self.certification_body}
         cert_id = self._recover_cert_id(text)
-        if cert_id:
-            items_found[constants.TAG_CERT_ID] = cert_id
+        # Neither a BSI nor an EUCC id, so this is not a frontpage
+        if not cert_id:
+            return {}
+        items_found: dict[str, Any] = {
+            constants.TAG_CERT_LAB: self.certification_body,
+            constants.TAG_CERT_ID: cert_id,
+        }
         eucc_cert_id = self._eucc_cert_id(text)
         if eucc_cert_id:
             items_found[constants.TAG_EUCC_CERT_ID] = eucc_cert_id

@@ -674,7 +674,7 @@ def test_bsi_developer_stops_at_letterhead(bsi_parser: BSIFrontpageParser):
     assert items[constants.TAG_DEVELOPER] == "SUSE Software Solutions Germany GmbH"
 
 
-def test_bsi_report_without_cert_id_yields_only_the_lab(bsi_parser: BSIFrontpageParser, tmp_path: Path):
+def test_bsi_report_without_cert_id_yields_nothing(bsi_parser: BSIFrontpageParser, tmp_path: Path):
     # The portal files some ANSSI reports under DE
     anssi_report = tmp_path / "anssi_report.txt"
     anssi_report.write_text(
@@ -684,4 +684,4 @@ def test_bsi_report_without_cert_id_yields_only_the_lab(bsi_parser: BSIFrontpage
 
     items = bsi_parser.parse(anssi_report)
 
-    assert items == {constants.TAG_CERT_LAB: "BSI", constants.TAG_PARSE_STRATEGY: "text"}
+    assert items == {}
