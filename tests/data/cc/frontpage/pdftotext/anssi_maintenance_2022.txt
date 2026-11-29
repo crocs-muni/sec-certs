@@ -1,0 +1,14 @@
+Secrétariat général de la défense
+et de la sécurité nationale
+Agence nationale de la sécurité
+des systèmes d’information
+5 1 b o u l e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Rapport de maintenance
+ANSSI-CC-2017/22-M01
+IAS Classic V4.4 with MOC Server 1.1 on MultiApp V4
+Certificat de référence : ANSSI-CC-2017/22
+Paris, le 21 octobre 2022
+Le directeur général de l’Agence nationale de la
+sécurité des systèmes d'information
+Guillaume POUPARD
+[ORIGINAL SIGNE]

@@ -1,0 +1,16 @@
+Secrétariat général de la défense
+et de la sécurité nationale
+Agence nationale de la sécurité
+des systèmes d’information
+5 1 b o u l e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Rapport de certification
+ANSSI-CC-2024/04
+Trusted Platform Modules ST33KTPM2XSPI &
+ST33KTPM2X
+(TPM Firmware 9.257)
+Paris, le 04 Avril 2024
+Le directeur général de l’Agence
+nationale de la sécurité des systèmes
+d'information
+Vincent STRUBEL
+[ORIGINAL SIGNE]

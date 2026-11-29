@@ -1,0 +1,10 @@
+P R E M I E R M I N I S T R E
+Secrétariat général de la défense nationale
+Direction centrale de la sécurité des systèmes d’information
+d’évaluation et de certification
+de la sécurité des technologies de l’information
+Schéma français
+Rapport de certification 2002/25
+SAMSUNG S3CC9PB microcontroller
+(Référence S3CC9PBX01)
+Décembre 2002

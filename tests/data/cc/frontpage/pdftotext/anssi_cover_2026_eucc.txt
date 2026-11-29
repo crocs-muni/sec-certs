@@ -1,0 +1,14 @@
+Secrétariat général de la défense
+et de la sécurité nationale
+Agence nationale de la sécurité
+des systèmes d’information
+5 1 b o u l e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Rapport de certification / Certification report
+EUCC-3090-2026-02
+CombICAO v3.1 on Cosmo X² (BAC and CA
+Configuration)
+(Applet Code Versions : ’20 38 21 FF’;Applet Internal
+Version : ’01 03 04 11’)
+Paris, le
+Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7
+18/2/2026 | 17:19 CET

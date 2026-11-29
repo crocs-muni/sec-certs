@@ -1,0 +1,120 @@
+## PREMIER MINISTRE
+
+Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'information
+
+## Rapport de maintenance ANSSI-CC-2010/01M03
+
+## Microcontrôleurs sécurisés ST23YR48B et ST23YR80B
+
+Certificat de référence : ANSSI-CC-2010/01
+
+Paris, le 26 février 2013
+
+Le directeur général de l'agence nationale de la sécurité des systèmes d'information
+
+Patrick Pailloux [ O R I G I N A L   S I G N E ]
+
+Microcontrôleurs sécurisés ST23YR48B et ST23YR80B
+
+Rapport de maintenance
+
+## Références
+
+- a) [MAI] Procédure MAI/P/01 Continuité de l'assurance ;
+- b) ST23YR48B/ST23YR80B Security Target -Public Version , référence SMD_ST23YRxx_ST_09_001, v02.00, mars 2011, STMicroelectronics ;
+- c) Rapport de certification ANSSI-CC-2010/01 -Microcontrôleurs sécurisés ST23YR48B et ST23YR80B, 1 er février 2010, ANSSI ;
+- d) Rapport de Maintenance  ANSSI-CC-2010/01-M01  -  Microcontrôleurs  sécurisés ST23YR48B et ST23YR80B, 8 juillet 2010, ANSSI ;
+- e) Rapport de Maintenance  ANSSI-CC-2010/01-M02  -  Microcontrôleurs  sécurisés ST23YR48B et ST23YR80B, 29 août 2012, ANSSI ;
+- f) Security  Impact  Analysis  Report  -  ST-SA-SB23YR80-  Maskset  BHB  or  BIB  with optional Neslib 2.0, 3.0 or 3.1 and with new FE and BE sites , reference SMD_ST-SASB23YR80H-I_SIA_12_001, version 1.0, 3 décembre 2012, STMicroelectronics ;
+- g) Surveillance des produits ST23YR48B et ST23YR80B, référence 2781/ANSSI/SDE/PSS/CCN, 27 septembre 2012, ANSSI ;
+- h) [SOG-IS]  « Mutual  Recognition  Agreement  of  Information  Technology  Security Evaluation Certificates », version 3.0, 8 janvier 2010, Management Committee ;
+- i) [CC RA] Arrangement on the Recognition of Common Criteria certificates in the field of information Technology Security, May 2000.
+
+## Identification du produit maintenu
+
+Les  produits  maintenus  sont  les  microcontrôleurs  sécurisés  ST23YR48B  et  ST23YR80B, (révision externe B) en révision interne H ( maskset BHB) et I ( maskset BIB), développés par STMicroelectronics.
+
+Les  produits  ST23YR48B et  ST23YR80B (révision externe B) révision  interne  F  ( maskset BFB) ont été initialement certifiés ANSSI-CC-2010/01 (référence c). Ils ont déjà fait l'objet de deux maintenances sous les références ANSSI-CC-2010/01-M01 (référence d) et ANSSICC-2010/01-M02  (référence  e)  pour  la  révision  externe  B  et  révision  interne  G  ( maskset BGB).
+
+## Description des évolutions
+
+Le  rapport  d'analyse  d'impact  de  sécurité  (référence  f)  mentionne  que  les  modifications suivantes ont été opérées :
+
+- -pour ce qui concerne le cycle de vie : ajout de plusieurs sites audités dans le périmètre de l'environnement de développement des produits ;
+- -pour ce qui concerne l'implémentation matérielle des produits :
+- o pour la révision interne H : traitement d'un problème marginal de synchronisation d'horloge ;
+- o pour la révision interne I : création d'une version contact seul des produits.
+
+ANSSI-CC-MAI-F-02/004
+
+Page 2 sur 5
+
+Microcontrôleurs sécurisés ST23YR48B et ST23YR80B
+
+Rapport de maintenance
+
+## Les sites additionnels sont les suivants :
+
+| STMicroelectronics 629 Lorong 4/6 Toa Payoh 319521 Singapour Singapour               | ST Microelectronics 16 Tao hua Rd. Futian free trade zone 518048 Shenzhen P.R. Chine   |
+|--------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| STMicroelectronics 7 Loyang drive                                                    | Smartflex No 27, UBI rd 4, MSL building #04-04                                         |
+| 508938 Singapour Singapour                                                           | Technologies 408618 Singapour Singapour                                                |
+| DISCO Hi-Tec Europe GmbH Liebigstrasse 8 D-85551 Kirchheim bei Munchen Allemagne     | NEDCARD Bijsterhuizen 25-29 6604 LM Wijchen Pay-Bas                                    |
+| GlobalFoundries (Singapore) 60 Woodlands industrial park D street 2 738406 Singapour | STMicroelectronics (Morocco) 101 Boulevard des Muriers 20 180 Bouskoura Maroc          |
+
+## Fournitures impactées
+
+## Fournitures prises en compte
+
+Suite à la surveillance de ces produits (référence g) les guides ont été mis à jour. Les guides d'utilisation du produit sont désormais constitués des documents suivants :
+
+| [GUIDES]   | - -   | ST23YR80 Datasheet, référence DS_23YR80, révision 2.00, STMicroelectronics ; ST23YR48 Datasheet, référence DS_23YR48, révision 1.00, STMicroelectronics ;                                                             |
+|------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|            | -     | ST23YR80/48 Recommendations for contactless operations, référence AN_23YR80_RCMD, révision 4,                                                                                                                         |
+|            |       | STMicroelectronics ;                                                                                                                                                                                                  |
+|            | -     | ST23 Platform - Security Guidance, référence AN_SECU_23, révision 10, STMicroelectronics ;                                                                                                                            |
+|            | -     | ST21/23 programming manual, référence PM_21_23, révision 3, STMicroelectronics ;                                                                                                                                      |
+|            | - -   | ST23 AIS31 Compliant Random Number User Manual, référence UM_23_AIS31, révision 2, STMicroelectronics ; ST23 AIS31 Tests reference implementation user manual, référence AN_23_AIS31, révision 2, STMicroelectronics. |
+
+ANSSI-CC-MAI-F-02/004
+
+Page 3 sur 5
+
+Microcontrôleurs sécurisés ST23YR48B et ST23YR80B
+
+Rapport de maintenance
+
+## Fournitures impactées
+
+Suite à cette maintenance, les fournitures suivantes ont été également mises à jour depuis le certificat initial :
+
+| [CIBLE]   | ST23YR48B/ST23YR80B Security Target - Public Version, référence SMD_ST23YRxx_ST_09_001, v02.00 de mars 2011, STMicroelectronics.                                                                                                                             |
+|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [CONF]    | Addendum à la liste de configuration : - Security Impact Analysis Report - ST-SA-SB23YR80- Maskset BHB or BIB with optional Neslib 2.0, 3.0 or 3.1 and with new FE and BE sites , reference SMD_ST-SA-SB23YR80H- I_SIA_12_001, version 1.0, 3 décembre 2012, |
+
+## Conclusions
+
+Les évolutions listées ci-dessus sont considérées comme ayant un impact mineur .
+
+Le niveau de confiance dans cette nouvelle version du produit est donc identique à celui de la version certifiée, à la date de certification.
+
+## Avertissement
+
+Le  niveau  de  résistance  d'un  produit  certifié  se  dégrade  au  cours  du  temps.  L'analyse  de vulnérabilité  de  cette  version  du  produit  au  regard  des  nouvelles  attaques  apparues  depuis l'émission du certificat n'a pas été conduite dans le cadre de cette maintenance. Seule une réévaluation ou une surveillance de la nouvelle version du produit permettrait de maintenir le niveau de confiance dans le temps.
+
+ANSSI-CC-MAI-F-02/004
+
+Page 4 sur 5
+
+Microcontrôleurs sécurisés ST23YR48B et ST23YR80B
+
+Rapport de maintenance
+
+## Reconnaissance du certificat
+
+Ce rapport de maintenance est émis en accord avec le document : « Assurance Continuity : CCRA Requirements, ref. CCIMB-2004-02-009, version 1.0, February 2004 ».
+
+## Reconnaissance européenne (SOG-IS)
+
+Le certificat initial a été émis dans les conditions de l'accord du SOG-IS [SOG-IS].
+
