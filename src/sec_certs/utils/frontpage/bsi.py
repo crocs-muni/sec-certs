@@ -98,7 +98,6 @@ class BSIFrontpageParser(FrontpageParser):
     def _parse(self, blocks: list[str]) -> dict[str, Any]:
         text = " ".join(blocks)
         cert_id = self._recover_cert_id(text)
-        # Neither a BSI nor an EUCC id, so this is not a frontpage
         if not cert_id:
             return {}
         items_found: dict[str, Any] = {
