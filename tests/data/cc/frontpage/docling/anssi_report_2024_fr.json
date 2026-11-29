@@ -1,0 +1,1850 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "anssi-cc-2024_05fr_trim",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 1366852034382668666,
+    "filename": "anssi-cc-2024_05fr_trim.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/pictures/2"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/texts/22"
+      },
+      {
+        "$ref": "#/texts/23"
+      },
+      {
+        "$ref": "#/texts/24"
+      },
+      {
+        "$ref": "#/texts/25"
+      },
+      {
+        "$ref": "#/texts/26"
+      },
+      {
+        "$ref": "#/texts/27"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/texts/33"
+      },
+      {
+        "$ref": "#/texts/34"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/texts/37"
+      },
+      {
+        "$ref": "#/texts/38"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/pictures/3"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/pictures/4"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/pictures/5"
+      },
+      {
+        "$ref": "#/texts/50"
+      },
+      {
+        "$ref": "#/texts/51"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 62.04,
+            "t": 679.2119780273438,
+            "r": 216.39709199999996,
+            "b": 654.5423780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            58
+          ]
+        }
+      ],
+      "orig": "Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information",
+      "text": "Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information"
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 188.16,
+            "t": 527.7599780273438,
+            "r": 416.09400000000005,
+            "b": 483.1199780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Rapport de certification ANSSI-CC-2024/05",
+      "text": "Rapport de certification ANSSI-CC-2024/05",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 114.00000000000006,
+            "t": 459.9539780273438,
+            "r": 486.0780000000003,
+            "b": 393.3539780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            70
+          ]
+        }
+      ],
+      "orig": "Trusted Platform Modules ST33KTPM2A & ST33KTPM2I (TPM Firmware 10.257)",
+      "text": "Trusted Platform Modules ST33KTPM2A & ST33KTPM2I (TPM Firmware 10.257)",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 297.6,
+            "t": 324.25197802734374,
+            "r": 402.64812000000006,
+            "b": 311.7023780273437,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            23
+          ]
+        }
+      ],
+      "orig": "Paris, le 04 Avril 2024",
+      "text": "Paris, le 04 Avril 2024"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 297.6,
+            "t": 299.8898180273437,
+            "r": 479.0731920000006,
+            "b": 262.97805802734365,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "Le directeur g\u00e9n\u00e9ral de l'Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information",
+      "text": "Le directeur g\u00e9n\u00e9ral de l'Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 297.6,
+            "t": 257.41041802734367,
+            "r": 383.68428000000006,
+            "b": 244.86081802734373,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            15
+          ]
+        }
+      ],
+      "orig": "Vincent STRUBEL",
+      "text": "Vincent STRUBEL"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 297.83904,
+            "t": 233.16777802734373,
+            "r": 390.64632000000006,
+            "b": 220.61817802734367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "[ORIGINAL SIGNE]",
+      "text": "[ORIGINAL SIGNE]"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 372.36,
+            "t": 782.1599780273438,
+            "r": 564.3455999999994,
+            "b": 752.3999780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            61
+          ]
+        }
+      ],
+      "orig": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale",
+      "text": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 129.36,
+            "t": 25.879658027343794,
+            "r": 467.65812000000034,
+            "b": 19.79007802734384,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            145
+          ]
+        }
+      ],
+      "orig": "5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T \u00e9 l   0 1 . 7 1 . 7 5 . 8 2 . 8 2",
+      "text": "5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T \u00e9 l   0 1 . 7 1 . 7 5 . 8 2 . 8 2"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 62.16,
+            "t": 780.5596580273437,
+            "r": 166.79904,
+            "b": 764.0300780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ],
+      "orig": "R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 5",
+      "text": "R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 5"
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 296.64,
+            "t": 780.5596580273437,
+            "r": 535.0936320000005,
+            "b": 764.0300780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            137
+          ]
+        }
+      ],
+      "orig": "T r u s t e d   P l a t f o r m   M o d u l e s   S T 3 3 K T P M 2 A   &   S T 3 3 K T P M 2 I ( T P M   F i r m w a r e   1 0 . 2 5 7 )",
+      "text": "T r u s t e d   P l a t f o r m   M o d u l e s   S T 3 3 K T P M 2 A   &   S T 3 3 K T P M 2 I ( T P M   F i r m w a r e   1 0 . 2 5 7 )"
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 238.44,
+            "t": 729.8279780273438,
+            "r": 360.54587999999995,
+            "b": 712.1375780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "AVERTISSEMENT",
+      "text": "AVERTISSEMENT",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 56.64,
+            "t": 689.8919780273437,
+            "r": 541.2906120000005,
+            "b": 579.8937380273437,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            904
+          ]
+        }
+      ],
+      "orig": "Ce rapport est destin\u00e9 \u00e0 fournir aux commanditaires un document leur permettant d'attester du niveau de s\u00e9curit\u00e9 offert par le produit dans les conditions d'utilisation ou d'exploitation d\u00e9finies dans ce rapport pour la version qui a \u00e9t\u00e9 \u00e9valu\u00e9e. Il est destin\u00e9 \u00e9galement \u00e0 fournir \u00e0 l'acqu\u00e9reur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de mani\u00e8re \u00e0 se trouver dans les conditions d'utilisation pour lesquelles le produit a \u00e9t\u00e9 \u00e9valu\u00e9 et certifi\u00e9 ; c'est pourquoi  ce  rapport  de  certification  doit  \u00eatre  lu  conjointement  aux  guides  d'utilisation  et d'administration  \u00e9valu\u00e9s  ainsi  qu'\u00e0  la  cible  de  s\u00e9curit\u00e9  du  produit  qui  d\u00e9crit  les  menaces,  les hypoth\u00e8ses sur l'environnement et les conditions d'emploi pr\u00e9suppos\u00e9es afin que l'utilisateur puisse juger de l'ad\u00e9quation du produit \u00e0 son besoin en termes d'objectifs de s\u00e9curit\u00e9.",
+      "text": "Ce rapport est destin\u00e9 \u00e0 fournir aux commanditaires un document leur permettant d'attester du niveau de s\u00e9curit\u00e9 offert par le produit dans les conditions d'utilisation ou d'exploitation d\u00e9finies dans ce rapport pour la version qui a \u00e9t\u00e9 \u00e9valu\u00e9e. Il est destin\u00e9 \u00e9galement \u00e0 fournir \u00e0 l'acqu\u00e9reur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de mani\u00e8re \u00e0 se trouver dans les conditions d'utilisation pour lesquelles le produit a \u00e9t\u00e9 \u00e9valu\u00e9 et certifi\u00e9 ; c'est pourquoi  ce  rapport  de  certification  doit  \u00eatre  lu  conjointement  aux  guides  d'utilisation  et d'administration  \u00e9valu\u00e9s  ainsi  qu'\u00e0  la  cible  de  s\u00e9curit\u00e9  du  produit  qui  d\u00e9crit  les  menaces,  les hypoth\u00e8ses sur l'environnement et les conditions d'emploi pr\u00e9suppos\u00e9es afin que l'utilisateur puisse juger de l'ad\u00e9quation du produit \u00e0 son besoin en termes d'objectifs de s\u00e9curit\u00e9."
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 56.64000000000004,
+            "t": 574.2065780273437,
+            "r": 541.2657120000001,
+            "b": 537.2948180273437,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            241
+          ]
+        }
+      ],
+      "orig": "La certification ne constitue pas en soi une recommandation du produit par l'Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information (ANSSI) et ne garantit pas que le produit certifi\u00e9 soit totalement exempt de vuln\u00e9rabilit\u00e9s exploitables.",
+      "text": "La certification ne constitue pas en soi une recommandation du produit par l'Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information (ANSSI) et ne garantit pas que le produit certifi\u00e9 soit totalement exempt de vuln\u00e9rabilit\u00e9s exploitables."
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 136.92,
+            "t": 248.77197802734383,
+            "r": 461.4492,
+            "b": 236.22237802734378,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Toute correspondance relative \u00e0 ce rapport doit \u00eatre adress\u00e9e au :",
+      "text": "Toute correspondance relative \u00e0 ce rapport doit \u00eatre adress\u00e9e au :"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 153.95783999999995,
+            "t": 224.41065802734374,
+            "r": 444.29184,
+            "b": 163.13673802734388,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            202
+          ]
+        }
+      ],
+      "orig": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP",
+      "text": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP"
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 239.89271999999988,
+            "t": 151.3241780273438,
+            "r": 358.5063599999999,
+            "b": 138.77457802734386,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            25
+          ]
+        }
+      ],
+      "orig": "certification@ssi.gouv.fr",
+      "text": "certification@ssi.gouv.fr",
+      "hyperlink": "mailto:certification@ssi.gouv.fr"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 119.88467999999995,
+            "t": 126.9706580273438,
+            "r": 478.49448,
+            "b": 114.42105802734375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "La reproduction de ce document sans alt\u00e9ration ni coupure est autoris\u00e9e.",
+      "text": "La reproduction de ce document sans alt\u00e9ration ni coupure est autoris\u00e9e."
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 62.16216000000003,
+            "t": 71.47845802734378,
+            "r": 180.492144,
+            "b": 65.38887802734382,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 5",
+      "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 5"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 473.2857600000001,
+            "t": 71.47845802734378,
+            "r": 535.0920000000001,
+            "b": 65.18677075461653,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "P a g e 2 s u r 1 2",
+      "text": "P a g e 2 s u r 1 2"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.16,
+            "t": 780.5596580273437,
+            "r": 166.79904,
+            "b": 764.0300780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            79
+          ]
+        }
+      ],
+      "orig": "R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 5",
+      "text": "R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 5"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 296.64,
+            "t": 780.5596580273437,
+            "r": 535.0936320000005,
+            "b": 764.0300780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            137
+          ]
+        }
+      ],
+      "orig": "T r u s t e d   P l a t f o r m   M o d u l e s   S T 3 3 K T P M 2 A   &   S T 3 3 K T P M 2 I ( T P M   F i r m w a r e   1 0 . 2 5 7 )",
+      "text": "T r u s t e d   P l a t f o r m   M o d u l e s   S T 3 3 K T P M 2 A   &   S T 3 3 K T P M 2 I ( T P M   F i r m w a r e   1 0 . 2 5 7 )"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 729.9479780273439,
+            "r": 210.61079999999998,
+            "b": 719.8175780273439,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "R\u00e9f\u00e9rence du rapport de certification",
+      "text": "R\u00e9f\u00e9rence du rapport de certification"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 699.7079780273439,
+            "r": 128.05079999999998,
+            "b": 689.5775780273439,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Nom du produit",
+      "text": "Nom du produit"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 233.4,
+            "t": 715.5479780273438,
+            "r": 365.8308,
+            "b": 697.8575780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "ANSSI-CC-2024/05",
+      "text": "ANSSI-CC-2024/05",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 107.76,
+            "t": 685.3079780273438,
+            "r": 491.3508,
+            "b": 667.6175780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Trusted Platform Modules ST33KTPM2A & ST33KTPM2I",
+      "text": "Trusted Platform Modules ST33KTPM2A & ST33KTPM2I",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 669.3479780273439,
+            "r": 178.81079999999997,
+            "b": 659.2175780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "R\u00e9f\u00e9rence/version du produit",
+      "text": "R\u00e9f\u00e9rence/version du produit"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 639.1079780273438,
+            "r": 207.8508,
+            "b": 628.9775780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        },
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 225.24,
+            "t": 654.9479780273438,
+            "r": 373.9908,
+            "b": 637.2575780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            37,
+            56
+          ]
+        }
+      ],
+      "orig": "Conformit\u00e9 \u00e0 un profil de protection TPM Firmware 10.257",
+      "text": "Conformit\u00e9 \u00e0 un profil de protection TPM Firmware 10.257"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 161.64,
+            "t": 624.7079780273438,
+            "r": 437.46984,
+            "b": 607.0175780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Protection Profile PC Client Specific TPM",
+      "text": "Protection Profile PC Client Specific TPM",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.87688000000003,
+            "t": 596.5311380273437,
+            "r": 217.72500000000002,
+            "b": 583.9815380273437,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            30
+          ]
+        }
+      ],
+      "orig": "avec conformit\u00e9 aux packages :",
+      "text": "avec conformit\u00e9 aux packages :"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 96.96,
+            "t": 608.7719780273437,
+            "r": 501.0471600000001,
+            "b": 596.2223780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            80
+          ]
+        }
+      ],
+      "orig": "PP PCCS TPM F2.0 L0 r1.59 V1.3, certifi\u00e9 ANSSI-CC-PP-2021/02 le 30 novembre 2021",
+      "text": "PP PCCS TPM F2.0 L0 r1.59 V1.3, certifi\u00e9 ANSSI-CC-PP-2021/02 le 30 novembre 2021"
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 572.2679780273438,
+            "r": 182.4108,
+            "b": 562.1375780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "Crit\u00e8re d'\u00e9valuation et version",
+      "text": "Crit\u00e8re d'\u00e9valuation et version"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 233.04,
+            "t": 584.4118780273437,
+            "r": 364.9692,
+            "b": 571.8622780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            24
+          ]
+        }
+      ],
+      "orig": "'ECDAA Optional Package'",
+      "text": "'ECDAA Optional Package'"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 541.9079780273438,
+            "r": 142.0908,
+            "b": 531.7775780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Niveau d'\u00e9valuation",
+      "text": "Niveau d'\u00e9valuation"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 162.36,
+            "t": 557.8679780273437,
+            "r": 436.8708,
+            "b": 540.1775780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "Crit\u00e8res Communs version 3.1 r\u00e9vision 5",
+      "text": "Crit\u00e8res Communs version 3.1 r\u00e9vision 5",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 244.56,
+            "t": 527.5079780273437,
+            "r": 354.5634,
+            "b": 509.81757802734376,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "EAL4 augment\u00e9",
+      "text": "EAL4 augment\u00e9",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 209.88,
+            "t": 511.5719780273438,
+            "r": 388.1292,
+            "b": 499.0223780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "ALC_DVS.2, ALC_FLR.1, AVA_VAN.5",
+      "text": "ALC_DVS.2, ALC_FLR.1, AVA_VAN.5"
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 145.32,
+            "t": 485.02797802734375,
+            "r": 453.79283999999996,
+            "b": 467.3375780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "STMICROELECTRONICS GRAND OUEST SAS",
+      "text": "STMICROELECTRONICS GRAND OUEST SAS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 236.4,
+            "t": 469.09197802734377,
+            "r": 361.7266800000001,
+            "b": 444.42237802734377,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            40
+          ]
+        }
+      ],
+      "orig": "10 rue de Jouanet, 35700, Rennes, France",
+      "text": "10 rue de Jouanet, 35700, Rennes, France"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 145.32,
+            "t": 430.4279780273438,
+            "r": 453.79283999999996,
+            "b": 412.73757802734383,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            34
+          ]
+        }
+      ],
+      "orig": "STMICROELECTRONICS GRAND OUEST SAS",
+      "text": "STMICROELECTRONICS GRAND OUEST SAS",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 390.2279780273438,
+            "r": 144.13080000000002,
+            "b": 380.0975780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Centre d'\u00e9valuation",
+      "text": "Centre d'\u00e9valuation"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 335.50797802734377,
+            "r": 219.13080000000002,
+            "b": 325.3775780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Accords de reconnaissance applicables",
+      "text": "Accords de reconnaissance applicables"
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 254.04,
+            "t": 414.49197802734375,
+            "r": 343.96884,
+            "b": 401.94237802734375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            18
+          ]
+        }
+      ],
+      "orig": "10 rue de Jouanet,",
+      "text": "10 rue de Jouanet,"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 243.6,
+            "t": 402.25197802734374,
+            "r": 354.40920000000006,
+            "b": 389.70237802734374,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "35700, Rennes, France",
+      "text": "35700, Rennes, France"
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 244.44,
+            "t": 375.70797802734376,
+            "r": 354.7944,
+            "b": 358.0175780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "THALES / CNES",
+      "text": "THALES / CNES",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 245.76,
+            "t": 359.7719780273438,
+            "r": 352.24920000000003,
+            "b": 335.1023780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "290 all\u00e9e du Lac, 31670 Lab\u00e8ge, France",
+      "text": "290 all\u00e9e du Lac, 31670 Lab\u00e8ge, France"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/pictures/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 157.32,
+            "t": 321.10797802734373,
+            "r": 201.67235999999997,
+            "b": 303.4175780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "CCRA",
+      "text": "CCRA"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 79.56,
+            "t": 255.61197802734375,
+            "r": 278.1952680000002,
+            "b": 230.9423780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            63
+          ]
+        }
+      ],
+      "orig": "Ce certificat est reconnu au niveau EAL2 augment\u00e9 de ALC_FLR.1.",
+      "text": "Ce certificat est reconnu au niveau EAL2 augment\u00e9 de ALC_FLR.1."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 499.4279780273438,
+            "r": 117.6108,
+            "b": 489.2975780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            11
+          ]
+        }
+      ],
+      "orig": "D\u00e9veloppeur",
+      "text": "D\u00e9veloppeur"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.88,
+            "t": 444.82797802734376,
+            "r": 128.17079999999999,
+            "b": 434.69757802734375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        },
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 393.6,
+            "t": 321.10797802734373,
+            "r": 445.74456,
+            "b": 303.4175780273438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            14,
+            20
+          ]
+        }
+      ],
+      "orig": "Commanditaire SOG-IS",
+      "text": "Commanditaire SOG-IS"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 62.16216000000003,
+            "t": 71.47845802734378,
+            "r": 180.492144,
+            "b": 65.38887802734382,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            45
+          ]
+        }
+      ],
+      "orig": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 5",
+      "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 5"
+    },
+    {
+      "self_ref": "#/texts/51",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 473.2857600000001,
+            "t": 71.47845802734378,
+            "r": 535.0920000000001,
+            "b": 65.18677075461653,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "P a g e 3 s u r 1 2",
+      "text": "P a g e 3 s u r 1 2"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 60.896473202350386,
+            "t": 786.901663782032,
+            "r": 124.90916158991372,
+            "b": 743.2878682506912,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 266.1710923019139,
+            "t": 137.8508441420206,
+            "r": 328.64687513709066,
+            "b": 70.33451607100437,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 277.65214784257114,
+            "t": 59.8121048712045,
+            "r": 318.39414099908487,
+            "b": 16.617244024794218,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/46"
+        }
+      ],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 148.2463598540491,
+            "t": 322.52690947948645,
+            "r": 206.44120077177445,
+            "b": 257.8545274673264,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 277.6754452779451,
+            "t": 59.70760772243193,
+            "r": 318.44415567686013,
+            "b": 16.709106296349546,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 390.397323008561,
+            "t": 307.6137868896118,
+            "r": 444.2223375601146,
+            "b": 254.38286605918438,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.3200073242188,
+        "height": 842.0399780273438
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.3200073242188,
+        "height": 842.0399780273438
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.3200073242188,
+        "height": 842.0399780273438
+      },
+      "page_no": 3
+    }
+  }
+}

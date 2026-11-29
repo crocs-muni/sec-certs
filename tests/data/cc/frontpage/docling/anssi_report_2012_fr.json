@@ -1,0 +1,1817 @@
+{
+  "schema_name": "DoclingDocument",
+  "version": "1.10.0",
+  "name": "ANSSI-CC_2012-10fr_trim",
+  "origin": {
+    "mimetype": "application/pdf",
+    "binary_hash": 15234029230060301521,
+    "filename": "ANSSI-CC_2012-10fr_trim.pdf"
+  },
+  "furniture": {
+    "self_ref": "#/furniture",
+    "children": [],
+    "content_layer": "furniture",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "body": {
+    "self_ref": "#/body",
+    "children": [
+      {
+        "$ref": "#/pictures/0"
+      },
+      {
+        "$ref": "#/texts/0"
+      },
+      {
+        "$ref": "#/texts/1"
+      },
+      {
+        "$ref": "#/texts/2"
+      },
+      {
+        "$ref": "#/texts/3"
+      },
+      {
+        "$ref": "#/texts/4"
+      },
+      {
+        "$ref": "#/texts/5"
+      },
+      {
+        "$ref": "#/texts/6"
+      },
+      {
+        "$ref": "#/pictures/1"
+      },
+      {
+        "$ref": "#/texts/7"
+      },
+      {
+        "$ref": "#/texts/8"
+      },
+      {
+        "$ref": "#/pictures/2"
+      },
+      {
+        "$ref": "#/texts/9"
+      },
+      {
+        "$ref": "#/texts/10"
+      },
+      {
+        "$ref": "#/texts/11"
+      },
+      {
+        "$ref": "#/texts/12"
+      },
+      {
+        "$ref": "#/texts/13"
+      },
+      {
+        "$ref": "#/texts/14"
+      },
+      {
+        "$ref": "#/texts/15"
+      },
+      {
+        "$ref": "#/texts/16"
+      },
+      {
+        "$ref": "#/texts/17"
+      },
+      {
+        "$ref": "#/texts/18"
+      },
+      {
+        "$ref": "#/texts/19"
+      },
+      {
+        "$ref": "#/texts/20"
+      },
+      {
+        "$ref": "#/texts/21"
+      },
+      {
+        "$ref": "#/texts/22"
+      },
+      {
+        "$ref": "#/texts/23"
+      },
+      {
+        "$ref": "#/texts/24"
+      },
+      {
+        "$ref": "#/texts/25"
+      },
+      {
+        "$ref": "#/texts/26"
+      },
+      {
+        "$ref": "#/texts/27"
+      },
+      {
+        "$ref": "#/texts/28"
+      },
+      {
+        "$ref": "#/texts/29"
+      },
+      {
+        "$ref": "#/texts/30"
+      },
+      {
+        "$ref": "#/texts/31"
+      },
+      {
+        "$ref": "#/texts/32"
+      },
+      {
+        "$ref": "#/groups/0"
+      },
+      {
+        "$ref": "#/texts/35"
+      },
+      {
+        "$ref": "#/texts/36"
+      },
+      {
+        "$ref": "#/groups/1"
+      },
+      {
+        "$ref": "#/texts/39"
+      },
+      {
+        "$ref": "#/texts/40"
+      },
+      {
+        "$ref": "#/texts/41"
+      },
+      {
+        "$ref": "#/texts/42"
+      },
+      {
+        "$ref": "#/texts/43"
+      },
+      {
+        "$ref": "#/texts/44"
+      },
+      {
+        "$ref": "#/texts/45"
+      },
+      {
+        "$ref": "#/pictures/3"
+      },
+      {
+        "$ref": "#/texts/47"
+      },
+      {
+        "$ref": "#/texts/48"
+      },
+      {
+        "$ref": "#/pictures/4"
+      },
+      {
+        "$ref": "#/pictures/5"
+      },
+      {
+        "$ref": "#/texts/49"
+      },
+      {
+        "$ref": "#/texts/50"
+      }
+    ],
+    "content_layer": "body",
+    "name": "_root_",
+    "label": "unspecified"
+  },
+  "groups": [
+    {
+      "self_ref": "#/groups/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/33"
+        },
+        {
+          "$ref": "#/texts/34"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    },
+    {
+      "self_ref": "#/groups/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/37"
+        },
+        {
+          "$ref": "#/texts/38"
+        }
+      ],
+      "content_layer": "body",
+      "name": "group",
+      "label": "key_value_area"
+    }
+  ],
+  "texts": [
+    {
+      "self_ref": "#/texts/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 229.85999999999999,
+            "t": 710.9123,
+            "r": 368.4420000000003,
+            "b": 701.1319363636363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "PREMIER MINISTRE",
+      "text": "PREMIER MINISTRE",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 131.45883599999996,
+            "t": 684.55118,
+            "r": 466.86,
+            "b": 645.0167143636363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            120
+          ]
+        }
+      ],
+      "orig": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information",
+      "text": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information"
+    },
+    {
+      "self_ref": "#/texts/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 128.03940000000003,
+            "t": 606.4282999999999,
+            "r": 471.93299999999994,
+            "b": 591.7577545454544,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Rapport de certification ANSSI-CC-2012/10",
+      "text": "Rapport de certification ANSSI-CC-2012/10",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 113.99940000000001,
+            "t": 565.0282999999998,
+            "r": 484.9218000000001,
+            "b": 467.5577545454544,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            186
+          ]
+        }
+      ],
+      "orig": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet (version 3124) masqu\u00e9e sur IDOne Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243",
+      "text": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet (version 3124) masqu\u00e9e sur IDOne Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243"
+    },
+    {
+      "self_ref": "#/texts/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 283.56,
+            "t": 377.6723,
+            "r": 390.95039999999943,
+            "b": 367.8919363636364,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            22
+          ]
+        }
+      ],
+      "orig": "Paris, le 12 juin 2012",
+      "text": "Paris, le 12 juin 2012"
+    },
+    {
+      "self_ref": "#/texts/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 262.2,
+            "t": 336.2723,
+            "r": 470.8416000000001,
+            "b": 312.6919363636364,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            84
+          ]
+        }
+      ],
+      "orig": "Le directeur g\u00e9n\u00e9ral de l'agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information",
+      "text": "Le directeur g\u00e9n\u00e9ral de l'agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information"
+    },
+    {
+      "self_ref": "#/texts/6",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 331.56,
+            "t": 267.3322999999999,
+            "r": 470.8199999999998,
+            "b": 243.75193636363622,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            48
+          ]
+        }
+      ],
+      "orig": "Patrick Pailloux [ O R I G I N A L   S I G N E ]",
+      "text": "Patrick Pailloux [ O R I G I N A L   S I G N E ]"
+    },
+    {
+      "self_ref": "#/texts/7",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 92.76,
+            "t": 768.89342,
+            "r": 274.43963399999984,
+            "b": 760.7268163636363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Rapport de certification ANSSI-CC-2012/10",
+      "text": "Rapport de certification ANSSI-CC-2012/10"
+    },
+    {
+      "self_ref": "#/texts/8",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 288.11993999999993,
+            "t": 803.393282,
+            "r": 538.0307639999995,
+            "b": 760.7268163636363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            187
+          ]
+        }
+      ],
+      "orig": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet (version 3124) masqu\u00e9e sur ID-One Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243",
+      "text": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet (version 3124) masqu\u00e9e sur ID-One Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243"
+    },
+    {
+      "self_ref": "#/texts/9",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 242.7,
+            "t": 743.0483,
+            "r": 357.1854000000002,
+            "b": 728.3777545454545,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Avertissement",
+      "text": "Avertissement",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/10",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 70.91999999999999,
+            "t": 700.1123,
+            "r": 527.6867999999984,
+            "b": 566.1919363636367,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            902
+          ]
+        }
+      ],
+      "orig": "Ce rapport est destin\u00e9 \u00e0 fournir aux commanditaires un document leur permettant d'attester du niveau  de  s\u00e9curit\u00e9  offert  par  le  produit  dans  les  conditions  d'utilisation  ou  d'exploitation d\u00e9finies dans ce rapport pour la version qui a \u00e9t\u00e9 \u00e9valu\u00e9e. Il est destin\u00e9 \u00e9galement \u00e0 fournir \u00e0 l'acqu\u00e9reur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de mani\u00e8re \u00e0 se trouver dans les conditions d'utilisation pour lesquelles le produit a \u00e9t\u00e9 \u00e9valu\u00e9 et certifi\u00e9 ; c'est pourquoi ce rapport de certification doit \u00eatre lu conjointement aux guides d'utilisation et d'administration \u00e9valu\u00e9s ainsi qu'\u00e0 la cible de s\u00e9curit\u00e9 du produit qui d\u00e9crit les menaces, les hypoth\u00e8ses sur l'environnement et les conditions d'emploi pr\u00e9suppos\u00e9es afin  que  l'utilisateur  puisse  juger  de  l'ad\u00e9quation  du  produit  \u00e0  son  besoin  en termes d'objectifs de s\u00e9curit\u00e9.",
+      "text": "Ce rapport est destin\u00e9 \u00e0 fournir aux commanditaires un document leur permettant d'attester du niveau  de  s\u00e9curit\u00e9  offert  par  le  produit  dans  les  conditions  d'utilisation  ou  d'exploitation d\u00e9finies dans ce rapport pour la version qui a \u00e9t\u00e9 \u00e9valu\u00e9e. Il est destin\u00e9 \u00e9galement \u00e0 fournir \u00e0 l'acqu\u00e9reur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de mani\u00e8re \u00e0 se trouver dans les conditions d'utilisation pour lesquelles le produit a \u00e9t\u00e9 \u00e9valu\u00e9 et certifi\u00e9 ; c'est pourquoi ce rapport de certification doit \u00eatre lu conjointement aux guides d'utilisation et d'administration \u00e9valu\u00e9s ainsi qu'\u00e0 la cible de s\u00e9curit\u00e9 du produit qui d\u00e9crit les menaces, les hypoth\u00e8ses sur l'environnement et les conditions d'emploi pr\u00e9suppos\u00e9es afin  que  l'utilisateur  puisse  juger  de  l'ad\u00e9quation  du  produit  \u00e0  son  besoin  en termes d'objectifs de s\u00e9curit\u00e9."
+    },
+    {
+      "self_ref": "#/texts/11",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 70.91999999999996,
+            "t": 548.3723000000005,
+            "r": 527.6063999999994,
+            "b": 510.99193636363697,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            242
+          ]
+        }
+      ],
+      "orig": "La certification ne constitue pas en soi une recommandation du produit par l'agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information (ANSSI), et ne garantit pas que le produit certifi\u00e9 soit totalement exempt de vuln\u00e9rabilit\u00e9s exploitables.",
+      "text": "La certification ne constitue pas en soi une recommandation du produit par l'agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information (ANSSI), et ne garantit pas que le produit certifi\u00e9 soit totalement exempt de vuln\u00e9rabilit\u00e9s exploitables."
+    },
+    {
+      "self_ref": "#/texts/12",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 141.72000000000003,
+            "t": 258.5723000000004,
+            "r": 456.6887999999995,
+            "b": 248.79193636363675,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            66
+          ]
+        }
+      ],
+      "orig": "Toute correspondance relative \u00e0 ce rapport doit \u00eatre adress\u00e9e au :",
+      "text": "Toute correspondance relative \u00e0 ce rapport doit \u00eatre adress\u00e9e au :"
+    },
+    {
+      "self_ref": "#/texts/13",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 155.22,
+            "t": 230.97230000000036,
+            "r": 443.1228000000001,
+            "b": 165.99193636363668,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            202
+          ]
+        }
+      ],
+      "orig": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP",
+      "text": "Secr\u00e9tariat g\u00e9n\u00e9ral de la d\u00e9fense et de la s\u00e9curit\u00e9 nationale Agence nationale de la s\u00e9curit\u00e9 des syst\u00e8mes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP"
+    },
+    {
+      "self_ref": "#/texts/14",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 224.34000000000003,
+            "t": 148.17239999999993,
+            "r": 373.98,
+            "b": 138.39193636363666,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "certification.anssi@ssi.gouv.fr",
+      "text": "certification.anssi@ssi.gouv.fr"
+    },
+    {
+      "self_ref": "#/texts/15",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 124.26000000000005,
+            "t": 76.17240000000004,
+            "r": 474.12,
+            "b": 66.39203636363641,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            72
+          ]
+        }
+      ],
+      "orig": "La reproduction de ce document sans alt\u00e9ration ni coupure est autoris\u00e9e.",
+      "text": "La reproduction de ce document sans alt\u00e9ration ni coupure est autoris\u00e9e."
+    },
+    {
+      "self_ref": "#/texts/16",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 70.92,
+            "t": 43.175179999999955,
+            "r": 116.23682400000001,
+            "b": 36.671238181818126,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Page 2 sur 21",
+      "text": "Page 2 sur 21"
+    },
+    {
+      "self_ref": "#/texts/17",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 438.0023940000001,
+            "t": 44.513419999999996,
+            "r": 527.025,
+            "b": 36.34681636363632,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "ANSSI-CC-CER-F-07.009",
+      "text": "ANSSI-CC-CER-F-07.009"
+    },
+    {
+      "self_ref": "#/texts/18",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 803.39342,
+            "r": 309.23467799999963,
+            "b": 795.2268163636363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            55
+          ]
+        }
+      ],
+      "orig": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet",
+      "text": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet"
+    },
+    {
+      "self_ref": "#/texts/19",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 791.873426,
+            "r": 296.18062199999963,
+            "b": 760.7269543636363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            131
+          ]
+        }
+      ],
+      "orig": "(version 3124) masqu\u00e9e sur ID-One Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243",
+      "text": "(version 3124) masqu\u00e9e sur ID-One Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243"
+    },
+    {
+      "self_ref": "#/texts/20",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 335.209524,
+            "t": 768.893558,
+            "r": 514.3080059999996,
+            "b": 760.7269543636363,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            41
+          ]
+        }
+      ],
+      "orig": "Rapport de certification ANSSI-CC-2012/10",
+      "text": "Rapport de certification ANSSI-CC-2012/10"
+    },
+    {
+      "self_ref": "#/texts/21",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 724.7423,
+            "r": 221.48820000000023,
+            "b": 716.7736900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "R\u00e9f\u00e9rence du rapport de certification",
+      "text": "R\u00e9f\u00e9rence du rapport de certification"
+    },
+    {
+      "self_ref": "#/texts/22",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 687.2423,
+            "r": 134.9694,
+            "b": 679.2736900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "Nom du produit",
+      "text": "Nom du produit"
+    },
+    {
+      "self_ref": "#/texts/23",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 75.78,
+            "t": 670.8683,
+            "r": 527.7762000000001,
+            "b": 594.0977545454543,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            187
+          ]
+        }
+      ],
+      "orig": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet (version 3124) masqu\u00e9e sur ID-One Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243",
+      "text": "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet (version 3124) masqu\u00e9e sur ID-One Cosmo V7.0.1-a (composant Inside Secure) en configuration Standard et Basic avec correctif 075243"
+    },
+    {
+      "self_ref": "#/texts/24",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 587.5824,
+            "r": 188.9613000000002,
+            "b": 579.6137900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            28
+          ]
+        }
+      ],
+      "orig": "R\u00e9f\u00e9rence/version du produit",
+      "text": "R\u00e9f\u00e9rence/version du produit"
+    },
+    {
+      "self_ref": "#/texts/25",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 437.46229999999997,
+            "r": 151.85969999999998,
+            "b": 429.4936900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Niveau d'\u00e9valuation",
+      "text": "Niveau d'\u00e9valuation"
+    },
+    {
+      "self_ref": "#/texts/26",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 385.4423,
+            "r": 131.4486000000001,
+            "b": 377.4736900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            12
+          ]
+        }
+      ],
+      "orig": "D\u00e9veloppeurs",
+      "text": "D\u00e9veloppeurs"
+    },
+    {
+      "self_ref": "#/texts/27",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 104.1,
+            "t": 369.62942,
+            "r": 266.82955799999974,
+            "b": 325.71193636363637,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            69
+          ]
+        }
+      ],
+      "orig": "Oberthur Technologies 50 quai Michelet 92300 Levallois-Perret, France",
+      "text": "Oberthur Technologies 50 quai Michelet 92300 Levallois-Perret, France"
+    },
+    {
+      "self_ref": "#/texts/28",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 308.76240000000007,
+            "r": 136.97010000000014,
+            "b": 300.79379005524856,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Commanditaire",
+      "text": "Commanditaire"
+    },
+    {
+      "self_ref": "#/texts/29",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 242.94229999999993,
+            "r": 150.88590000000005,
+            "b": 234.97369005524865,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "Centre d'\u00e9valuation",
+      "text": "Centre d'\u00e9valuation"
+    },
+    {
+      "self_ref": "#/texts/30",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 224.52,
+            "t": 708.4283,
+            "r": 379.01400000000007,
+            "b": 693.7577545454546,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            16
+          ]
+        }
+      ],
+      "orig": "ANSSI-CC-2012/10",
+      "text": "ANSSI-CC-2012/10",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/31",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 205.02,
+            "t": 571.2083,
+            "r": 398.4660000000002,
+            "b": 532.8371545454545,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            44
+          ]
+        }
+      ],
+      "orig": "Version applet 3124 Version correctif 075243",
+      "text": "Version applet 3124 Version correctif 075243"
+    },
+    {
+      "self_ref": "#/texts/32",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 526.3823,
+            "r": 213.9867000000002,
+            "b": 518.4136900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            36
+          ]
+        }
+      ],
+      "orig": "Conformit\u00e9 \u00e0 un profil de protection",
+      "text": "Conformit\u00e9 \u00e0 un profil de protection"
+    },
+    {
+      "self_ref": "#/texts/33",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 134.16,
+            "t": 510.56942,
+            "r": 468.82420800000045,
+            "b": 497.51263454545455,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "[BSI-PP-0005-2002] : SSCD Type 2, version 1.04",
+      "text": "[BSI-PP-0005-2002] : SSCD Type 2, version 1.04"
+    },
+    {
+      "self_ref": "#/texts/34",
+      "parent": {
+        "$ref": "#/groups/0"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 134.16,
+            "t": 492.14962399999996,
+            "r": 468.82420800000045,
+            "b": 479.0928385454545,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            46
+          ]
+        }
+      ],
+      "orig": "[BSI-PP-0006-2002] : SSCD Type 3, version 1.05",
+      "text": "[BSI-PP-0006-2002] : SSCD Type 3, version 1.05"
+    },
+    {
+      "self_ref": "#/texts/35",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 472.6823,
+            "r": 196.94880000000015,
+            "b": 464.7136900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            32
+          ]
+        }
+      ],
+      "orig": "Crit\u00e8res d'\u00e9valuation et version",
+      "text": "Crit\u00e8res d'\u00e9valuation et version"
+    },
+    {
+      "self_ref": "#/texts/36",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 160.38,
+            "t": 456.92942,
+            "r": 442.6315739999996,
+            "b": 443.87263454545456,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            39
+          ]
+        }
+      ],
+      "orig": "Crit\u00e8res Communs version 3.1 r\u00e9vision 3",
+      "text": "Crit\u00e8res Communs version 3.1 r\u00e9vision 3",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/37",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 241.74,
+            "t": 421.64942,
+            "r": 361.33250400000014,
+            "b": 408.5926345454546,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            14
+          ]
+        }
+      ],
+      "orig": "EAL 4 augment\u00e9",
+      "text": "EAL 4 augment\u00e9",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/38",
+      "parent": {
+        "$ref": "#/groups/1"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 196.02,
+            "t": 401.3723,
+            "r": 405.92399999999975,
+            "b": 391.59193636363636,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            31
+          ]
+        }
+      ],
+      "orig": "ALC_DVS.2, ATE_DPT.2, AVA_VAN.5",
+      "text": "ALC_DVS.2, ATE_DPT.2, AVA_VAN.5"
+    },
+    {
+      "self_ref": "#/texts/39",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 369.48,
+            "t": 372.62942,
+            "r": 465.6304380000002,
+            "b": 359.57263454545455,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Inside Secure",
+      "text": "Inside Secure",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/40",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 304.2,
+            "t": 352.2923,
+            "r": 529.8624000000003,
+            "b": 314.9119363636364,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            97
+          ]
+        }
+      ],
+      "orig": "Maxwell Building - Scottish Enterprise Technology Park - East Kilbride - Glasgow G75 0QF - Ecosse",
+      "text": "Maxwell Building - Scottish Enterprise Technology Park - East Kilbride - Glasgow G75 0QF - Ecosse"
+    },
+    {
+      "self_ref": "#/texts/41",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 220.14,
+            "t": 292.94952,
+            "r": 382.86955799999976,
+            "b": 279.8927345454546,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "Oberthur Technologies",
+      "text": "Oberthur Technologies",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/42",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 220.68,
+            "t": 272.67240000000004,
+            "r": 382.8,
+            "b": 248.1378545454545,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            47
+          ]
+        }
+      ],
+      "orig": "50 quai Michelet 92300 Levallois-Perret, France",
+      "text": "50 quai Michelet 92300 Levallois-Perret, France"
+    },
+    {
+      "self_ref": "#/texts/43",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "section_header",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 214.8,
+            "t": 227.12941999999998,
+            "r": 388.20849000000004,
+            "b": 214.07263454545455,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            19
+          ]
+        }
+      ],
+      "orig": "THALES (TCS - CNES)",
+      "text": "THALES (TCS - CNES)",
+      "level": 1
+    },
+    {
+      "self_ref": "#/texts/44",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 124.2,
+            "t": 206.79230000000007,
+            "r": 477.82200000000034,
+            "b": 197.01193636363632,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            64
+          ]
+        }
+      ],
+      "orig": "18 avenue Edouard Belin, BPI1414, 31401 Toulouse Cedex 9, France",
+      "text": "18 avenue Edouard Belin, BPI1414, 31401 Toulouse Cedex 9, France"
+    },
+    {
+      "self_ref": "#/texts/45",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 190.8623,
+            "r": 231.3774,
+            "b": 182.8936900552486,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            37
+          ]
+        }
+      ],
+      "orig": "Accords de reconnaissance applicables",
+      "text": "Accords de reconnaissance applicables"
+    },
+    {
+      "self_ref": "#/texts/46",
+      "parent": {
+        "$ref": "#/pictures/3"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 157.44,
+            "t": 174.48829999999998,
+            "r": 213.95280000000008,
+            "b": 159.8177545454546,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            4
+          ]
+        }
+      ],
+      "orig": "CCRA",
+      "text": "CCRA"
+    },
+    {
+      "self_ref": "#/texts/47",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 80.34,
+            "t": 99.9923,
+            "r": 289.6535999999999,
+            "b": 90.21193636363637,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            38
+          ]
+        }
+      ],
+      "orig": "Le produit est reconnu au niveau EAL4.",
+      "text": "Le produit est reconnu au niveau EAL4."
+    },
+    {
+      "self_ref": "#/texts/48",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "text",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 385.02,
+            "t": 174.48829999999998,
+            "r": 450.5292,
+            "b": 159.8177545454546,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            6
+          ]
+        }
+      ],
+      "orig": "SOG-IS",
+      "text": "SOG-IS"
+    },
+    {
+      "self_ref": "#/texts/49",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 70.92,
+            "t": 43.175179999999955,
+            "r": 159.39266400000002,
+            "b": 36.671238181818126,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            21
+          ]
+        }
+      ],
+      "orig": "ANSSI-CC-CER-F-07.009",
+      "text": "ANSSI-CC-CER-F-07.009"
+    },
+    {
+      "self_ref": "#/texts/50",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "furniture",
+      "label": "page_footer",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 481.2180840000001,
+            "t": 43.175179999999955,
+            "r": 526.5349080000002,
+            "b": 36.671238181818126,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            13
+          ]
+        }
+      ],
+      "orig": "Page 3 sur 21",
+      "text": "Page 3 sur 21"
+    }
+  ],
+  "pictures": [
+    {
+      "self_ref": "#/pictures/0",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 253.89358520507812,
+            "t": 772.2186508178711,
+            "r": 341.3738708496094,
+            "b": 719.4165649414062,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/1",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 1,
+          "bbox": {
+            "l": 266.9426574707031,
+            "t": 148.84912109375,
+            "r": 328.4308776855469,
+            "b": 82.51690673828125,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/2",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 2,
+          "bbox": {
+            "l": 70.23322296142578,
+            "t": 785.9377670288086,
+            "r": 91.02569580078125,
+            "b": 761.5530014038086,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/3",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [
+        {
+          "$ref": "#/texts/46"
+        }
+      ],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 154.4829864501953,
+            "t": 176.69659423828125,
+            "r": 212.00204467773438,
+            "b": 105.45648193359375,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/4",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 387.37188720703125,
+            "t": 155.068115234375,
+            "r": 442.6678466796875,
+            "b": 102.84881591796875,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    },
+    {
+      "self_ref": "#/pictures/5",
+      "parent": {
+        "$ref": "#/body"
+      },
+      "children": [],
+      "content_layer": "body",
+      "label": "picture",
+      "prov": [
+        {
+          "page_no": 3,
+          "bbox": {
+            "l": 513.46337890625,
+            "t": 785.9879722595215,
+            "r": 532.9102172851562,
+            "b": 762.1778869628906,
+            "coord_origin": "BOTTOMLEFT"
+          },
+          "charspan": [
+            0,
+            0
+          ]
+        }
+      ],
+      "captions": [],
+      "references": [],
+      "footnotes": [],
+      "annotations": []
+    }
+  ],
+  "tables": [],
+  "key_value_items": [],
+  "form_items": [],
+  "pages": {
+    "1": {
+      "size": {
+        "width": 595.0,
+        "height": 842.0
+      },
+      "page_no": 1
+    },
+    "2": {
+      "size": {
+        "width": 595.0,
+        "height": 842.0
+      },
+      "page_no": 2
+    },
+    "3": {
+      "size": {
+        "width": 595.0,
+        "height": 842.0
+      },
+      "page_no": 3
+    }
+  }
+}
