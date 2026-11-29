@@ -1,0 +1,192 @@
+Secrétariat général de la défense
+et de la sécurité nationale
+Agence nationale de la sécurité
+des systèmes d’information
+5 1 b o u l e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Rapport de certification / Certification report
+EUCC-3090-2026-02
+CombICAO v3.1 on Cosmo X² (BAC and CA
+Configuration)
+(Applet Code Versions : ’20 38 21 FF’;Applet Internal
+Version : ’01 03 04 11’)
+Paris, le
+Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7
+18/2/2026 | 17:19 CETR a p p o r t d e c e r t i f i c a t i o n / C e r t i f i c a t i o n r e p o r t
+E U C C - 3 0 9 0 - 2 0 2 6 - 0 2
+C o m b I C A O v 3 . 1 o n C o s m o X ² ( B A C a n d C A C o n f i g u r a t i o n )
+( A p p l e t C o d e V e r s i o n s : ’ 2 0 3 8 2 1 F F ’ ; A p p l e t I n t e r n a l
+V e r s i o n : ’ 0 1 0 3 0 4 1 1 ’ )
+A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1 P a g e 2 s u r 1 7
+AVERTISSEMENT / WARNING
+Ce rapport est destiné à fournir aux commanditaires un document leur permettant d’attester du
+niveau de sécurité offert par le produit dans les conditions d’utilisation ou d’exploitation définies
+dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l’acquéreur
+potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de manière
+à se trouver dans les conditions d’utilisation pour lesquelles le produit a été évalué et certifié ; c’est
+pourquoi ce rapport de certification doit être lu conjointement aux guides d’utilisation et
+d’administration évalués ainsi qu’à la cible de sécurité du produit qui décrit les menaces, les
+hypothèses sur l’environnement et les conditions d’emploi présupposées afin que l’utilisateur puisse
+juger de l’adéquation du produit à son besoin en termes d’objectifs de sécurité.
+La certification ne constitue pas en soi une recommandation du produit par l’Agence nationale de la
+sécurité des systèmes d’information (ANSSI) et ne garantit pas que le produit certifié soit totalement
+exempt de vulnérabilités exploitables.
+This report is intended to provide individuals requesting evaluations with a document certifying the level of security
+provided by the product, under the usage or operating conditions defined in this report, for the version that was
+evaluated.
+It is also intended to inform potential purchasers of the product about the conditions under which it can be used
+to ensure compliance with the requirements for which the product was evaluated and certified. For this reason,
+the certification report must be read in conjunction with the evaluated usage and administration guides, as well as
+the product's security target, which describes the assumed threats, environmental assumptions, and usage
+conditions. This allows users to determine whether the product meets their security objectives.
+The certification itself does not constitute a product endorsement by the Agence nationale de la sécurité des
+systèmes d’information (ANSSI), nor does it guarantee that the certified product is entirely free from exploitable
+vulnerabilities.
+Toute correspondance relative à ce rapport doit être adressée au :
+All correspondence related to this report must be sent to:
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Centre de certification
+51, boulevard de la Tour Maubourg
+75700 Paris cedex 07 SP
+certification@ssi.gouv.fr
+La reproduction de ce document sans altération ni coupure est autorisée.
+Reproduction of this document without alteration or cutting is authorized.
+Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7R a p p o r t d e c e r t i f i c a t i o n / C e r t i f i c a t i o n r e p o r t
+E U C C - 3 0 9 0 - 2 0 2 6 - 0 2
+C o m b I C A O v 3 . 1 o n C o s m o X ² ( B A C a n d C A C o n f i g u r a t i o n )
+( A p p l e t C o d e V e r s i o n s : ’ 2 0 3 8 2 1 F F ’ ; A p p l e t I n t e r n a l
+V e r s i o n : ’ 0 1 0 3 0 4 1 1 ’ )
+A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1 P a g e 3 s u r 1 7
+PREFACE / FOREWORD
+La certification de la sécurité offerte par les produits et les systèmes des technologies de
+l’information est régie par le décret 2002-535 du 18 avril 2002 modifié. Ce décret indique que :
+- l’Agence nationale de la sécurité des systèmes d’information élabore les rapports de
+certification. Ces rapports précisent les caractéristiques des objectifs de sécurité proposés.
+Ils peuvent comporter tout avertissement que ses rédacteurs estiment utile de mentionner
+pour des raisons de sécurité;
+- Les certificats délivrés par le directeur général de l’Agence nationale de la sécurité des
+systèmes d’information attestent que l’exemplaire des produits soumis à évaluation répond
+aux caractéristiques de sécurité spécifiées. Ils attestent également que les évaluations ont
+été conduites conformément aux règles et normes en vigueur, avec la compétence et
+l’impartialité requises (article 8).
+Certification of the security provided by information technology products and systems is governed by amended
+Decree 2002-535 of April 18th
+, 2002. This decree states that:
+- The Agence nationale de la sécurité des systèmes d’information drafts the certification reports. These
+reports specify the characteristics of the proposed security objectives. They may include any warnings
+authors deem necessary to mention for security reasons..
+- The certificates issued by the Director General of ANSSI certify that the specific product or system
+submitted for evaluation meets the defined security characteristics. They also confirm that the evaluations
+were carried out according to current rules and standards, with the required levels of competence and
+impartiality (Article 8).
+Ce rapport est conforme à [EUCC].
+This report is in compliance with [EUCC].
+Les procédures de certification sont disponibles sur le site Internet https://www.cyber.gouv.fr/.
+The certification procedures are available on the website www.cyber.gouv.fr.
+Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7R a p p o r t d e c e r t i f i c a t i o n / C e r t i f i c a t i o n r e p o r t
+E U C C - 3 0 9 0 - 2 0 2 6 - 0 2
+C o m b I C A O v 3 . 1 o n C o s m o X ² ( B A C a n d C A C o n f i g u r a t i o n )
+( A p p l e t C o d e V e r s i o n s : ’ 2 0 3 8 2 1 F F ’ ; A p p l e t I n t e r n a l
+V e r s i o n : ’ 0 1 0 3 0 4 1 1 ’ )
+A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1 P a g e 4 s u r 1 7
+TABLE DES MATIERES / TABLE OF CONTENT
+1 Résumé / Summary...........................................................................................................................................5
+2 Le produit / Product.........................................................................................................................................7
+2.1 Présentation du produit / Product presentation.................................................................................................. 7
+2.2 Description du produit / Product description...................................................................................................... 7
+2.2.1 Introduction..........................................................................................................................................................................7
+2.2.2 Services de sécurité / Security services.............................................................................................................................7
+2.2.3 Architecture..........................................................................................................................................................................8
+2.2.4 Identification du produit / Product identification.......................................................................................................... 8
+2.2.5 Cycle de vie / Lifecycle........................................................................................................................................................8
+2.2.6 Configuration évaluée / Evaluated configuration........................................................................................................... 9
+2.3 Contacts du produit / Product contacts ............................................................................................................... 9
+3 L’évaluation / Evaluation................................................................................................................................ 10
+3.1 Référentiels d’évaluation / Evaluation reference bases......................................................................................10
+3.2 Travaux d’évaluation / Evaluation tasks................................................................................................................10
+3.3 Analyse des mécanismes cryptographiques selon les référentiels techniques de l’ANSSI / Analysis of
+cryptographic mechanisms according to ANSSI technical standards.......................................................................11
+4 La certification / Certification...................................................................................................................... 12
+4.1 Conclusion / Conclusion..........................................................................................................................................12
+4.2 Restrictions d’usage / Use Restriction...................................................................................................................12
+4.3 Reconnaissance du certificat / Certificate recognition .....................................................................................13
+4.3.1 Reconnaissance internationale critères communs (CCRA) / International Common Criteria Recognition.........13
+ANNEXE A. Références documentaires du produit évalué / Documentary references for the
+product evaluated................................................................................................................................................ 14
+ANNEXE B. Références liées à la certification / Certification references .......................................... 16
+Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7R a p p o r t d e c e r t i f i c a t i o n / C e r t i f i c a t i o n r e p o r t
+E U C C - 3 0 9 0 - 2 0 2 6 - 0 2
+C o m b I C A O v 3 . 1 o n C o s m o X ² ( B A C a n d C A C o n f i g u r a t i o n )
+( A p p l e t C o d e V e r s i o n s : ’ 2 0 3 8 2 1 F F ’ ; A p p l e t I n t e r n a l
+V e r s i o n : ’ 0 1 0 3 0 4 1 1 ’ )
+A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1 P a g e 5 s u r 1 7
+1 Résumé / Summary
+Référence du rapport de certification / Certification report reference
+EUCC-3090-2026-02
+Nom du produit / Product name
+CombICAO v3.1 on Cosmo X² (BAC and CA Configuration)
+Référence/version du produit / Product reference/version
+Applet Code Versions : ’20 38 21 FF’;Applet Internal Version : ’01 03
+04 11’
+Type de produit / Type of product
+Cartes à puce et dispositifs similaires
+(Smart cards and similar devices)
+Conformité à un profil de protection / Conformity with a protection profile
+Machine Readable Travel Document with "ICAO Application", Basic
+Access Control
+version 1.10, BSI-CC-PP-0055-2009
+Critère d’évaluation et version / Evaluation criteria and version
+ISO/IEC 15408-1:2009, 15408-2:2008 15408-3:2008
+Critères Communs version 3.1 rev. 5
+Niveau d’évaluation / Evaluation level
+Elevé (High) / EAL4 augmenté (augmented)
+ADV_FSP.5, ADV_INT.2, ADV_TDS.4, ALC_CMS.5, ALC_DVS.2, ALC_TAT.2, ATE_DPT.3,
+ALC_FLR.3
+Référence du rapport d’évaluation / Evaluation report reference
+Evaluation Technical Report SELENE eMRTD Project
+Ref. SELENE_eMRTD_ETR_v1.1
+version 1.1
+30/01/2026.
+Fonctionnalité de sécurité du produit / Product’s security features
+§ 2.2.2Services de sécurité / Security services
+Résumé des menaces / Threat summary
+T.Chip_ID
+T.Skimming
+T.Eavesdropping
+T.Forgery
+T.Abuse-Func
+T.Information_Leakage
+T.Phys-Tamper
+T.Malfunction
+T.Counterfeit
+T.Configuration
+Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7R a p p o r t d e c e r t i f i c a t i o n / C e r t i f i c a t i o n r e p o r t
+E U C C - 3 0 9 0 - 2 0 2 6 - 0 2
+C o m b I C A O v 3 . 1 o n C o s m o X ² ( B A C a n d C A C o n f i g u r a t i o n )
+( A p p l e t C o d e V e r s i o n s : ’ 2 0 3 8 2 1 F F ’ ; A p p l e t I n t e r n a l
+V e r s i o n : ’ 0 1 0 3 0 4 1 1 ’ )
+A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1 P a g e 6 s u r 1 7
+T.ADMIN_Configuration
+T.Key_Usage
+Exigences de configuration du produit / Product configuration requirements
+§ 4.2 Restrictions d’usage / Use Restriction
+Hypothèses liées à l’environnement d’exploitation / Operating environment assumptions
+§ 4.2Restrictions d’usage / Use Restriction
+Développeur / Developer
+IN Smart Identity
+2 place Samuel de Champlain
+92400 Courbevoie, France
+Commanditaire / Sponsor
+IN Smart Identity
+2 place Samuel de Champlain
+92400 Courbevoie, France
+Centre d’évaluation (CESTI) / Evaluation center (ITSEF)
+SERMA SAFETY & SECURITY
+14 rue Galilée, CS 10071,
+33608 Pessac Cedex, France
+Marque EUCC / EUCC Mark
+Accords de reconnaissance applicables / Applicable recognition agreements
+CCRA
+Ce certificat est reconnu au niveau EAL2 augmenté de ALC_FLR.3.
+This certificate is recognized at EAL2 level augmented with ALC_FLR.3.
+Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7

@@ -1,0 +1,146 @@
+Secrétariat général de la défense
+et de la sécurité nationale
+Agence nationale de la sécurité
+des systèmes d’information
+5 1 b o u l e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Rapport de certification
+ANSSI-CC-2020/24-R02
+ST33G1M2A1 including optional cryptographic library
+NesLib and optional library SFM
+(C05)
+Paris, le
+Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78
+12/8/2025 | 10:47 CESTR a p p o r t d e c e r t i f i c a t i o n
+A N S S I - C C - 2 0 2 0 / 2 4 - R 0 2
+S T 3 3 G 1 M 2 A 1 i n c l u d i n g o p t i o n a l c r y p t o g r a p h i c l i b r a r y
+N e s L i b a n d o p t i o n a l l i b r a r y S F M ( C 0 5 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 8 P a g e 2 s u r 1 6
+AVERTISSEMENT
+Ce rapport est destiné à fournir aux commanditaires un document leur permettant d’attester du
+niveau de sécurité offert par le produit dans les conditions d’utilisation ou d’exploitation définies
+dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l’acquéreur
+potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de manière
+à se trouver dans les conditions d’utilisation pour lesquelles le produit a été évalué et certifié ; c’est
+pourquoi ce rapport de certification doit être lu conjointement aux guides d’utilisation et
+d’administration évalués ainsi qu’à la cible de sécurité du produit qui décrit les menaces, les
+hypothèses sur l’environnement et les conditions d’emploi présupposées afin que l’utilisateur puisse
+juger de l’adéquation du produit à son besoin en termes d’objectifs de sécurité.
+La certification ne constitue pas en soi une recommandation du produit par l’Agence nationale de la
+sécurité des systèmes d’information (ANSSI) et ne garantit pas que le produit certifié soit totalement
+exempt de vulnérabilités exploitables.
+Toute correspondance relative à ce rapport doit être adressée au :
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Centre de certification
+51, boulevard de la Tour Maubourg
+75700 Paris cedex 07 SP
+certification@ssi.gouv.fr
+La reproduction de ce document sans altération ni coupure est autorisée.
+Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78R a p p o r t d e c e r t i f i c a t i o n
+A N S S I - C C - 2 0 2 0 / 2 4 - R 0 2
+S T 3 3 G 1 M 2 A 1 i n c l u d i n g o p t i o n a l c r y p t o g r a p h i c l i b r a r y
+N e s L i b a n d o p t i o n a l l i b r a r y S F M ( C 0 5 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 8 P a g e 3 s u r 1 6
+PREFACE
+La certification de la sécurité offerte par les produits et les systèmes des technologies de
+l’information est régie par le décret 2002-535 du 18 avril 2002 modifié. Ce décret indique que :
+- l’Agence nationale de la sécurité des systèmes d’information élabore les rapports de
+certification. Ces rapports précisent les caractéristiques des objectifs de sécurité proposés.
+Ils peuvent comporter tout avertissement que ses rédacteurs estiment utile de mentionner
+pour des raisons de sécurité. Ils sont, au choix des commanditaires, communiqués ou non à
+des tiers ou rendus publics (article 7) ;
+- Les certificats délivrés par le directeur général de l’Agence nationale de la sécurité des
+systèmes d’information attestent que l’exemplaire des produits soumis à évaluation répond
+aux caractéristiques de sécurité spécifiées. Ils attestent également que les évaluations ont
+été conduites conformément aux règles et normes en vigueur, avec la compétence et
+l’impartialité requises (article 8).
+Les procédures de certification sont disponibles sur le site Internet www.cyber.gouv.fr.
+Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78R a p p o r t d e c e r t i f i c a t i o n
+A N S S I - C C - 2 0 2 0 / 2 4 - R 0 2
+S T 3 3 G 1 M 2 A 1 i n c l u d i n g o p t i o n a l c r y p t o g r a p h i c l i b r a r y
+N e s L i b a n d o p t i o n a l l i b r a r y S F M ( C 0 5 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 8 P a g e 4 s u r 1 6
+TABLE DES MATIERES
+1 Résumé ...............................................................................................................................................................5
+2 Le produit...........................................................................................................................................................7
+2.1 Présentation du produit........................................................................................................................................... 7
+2.2 Description du produit............................................................................................................................................. 7
+2.2.1 Introduction..........................................................................................................................................................................7
+2.2.2 Services de sécurité..............................................................................................................................................................7
+2.2.3 Architecture..........................................................................................................................................................................7
+2.2.4 Identification du produit.....................................................................................................................................................7
+2.2.5 Cycle de vie ...........................................................................................................................................................................8
+2.2.6 Configuration évaluée .........................................................................................................................................................8
+3 L’évaluation........................................................................................................................................................9
+3.1 Référentiels d’évaluation......................................................................................................................................... 9
+3.2 Travaux d’évaluation ................................................................................................................................................ 9
+3.3 Analyse des mécanismes cryptographiques selon les référentiels techniques de l’ANSSI......................... 9
+3.4 Analyse du générateur d’aléa.................................................................................................................................. 9
+4 La certification.................................................................................................................................................11
+4.1 Conclusion.................................................................................................................................................................11
+4.2 Restrictions d’usage.................................................................................................................................................11
+4.3 Reconnaissance du certificat.................................................................................................................................12
+4.3.1 Reconnaissance européenne (SOG-IS).............................................................................................................................12
+4.3.2 Reconnaissance internationale critères communs (CCRA)..........................................................................................12
+ANNEXE A. Références documentaires du produit évalué ................................................................... 13
+ANNEXE B. Références liées à la certification ......................................................................................... 15
+Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78R a p p o r t d e c e r t i f i c a t i o n
+A N S S I - C C - 2 0 2 0 / 2 4 - R 0 2
+S T 3 3 G 1 M 2 A 1 i n c l u d i n g o p t i o n a l c r y p t o g r a p h i c l i b r a r y
+N e s L i b a n d o p t i o n a l l i b r a r y S F M ( C 0 5 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 8 P a g e 5 s u r 1 6
+1 Résumé
+Référence du rapport de certification
+ANSSI-CC-2020/24-R02
+Nom du produit
+ST33G1M2A1 including optional cryptographic library
+NesLib and optional library SFM
+Référence/version du produit
+C05
+Type de produit
+Cartes à puce et dispositifs similaires
+Conformité à un profil de protection
+Security IC Platform Protection Profile
+with Augmentation Packages, version 1.0
+certifié BSI-CC-PP-0084-2014 le 19 février 2014
+avec conformité aux packages :
+“Loader dedicated for usage in Secured Environment only”
+Critère d’évaluation et version
+Critères Communs version 3.1 révision 5
+Niveau d’évaluation
+EAL5 augmenté
+ALC_DVS.2, ALC_FLR.2, AVA_VAN.5
+Référence du rapport d’évaluation
+Evaluation Technical Report ASTIAM2 2024 / ST33G1M2A1 C05
+référence ASTIAM2_Re_2024_ETR
+version 2.0
+24 juin 2025.
+Fonctionnalité de sécurité du produit
+voir 2.2.2 Services de sécurité
+Exigences de configuration du produit
+voir 4.2 Restrictions d’usage
+Hypothèses liées à l’environnement d’exploitation
+voir 4.2 Restrictions d’usage
+Développeur
+STMICROELECTRONICS
+190 avenue Celestin Coq, ZI de Rousset-Peynier
+13106 Rousset, France
+Commanditaire
+STMICROELECTRONICS
+190 avenue Celestin Coq, ZI de Rousset-Peynier
+13106 Rousset, France
+Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78R a p p o r t d e c e r t i f i c a t i o n
+A N S S I - C C - 2 0 2 0 / 2 4 - R 0 2
+S T 3 3 G 1 M 2 A 1 i n c l u d i n g o p t i o n a l c r y p t o g r a p h i c l i b r a r y
+N e s L i b a n d o p t i o n a l l i b r a r y S F M ( C 0 5 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 8 P a g e 6 s u r 1 6
+Centre d’évaluation
+THALES / CNES
+290 allée du Lac,
+31670 Labège, France
+Accords de reconnaissance applicables
+CCRA
+Ce certificat est reconnu au niveau EAL2
+augmenté de ALC_FLR.2.
+SOG-IS
+Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78
