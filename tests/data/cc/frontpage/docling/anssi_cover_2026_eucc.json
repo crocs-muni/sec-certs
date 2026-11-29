@@ -1,0 +1,98 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.10.0",
+ "name": "cert_report",
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/1",
+   "label": "text",
+   "text": "Agence nationale de la sécurité des systèmes d'information",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/2",
+   "label": "section_header",
+   "text": "Rapport de certification / Certification report EUCC-3090-2026-02",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/3",
+   "label": "text",
+   "text": "CombICAO v3.1 on Cosmo X² (BAC and CA Configuration)",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/4",
+   "label": "text",
+   "text": "(Applet Code Versions : '20 38 21 FF';Applet Internal",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/5",
+   "label": "text",
+   "text": "Version : '01 03 04 11')",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/6",
+   "label": "text",
+   "text": "Paris, le 18/2/2026 | 17:19 CET",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/7",
+   "label": "section_header",
+   "text": "Secrétariat général de la défense et de la sécurité nationale",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/8",
+   "label": "page_footer",
+   "text": "5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  }
+ ],
+ "tables": []
+}

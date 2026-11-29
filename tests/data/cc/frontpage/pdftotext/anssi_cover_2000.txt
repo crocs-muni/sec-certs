@@ -1,0 +1,11 @@
+Schéma Français
+de la Sécurité des Technologies de l’Information
+d’Évaluation et de Certification
+SECRÉTARIAT GÉNÉRAL DE LA DÉFENSE NATIONALE
+SERVICE CENTRAL DE LA SÉCURITÉ DES SYSTÈMES D’INFORMATION
+PREMIER MINISTRE
+Rapport de certification 2000/14
+Application GemVision Smart D/C masquée sur le
+composant ST19SF08AC
+(Référence ST19SF08AC/RMY)
+Décembre 2000

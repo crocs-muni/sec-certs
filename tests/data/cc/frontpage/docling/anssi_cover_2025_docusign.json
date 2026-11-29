@@ -1,0 +1,78 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.10.0",
+ "name": "cert_report",
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/1",
+   "label": "text",
+   "text": "Agence nationale de la sécurité des systèmes d'information",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/2",
+   "label": "section_header",
+   "text": "Rapport de certification ANSSI-CC-2020/24-R02",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/3",
+   "label": "section_header",
+   "text": "ST33G1M2A1 including optional cryptographic library NesLib and optional library SFM (C05)",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/4",
+   "label": "text",
+   "text": "Paris, le 12/8/2025 | 10:47 CEST",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/5",
+   "label": "section_header",
+   "text": "Secrétariat général de la défense et de la sécurité nationale",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/6",
+   "label": "page_footer",
+   "text": "5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2",
+   "prov": [
+    {
+     "page_no": 1
+    }
+   ]
+  }
+ ],
+ "tables": []
+}

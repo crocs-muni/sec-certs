@@ -1,0 +1,120 @@
+Agence nationale de la sécurité des systèmes d'information
+
+## Secrétariat général de la défense et de la sécurité nationale
+
+## Certification Report ANSSI-CC 2022/05
+
+Strong Customer Authentication for Apple Pay on iPhone with iPhone SE (2 nd generation) running iOS 14.5.1 Version 18E212
+
+Paris, January 19th 2022
+
+COURTESY TRANSLATION
+
+5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2
+
+Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5
+
+S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )
+
+## WARNING
+
+This report is intended to provide people who request evaluations with a document to certify the level of security provided by the product under the usage or operating conditions defined in this report for the version which was evaluated. It is also intended to provide potential acquirer of the product with the conditions under which they may use the product to ensure that they meet the conditions for which the product was evaluated and certified; this is why the certification report must be read in conjunction with the evaluated usage and administration guides and with the product's security target which describes the pre-supposed threats, environmental hypotheses and usage conditions so that the user can judge whether the product is suitable for their needs in terms of security objectives.
+
+The certification  does  not  in  itself  constitute  a  product  recommendation  by  the Agence nationale  de  la  sécurité  des systèmes d'information (ANSSI) and does not guarantee that the certified product is completely free of vulnerabilities that can be exploited.
+
+All correspondance relating to this report must be sent to:
+
+Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP
+
+certification@ssi.gouv.fr
+
+Reproduction of this document without alteration or division is authorized.
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1
+
+P a g e 2 s u r 1 3
+
+Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5
+
+S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )
+
+Certification Report reference
+
+Product name
+
+## Strong Customer Authentication for Apple Pay on iPhone SE (2 nd  generation) running iOS 14.5.1
+
+Product reference/version
+
+Evaluation criteria and version
+
+Evaluation level
+
+Developer
+
+Sponsor
+
+Evaluation facility
+
+Applicable recognition agreements
+
+This certificate is recognized at the level EAL2 augmented with FLR.3.
+
+## ANSSI-CC 2022/05
+
+Version 18E212
+
+## Common Criteria version 3.1 revision 5
+
+## EAL 2 augmented with
+
+ADV_FSP.3, ALC_FLR.3
+
+## APPLE INC.
+
+7 place d'Iena 75016 Paris, France
+
+## APPLE INC.
+
+7 place d'Iena 75016 Paris, France
+
+## THALES / CNES
+
+290 allée du Lac, 31670 Labège, France
+
+## SOG-IS
+
+This certificate is recognized at the level EAL2 augmented with FLR.3.
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1
+
+P a g e 3 s u r 1 3
+
+Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5
+
+S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )
+
+## FOREWORD
+
+Certification of the security provided by information technology products and systems is governed by amended decree 2002-535 of 18th April 2002. This decree indicates that:
+
+- -The Agence nationale de la sécurité des systèmes d'information establishes certification reports. These reports specify the characteristics of the security objectives proposed. They may contain any warnings that their authors consider are worth mentioning for security reasons. The people who order the reports may choose whether or not to communicate them to third parties or to make them public (article 7).
+- -The  certificates  awarded  by  the directeur  général  de  l'Agence  nationale  de  la  sécurité  des  systèmes d'information certify that the individual product or system submitted for evaluation meets the specified security characteristics. They also certify that the evaluations were carried out according to current rules and standards, with the required levels of competence and impartiality (article 8).
+
+The certification procedures are available on the website www.ssi.gouv.fr.
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1
+
+P a g e 4 s u r 1 3
+
+Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5
+
+S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )
+
+## TABLE OF CONTENTS
+
+| 1 The product ................................................................................................................................................................... 6                      | 1 The product ................................................................................................................................................................... 6                        |
+|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1.1 Presentation of the product.......................................................................................................................................................6                  | 1.1 Presentation of the product.......................................................................................................................................................6                    |
+| 1.2 Product description ..................................................................................................................................................................6              | 1.2 Product description ..................................................................................................................................................................6                |
+| 1.2.1 Introduction                                                                                                                                                                                       | .......................................................................................................................................................................................... 6               |

@@ -1,0 +1,37 @@
+Liberté + Liberé  Bgalted » Frater Fraternité
+REPUBLIQUE FRANCAISE FRANCAISE
+
+PREMIER MINISTRE
+
+Secrétariat général de la défense nationale
+
+Direction centrale de la sécurité des systémes d'information
+
+Rapport de maintenance DCSSI-2005/14-M13
+Digital Tachographs :
+SMARTACH ADR DC01 REMOTE AC921872 Ind B
+SMARTACH ADR TTES OPT REMOTE AC921874 Ind B
+SMARTACH STDII LIGHT REMOTE AC921873 Ind B
+SMARTACH STDII 11 REMOTE AC921892 Ind A
+SMARTACH STDII 13 REMOTE AC921889 Ind A
+SMARTACH ADR DCO1 AC921481 Ind E
+SMARTACH STDII F2 AC921775 Ind D
+SMARTACH STDII LIGHT AC921779 Ind D
+SMARTACH STDII 11 AC921526 Ind C
+SMARTACH STDII 12 AC921862 Ind A
+SMARTACH STDII LIGHT EL AC921863 Ind A
+
+Certificat de référence : DCSSI-2005/14
+Paris, le 2 8 AVR. 2009
+
+Le Directeur central de la sécurité des
+systémes d information
+
+|
+
+Patrick Pailloux
+
+SECURITE
+
+iE
+NOLWOISILYS9

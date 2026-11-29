@@ -1,0 +1,13 @@
+PREMIER MINISTRE
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Rapport de certification ANSSI-CC-2011/80
+Mécanisme SAC de l'application eTravel EAC
+v1.3 chargée sur la carte à puce MultiApp V2
+SAC (PACE) masquée sur le composant
+SLE66CLX1440PE m2091/a13
+Paris, le 7 février 2012
+Le directeur général de l’agence nationale
+de la sécurité des systèmes d’information
+Patrick Pailloux
+[ORIGINAL SIGNE]

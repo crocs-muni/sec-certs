@@ -1,0 +1,120 @@
+Agence nationale de la sécurité des systèmes d'information
+
+## Rapport de maintenance ANSSI-CC-2017/22-M01
+
+## IAS Classic V4.4 with MOC Server 1.1 on MultiApp V4
+
+Certificat de référence : ANSSI-CC-2017/22
+
+Paris, le 21 octobre 2022
+
+Le directeur général de l'Agence nationale de la sécurité des systèmes d'information
+
+Guillaume POUPARD
+
+[ORIGINAL SIGNE]
+
+## Secrétariat général de la défense et de la sécurité nationale
+
+5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2
+
+R a p p o r t   d e   m a i n t e n a n c e A N S S I - C C - 2 0 1 7 / 2 2 - M 0 1
+
+I A S   C l a s s i c   V 4 . 4   w i t h   M O C   S e r v e r   1 . 1   o n   M u l t i A p p   V 4
+
+## AVERTISSEMENT
+
+Le  niveau  de  résistance  d'un  produit  certifié  se  dégrade  au  cours  du  temps.  L'analyse  de vulnérabilité  de  cette  version  du  produit  au  regard  des  nouvelles  attaques  apparues  depuis l'émission  du  certificat  n'a  pas  été  conduite  dans  le  cadre  de  cette  maintenance.  Seule  une réévaluation ou une surveillance de cette nouvelle version du produit permettrait de maintenir le niveau de confiance dans le temps.
+
+Toute correspondance relative à ce rapport doit être adressée au :
+
+Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP
+
+[certification@ssi.gouv.fr](mailto:certification@ssi.gouv.fr)
+
+La reproduction de ce document sans altération ni coupure est autorisée.
+
+A N S S I - C C - M A I - F - 0 2 _ v 1 4 . 3
+
+P a g e 2 s u r 5
+
+R a p p o r t   d e   m a i n t e n a n c e A N S S I - C C - 2 0 1 7 / 2 2 - M 0 1
+
+I A S   C l a s s i c   V 4 . 4   w i t h   M O C   S e r v e r   1 . 1   o n   M u l t i A p p   V 4
+
+## 1 Références
+
+| [CER]    | Rapport de certification ANSSI-CC-2017/22, IAS Classic V4.4 with MOC Server 1.1 on MultiApp V4, 16 juin 2017.                                     |
+|----------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| [SUR]    | Procédure : Surveillance des produits certifiés, référence ANSSI-CC-SUR-P-01.                                                                     |
+| [R-S01]  | Rapport de surveillance ANSSI-CC-2017/22-S01, IAS Classic V4.4 with MOC Server 1.1 on MultiApp V4.                                                |
+| [IAR]    | Impact Analysis Report for Maintenance of IAS Classic V4.4 with MOC Server 1.1 on MultiApp V4 , référence D1568197, version 1.1, 23 février 2022. |
+| [RM-Lab] | Evaluation Technical Report Addendum MINORIS CC project , référence MINORIS_ETR_ADD.1.1, version 1.1, 26 avril 2022, SERMA SAFETY & SECURITY.     |
+| [SOG-IS] | Mutual Recognition Agreement of Information Technology Security Evaluation Certificates, version 3.0, 8 janvier 2010, Management Committee.       |
+| [CCRA]   | Arrangement on the Recognition of Common Criteria certificates in the field of information Technology Security, 2 juillet 2014.                   |
+
+Note :  Le  produit  objet  de  la  présente  maintenance a  été initialement  développé par la société GEMALTO devenue aujourd'hui THALES DIS.
+
+## 2 Identification du produit maintenu
+
+Le  produit  objet  de  la  présente  maintenance  est  « IAS  Classic  V4.4  with  MOC  Server  1.1  on MultiApp  V4,  version  de  l'application  IAS  :  4.4.0.A,  version  de  l'application  MOC  Server  :  1.1.1.A, version plateforme Java Card MultiApp : 4.0 » développé par les sociétés THALES DIS France SAS et INFINEON TECHNOLOGIES AG.
+
+Le produit « IAS Classic V4.4 with MOC Server 1.1 on MultiApp V4 » a été initialement certifié sous la référence ANSSI-CC-2017/22 (référence [CER]).
+
+## 3 Description des évolutions
+
+Le rapport d'analyse d'impact de sécurité (référence [IAR]) mentionne que les modifications suivantes ont été opérées :
+
+- site ATOS Croissy remplacé par le site ATOS Marcoussis ;
+- site ATOS Aubervilliers remplacé par le site ATOS Les Clayes ;
+- site ATOS Bydgoszcz remplacé par le site ATOS Pune ;
+- site THALES DIS Barcelona est remplacé par les sites THALES DIS Gémenos et THALES DIS Calamba.
+
+Le CESTI en charge de l'évaluation initiale a émis un rapport d'évaluation partielle (référence [RMLab]) pour réévaluer les composants d'assurance ALC impactés par l'évolution du cycle de vie du produit.
+
+A N S S I - C C - M A I - F - 0 2 _ v 1 4 . 3
+
+P a g e 3 s u r 5
+
+R a p p o r t   d e   m a i n t e n a n c e A N S S I - C C - 2 0 1 7 / 2 2 - M 0 1
+
+I A S   C l a s s i c   V 4 . 4   w i t h   M O C   S e r v e r   1 . 1   o n   M u l t i A p p   V 4
+
+## 4 Fournitures applicables
+
+Le tableau ci-dessous liste les fournitures, notamment les guides applicables au produit maintenu. La dernière colonne  identifie l'origine de la  prise  en  compte  par  l'ANSSI  du  document correspondant. En particulier, [R-M01] référence la présente maintenance.
+
+Les  guides  contenant  de  nouvelles  recommandations  sécuritaires  obligatoires  par  rapport  au certificat initial apparaissent en gras.
+
+| [GUIDES]   | MultiApp ID V4 Software AGD document - IAS V4.4 Application , référence D1388754, version 1.3, 10 juin 2022.                                                                                         | [R-S01]   |
+|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+|            | Card Personalization Specification requirement for SSCD security evaluation IAS Classic v4.4 , référence IACv44_001_CPS, version 1.4, 7 janvier 2022.                                                | [R-S01]   |
+|            | IAS Classic Applet V4.4 Reference Manual , référence D1387713, version J, 26 septembre 2017.                                                                                                         | [CER]     |
+|            | BioPIN Manager V2_Reference Manual , référence D1290692, version C, 26 octobre 2016.                                                                                                                 | [CER]     |
+|            | Guidance for secure application development on Multiapp platforms , référence D1390326, version A01, mars 2018.                                                                                      | [CER]     |
+|            | MultiApp V4 AGD_PRE document - Javacard Platform, référence D1390316, version 1.1, 6 juin 2016.                                                                                                      | [CER]     |
+|            | MultiApp V4 AGD_OPE document Javacard Platform , référence D1390321, version 1.5, 8 juin 2022.                                                                                                       | [R-S01]   |
+|            | Verification process of Gemalto non sensitive applet , référence D1390670, version A01, février 2016.                                                                                                | [CER]     |
+|            | Verification process of Third Party non sensitive applet , référence D1390671, version A01, février 2016.                                                                                            | [CER]     |
+|            | Rules for applications on Multiapp certified product - MAV40 , référence D1573972, version 1.0, avril 2022.                                                                                          | [R-S01]   |
+| [ST]       | Cible de sécurité de référence : MultiApp V4 : IAS EN Core & Extensions Security Target , référence D1384185, version 1.5, 10 juin 2022.                                                             | [R-M01]   |
+| [CONF]     | Version publique : MultiApp V4 IAS EN Core & Extensions Security Target Lite , référence D1384185, version 1.5p, 10 juin 2022. LIS-DOC-IAS-DOCUMENT , référence D1403182, version 1.8, 13 juin 2022. | [R-M01]   |
+
+## 5 Conclusions
+
+Les évolutions listées ci-dessus sont considérées comme ayant un impact mineur.
+
+Le  niveau  de  confiance  dans  cette  nouvelle  version  du  produit  est  donc  identique  à  celui  de  la version certifiée.
+
+A N S S I - C C - M A I - F - 0 2 _ v 1 4 . 3
+
+P a g e 4 s u r 5
+
+R a p p o r t   d e   m a i n t e n a n c e A N S S I - C C - 2 0 1 7 / 2 2 - M 0 1
+
+I A S   C l a s s i c   V 4 . 4   w i t h   M O C   S e r v e r   1 . 1   o n   M u l t i A p p   V 4
+
+## 6 Reconnaissance du certificat
+
+## Reconnaissance européenne (SOG-IS)
+

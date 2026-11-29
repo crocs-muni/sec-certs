@@ -1,0 +1,120 @@
+## PREMIER MINISTRE
+
+## Secrétariat général de la défense nationale
+
+## Direction centrale de la sécurité des systèmes d'information
+
+## Rapport de certification 2004/36 Micro-circuit ATMEL AT90SC6404R rev. I
+
+Paris, le 15 décembre 2004
+
+Le Directeur central de la sécurité des systèmes d'information
+
+Henri Serres [ORIGINAL SIGNE]
+
+Rapport de certification 2004/36
+
+Micro-circuit ATMEL AT90SC6404R rev. I
+
+## Avertissement
+
+Ce rapport est destiné à fournir aux commanditaires un document leur permettant d'attester du niveau  de  sécurité  offert  par  le  produit  dans  les  conditions  d'utilisation  ou  d'exploitation définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l'acquéreur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de manière à se trouver dans les conditions d'utilisation pour lesquelles le produit a été évalué  et  certifié ;  c'est  pourquoi  ce  rapport  de  certification  doit  être  lu  conjointement  aux guides d'utilisation et d'administration évalués ainsi qu'à la cible de sécurité du produit qui décrit les menaces, les hypothèses sur l'environnement et les conditions d'emploi présupposées  afin  que  l'utilisateur  puisse  juger  de  l'adéquation  du  produit  à  son  besoin  en termes d'objectifs de sécurité.
+
+Toutefois, la certification ne constitue pas en soi une recommandation du produit par le centre de  certification, et  ne  garantit  pas  que  le  produit  certifié  soit  totalement  exempt  de vulnérabilités exploitables.
+
+Page 2 sur 24
+
+Micro-circuit ATMEL AT90SC6404R rev. I
+
+Rapport de certification 2004/36
+
+## Table des matières
+
+| 1. LE PRODUIT EVALUE..............................................................................................................       | 1. LE PRODUIT EVALUE..............................................................................................................       |   6 |
+|------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|-----|
+| 1.1.                                                                                                                                     | CONTEXTE..............................................................................................................................   |   6 |
+| 1.2.                                                                                                                                     | IDENTIFICATION DU PRODUIT.................................................................................................               |   6 |
+| 1.3.                                                                                                                                     | DEVELOPPEUR........................................................................................................................      |   6 |
+| 1.4.                                                                                                                                     | DESCRIPTION DU PRODUIT EVALUE .......................................................................................                    |   7 |
+| 2. L'EVALUATION......................................................................................................................... | 2. L'EVALUATION......................................................................................................................... |   8 |
+| 2.1.                                                                                                                                     | COMMANDITAIRE...................................................................................................................         |   8 |
+| 2.2.                                                                                                                                     | REFERENTIELS D'EVALUATION..............................................................................................                  |   8 |
+| 2.3.                                                                                                                                     | CENTRE D'EVALUATION .........................................................................................................            |   8 |
+| 2.4.                                                                                                                                     | EVALUATION DE LA CIBLE DE SECURITE................................................................................                       |   8 |
+| 2.5.                                                                                                                                     | EVALUATION DU PRODUIT .....................................................................................................              |   9 |
+| 2.5.1.                                                                                                                                   | L'environnement de développement..............................................................................                           |   9 |
+| 2.5.2.                                                                                                                                   | La conception du produit ..............................................................................................                  |   9 |
+| 2.5.3.                                                                                                                                   | La livraison et l'installation..........................................................................................                 |   9 |
+| 2.5.4.                                                                                                                                   | La documentation d'exploitation ................................................................................                         |  10 |
+| 2.5.5.                                                                                                                                   | Les tests fonctionnels...................................................................................................                |  10 |
+| 2.5.6.                                                                                                                                   | L'analyse de vulnérabilité...........................................................................................                    |  10 |
+| 3. CONCLUSIONS DE L'EVALUATION...................................................................................                        | 3. CONCLUSIONS DE L'EVALUATION...................................................................................                        |  11 |
+| 3.1. RAPPORT TECHNIQUE D'EVALUATION .................................................................................                    | 3.1. RAPPORT TECHNIQUE D'EVALUATION .................................................................................                    |  11 |
+| 3.2.                                                                                                                                     | NIVEAU D'EVALUATION .......................................................................................................              |  11 |
+| 3.3.                                                                                                                                     | EXIGENCES FONCTIONNELLES .............................................................................................                   |  12 |
+| 3.4.                                                                                                                                     | RESISTANCE DES FONCTIONS ...............................................................................................                 |  13 |
+| 3.5.                                                                                                                                     | ANALYSE DE LA RESISTANCE DES MECANISMES CRYPTOGRAPHIQUES ...............................                                                 |  13 |
+| 3.6.                                                                                                                                     | CONFORMITE A UN PROFIL DE PROTECTION.........................................................................                            |  13 |
+| 3.7.                                                                                                                                     | RECONNAISSANCE EUROPEENNE                                                                                                                |  13 |
+|                                                                                                                                          | (SOG-IS).........................................................................                                                        |     |
+| 3.9.                                                                                                                                     | RESTRICTIONS D'USAGE .......................................................................................................             |  14 |
+| 3.10.                                                                                                                                    | OBJECTIFS DE SECURITE SUR L'ENVIRONNEMENT ...............................................................                                |  14 |
+| 3.11.                                                                                                                                    | SYNTHESE DES RESULTATS ..................................................................................................                |  14 |
+| ANNEXE 1. VISITE DE SITE..........................................................................................................       | ANNEXE 1. VISITE DE SITE..........................................................................................................       |  15 |
+| ANNEXE 2. EXIGENCES FONCTIONNELLES DE SECURITE DU PRODUIT EVALUE..                                                                       | ANNEXE 2. EXIGENCES FONCTIONNELLES DE SECURITE DU PRODUIT EVALUE..                                                                       |  16 |
+| ANNEXE 3. NIVEAUX D'ASSURANCE PREDEFINIS EAL .....................................................                                       | ANNEXE 3. NIVEAUX D'ASSURANCE PREDEFINIS EAL .....................................................                                       |  19 |
+| ANNEXE 4. REFERENCES DOCUMENTAIRES DU PRODUIT EVALUE............................                                                         | ANNEXE 4. REFERENCES DOCUMENTAIRES DU PRODUIT EVALUE............................                                                         |  20 |
+| ANNEXE 5. REFERENCES LIEES A LA CERTIFICATION....................................................                                        | ANNEXE 5. REFERENCES LIEES A LA CERTIFICATION....................................................                                        |  23 |
+
+Page 3 sur 24
+
+Rapport de certification 2004/36
+
+Micro-circuit ATMEL AT90SC6404R rev. I
+
+## La certification
+
+La  certification  de  la  sécurité  offerte  par  les  produits  et  les  systèmes  des  technologies  de l'information est régie par le décret 2002-535 du 18 avril 2002, publié au Journal officiel de la République française. Ce décret indique que :
+
+- La direction centrale de la sécurité des systèmes d'information élabore les rapports de certification .  Ces  rapports  précisent  les  caractéristiques  des  objectifs  de  sécurité proposés. Ils peuvent comporter tout avertissement que ses rédacteurs estiment utile de mentionner  pour  des  raisons  de  sécurité.  Ils  sont,  au  choix  des  commanditaires, communiqués ou non à des tiers ou rendus publics. (article 7)
+- Les certificats délivrés par le Premier ministre attestent que l'exemplaire des produits ou systèmes soumis à évaluation répond aux caractéristiques de sécurité spécifiées. Ils attestent également que les évaluations ont été conduites conformément aux règles et normes en vigueur, avec la compétence et l'impartialité requises. (article 8)
+
+Les procédures de certification sont publiques et disponibles en français sur le site Internet :
+
+www.ssi.gouv.fr
+
+## Accords de reconnaissance des certificats
+
+L'accord de reconnaissance européen du SOG-IS de 1999 permet la reconnaissance entre les Etats  signataires  de  l'accord 1 ,  des  certificats  délivrés  par  leur  autorité  de  certification.  La reconnaissance mutuelle européenne s'applique jusqu'au niveau ITSEC E6 et CC EAL7. Les certificats reconnus dans le cadre de cet accord sont émis avec la marque suivante :
+
+La  direction  centrale  de  la  sécurité  des  systèmes  d'information  passe  aussi  des  accords  de reconnaissance  avec  des  organismes  étrangers  homologues  ayant  leur  siège  en  dehors  des Etats  membres  de  l'Union  européenne.  Ces  accords  peuvent  prévoir  que  les  certificats délivrés par la France sont reconnus par les Etats signataires. Ils peuvent prévoir aussi que les certificats délivrés par chaque partie sont reconnus par toutes les parties. (article 9 du décret 2002-535)
+
+Ainsi, l'accord Common Criteria Recognition Arrangement permet la reconnaissance, par les pays  signataires 2 ,  des  certificats  Critères  Communs.  La  reconnaissance  mutuelle  s'applique
+
+1 En  avril  1999,  les  pays  signataires  de  l'accord  SOG-IS  sont  :  le  Royaume-Uni,  l'Allemagne,  la  France, l'Espagne, l'Italie, la Suisse, les Pays-Bas, la Finlande, la Norvège, la Suède et le Portugal.
+
+2 En novembre 2003, les pays émetteurs de certificats signataires de l'accord sont : la France, l'Allemagne, le Royaume-Uni,  les  Etats-Unis,  le  Canada,  l'Australie-Nouvelle  Zélande  et  le  Japon ;  les  pays  signataires  de l'accord qui n'émettent pas de certificats sont : l'Autriche, l'Espagne, la Finlande, la Grèce, la Hongrie, Israël, l'Italie, la Norvège, les Pays-Bas, la Suède et la Turquie.
+
+## Préface
+
+Page 4 sur 24
+
+Micro-circuit ATMEL AT90SC6404R rev. I
+
+Rapport de certification 2004/36
+
+jusqu'aux composants d'assurance du niveau CC EAL4 ainsi qu'à la famille ALC_FLR. Les certificats reconnus dans le cadre de cet accord sont émis avec la marque suivante :
+
+Page 5 sur 24
+
+Rapport de certification 2004/36
+
+Micro-circuit ATMEL AT90SC6404R rev. I
+
+## 1.1. Contexte
+
+Ce certificat porte sur une mise à jour du micro-circuit AT90SC6404R déjà certifié en version F sous la référence 2004/02 (cf. [2004/02]).
+
+Sur la base des informations fournies par le développeur [SIA_DEV], l'évaluateur a estimé l'impact des évolutions sur la sécurité du micro-circuit AT90SC6404R en version I et a mené les travaux d'évaluation requis. Les résultats de cette analyse sont disponibles dans le rapport technique d'évaluation [RTE].
+
+## 1.2. Identification du produit

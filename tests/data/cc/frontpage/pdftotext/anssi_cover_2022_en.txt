@@ -1,0 +1,13 @@
+Secrétariat général de la défense
+et de la sécurité nationale
+Agence nationale de la sécurité des
+systèmes d’information
+5 1 b o ul e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Certification Report
+ANSSI-CC 2022/05
+Strong Customer Authentication for Apple Pay on iPhone with
+iPhone SE (2nd
+generation) running iOS 14.5.1
+Version 18E212
+Paris, January 19th 2022
+COURTESY TRANSLATION

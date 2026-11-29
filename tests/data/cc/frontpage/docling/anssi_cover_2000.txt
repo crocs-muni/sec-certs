@@ -1,0 +1,120 @@
+PREMIER MINISTRE
+
+## SECRÉTARIAT GÉNÉRAL DE LA DÉFENSE NATIONALE SERVICE CENTRAL DE LA SÉCURITÉ DES SYSTÈMES D'INFORMATION
+
+Schéma Français de la Sécurité des Technologies de l'Information d'Évaluation et de Certification
+
+## Rapport de certification 2000/14
+
+Application GemVision Smart D/C masquée sur le composant ST19SF08AC (Référence ST19SF08AC/RMY)
+
+Décembre 2000
+
+Ce document constitue le rapport de certification du produit 'Application GemVision Smart D/C masquée sur le composant ST19SF08AC (Référence ST19SF08AC/RMY)'.
+
+Ce rapport de certification est disponible sur le site internet du Service Central de la Sécurité des Systèmes d'Information à l'adresse suivante :
+
+www.scssi.gouv.fr
+
+Toute correspondance relative à ce rapport de certification doit être adressée au :
+
+Secrétariat général de la défense nationale SCSSI Centre de Certification de la Sécurité des Technologies de l'Information 51, boulevard de Latour-Maubourg 75700 PARIS 07 SP.
+
+Mél: ssi20@calva.net
+
+## @ SCSSI, France 2000.
+
+La reproduction de tout ou partie de ce document, sans altérations ni coupures, est autorisée.
+
+Tous les noms des produits ou des services de ce document sont des marques déposées de leur propriétaire respectif.
+
+Ce document est folioté de 1 à 28 et certificat.
+
+## Schéma Français d'Évaluation et de Certification de la Sécurité des Technologies de l'Information
+
+## CERTIFICAT 2000/14
+
+## Application GemVision Smart D/C masquée sur le composant ST19SF08AC (Référence ST19SF08AC/RMY)
+
+Développeur : Gemplus
+
+EAL4
+
+Commanditaires : Gemplus, STMicroelectronics SA
+
+Le 14 février 2001,
+
+Les Commanditaires : Le Directeur de la Division bancaire de Gemplus
+
+M. Sami BAGHDADI
+
+Group Vice-President Memory Products General Manager Smartcard Products Division M. Maurizio FELICI
+
+L'Organisme de certification : Le Directeur chargé de la sécurité des systèmes d'information
+
+M. Henri SERRES
+
+Ce produit a été évalué par un centre d'évaluation de la sécurité des TI conformément aux critères communs pour l'évaluation de la sécurité des TI versi on 2.1 et à la méthodologie commune pour l'évaluation de la sécurité des TI version 1.0.
+
+Ce certificat ne s'applique qu'à la version évaluée du produit dans sa configuration d'évaluation et selon les modalités décrites dans le rapport de certification associé. L'évaluation a été conduite en conformité avec les dispositions du Schéma français d'évaluation et de certification de la sé curité des TI. Les conclusions du centre d'évaluation enregistrées dans le rapport technique d'évaluation sont cohérentes avec les élément s de preuve fournis.
+
+Ce certificat ne constitue pas en soi une recommandation du produit par l'organisme de certification ou par toute autre organisation qui le reconnaîtou l'utilise. Ce certificat n'exprime directement ou indirectement aucune caution du produit par l'organisme de certification ou par toute autre orga nisation qui le reconnaît ou l'utilise.
+
+Organisme de certification : Secrétariat général de la défense nationale SCSSI 51, boulevard de Latour-Maubourg 75700 PARIS 07 SP.
+
+Rapport de certification 2000/14
+
+## Chapitre 1
+
+## Introduction
+
+- 1 Ce document représente le rapport de certification du produit 'Application GemVision Smart D/C masquée sur le composant ST19SF08AC (Référence ST19SF08AC/RMY)'. Cette application, développée par Gemplus, a été conçue pour être conforme aux spécifications EMV [8].
+- 2 Le niveau d'assurance atteint est le niveau EAL4 tel que décrit dans la partie 3 des Critères Communs [3]. Par ailleurs, la résistance des fonctions de sécurité est cotée élevée (SOF-high).
+- 3 Ce produit est basé sur le profil de protection "Smartcard Embedded Software" enregistré auprès du SCSSI dans le catalogue des profils de protection certifiés sous la référence PP/9810 [9]. Il ne peut cependant pas s'y réclamer conforme car le niveau d'assurance atteint est différent de celui annoncé dans le profil de protection qui vise un niveau EAL4 augmenté.
+
+2
+
+Décembre 2000
+
+Page 1
+
+## 1 - Introduction Rapport de certification 2000/14
+
+Page 2
+
+Décembre 2000
+
+Rapport de certification 2000/14
+
+## Chapitre 2
+
+## Résumé
+
+## 2.1 Contexte de l'évaluation
+
+|   4 | L'évaluation a été menée conformément aux Critères Communs ([1] à [3]) et à méthodologie définie dans le manuel CEM [4].   |
+|-----|----------------------------------------------------------------------------------------------------------------------------|
+|   5 | Elle s'est déroulée consécutivement au développement du produit de mars 1999 novembre 2000.                                |
+|   6 | Le développeur de la cible d'évaluation est Gemplus (ci-après 'le développeur') :                                          |
+|     | - Gemplus Parc d'Activités de Gémenos B.P. 100 F-13881 Gémenos Cedex.                                                      |
+|   7 | Le masquage de l'application sur le composant ST19SF08AC est réalisé par STMicroelectronics (ci-après le 'fondeur') :      |
+|   8 | En particulier, la cible d'évaluation a été fabriquée par le fondeur sur le site suivant :                                 |
+|     | I-20041 Agrate Brianza. développeur et le fondeur sont co-commanditaires de l'évaluation (ci-après 'les                    |
+|   9 | Le commanditaires') :                                                                                                      |
+|     | - ST Microelectronics SA ZI de Rousset BP2                                                                                 |
+|     | F-13106 Rousset Cedex.                                                                                                     |
+
+4
+
+Décembre 2000
+
+Page 3
+
+2 - Résumé
+
+Rapport de certification 2000/14
+
+- 10 L'évaluation a été conduite par les centres d'évaluation de la sécurité des technologies de l'information (ci-après 'CESTI') :
+- -AQL Rue de la Châtaigneraie B.P. 127
+- F-35513 Cesson Sévigné,
+- -Serma Technologies 30, avenue Gustave Eiffel F-33608 Pessac Cedex.
