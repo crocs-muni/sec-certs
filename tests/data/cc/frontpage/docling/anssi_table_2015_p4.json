@@ -1,0 +1,1276 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.10.0",
+ "name": "cert_report",
+ "pages": {
+  "1": {
+   "page_no": 1,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "2": {
+   "page_no": 2,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "3": {
+   "page_no": 3,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "4": {
+   "page_no": 4,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "5": {
+   "page_no": 5,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "6": {
+   "page_no": 6,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  }
+ },
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "label": "section_header",
+   "text": "PREMIER MINISTRE",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 229.80008242993023,
+      "t": 711.2237155104,
+      "r": 368.51825886947756,
+      "b": 700.7557841192435,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/1",
+   "label": "text",
+   "text": "Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'info rmation",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 131.5205045957771,
+      "t": 684.854206058208,
+      "r": 466.918043232708,
+      "b": 644.5267375625546,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/2",
+   "label": "section_header",
+   "text": "Rapport de certification ANSSI-CC-2015/32",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 128.04023100488715,
+      "t": 606.8477572608001,
+      "r": 471.8976459091792,
+      "b": 590.8137958852217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/3",
+   "label": "section_header",
+   "text": "eTravel Essential 1.0, avec SAC, AA et EAC activés, sur composant M7794 A12/G12",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 152.99991091901117,
+      "t": 565.4477738208001,
+      "r": 454.01733812135745,
+      "b": 508.0138290052218,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/4",
+   "label": "text",
+   "text": "Paris, le 10 septembre 2015",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 283.55987117100614,
+      "t": 377.99584880160006,
+      "r": 421.5580362881919,
+      "b": 367.6702306770905,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/5",
+   "label": "text",
+   "text": "Le directeur général adjoint de l'agence nationale de la sécurité des systèmes d'information",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 225.24032335883462,
+      "t": 336.5958653616,
+      "r": 478.8896730993467,
+      "b": 312.4702527570904,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/6",
+   "label": "text",
+   "text": "Guillaume POUPARD [ORIGINAL SIGNE]",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 228.4802377978683,
+      "t": 267.7038929184,
+      "r": 470.87804164870795,
+      "b": 243.43596704724337,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/7",
+   "label": "page_header",
+   "text": "eTravel Essential 1.0, avec SAC, AA et EAC",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 354.6004892387476,
+      "t": 792.073203170592,
+      "r": 538.0488185486511,
+      "b": 783.3848201159319,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/8",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2015/32 activés, sur composant M7794 A12/G12",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 92.759962896,
+      "t": 780.5532077785921,
+      "r": 538.0482559206115,
+      "b": 771.864824723932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/9",
+   "label": "page_footer",
+   "text": "Page 2 sur 18",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 52.202659118927954,
+      "r": 116.24881182523819,
+      "b": 45.189145086853046,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/10",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.016",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 438.11998980393395,
+      "t": 53.473698610511974,
+      "r": 527.0082603366116,
+      "b": 44.78531555585198,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/11",
+   "label": "page_header",
+   "text": "eTravel Essential 1.0, avec SAC, AA et EAC activés, sur composant M7794 A12/G12",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 801.313199474592,
+      "r": 254.36841792986232,
+      "b": 781.224820979932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/12",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2015/32",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 319.91989208999195,
+      "t": 789.7932040825921,
+      "r": 499.13669502638874,
+      "b": 781.104821027932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/13",
+   "label": "section_header",
+   "text": "Avertissement",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 242.759902896,
+      "t": 764.2876942848,
+      "r": 357.17730923285785,
+      "b": 748.2537329092216,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/14",
+   "label": "text",
+   "text": "Ce rapport est destiné à fournir aux commanditaires  un document leur permettant d'attester du niveau  de  sécurité  offert  par  le  produit  dans  les  c onditions  d'utilisation  ou  d'exploitation définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l'acquéreur potentiel du produit les conditions dan s lesquelles il pourra exploiter ou utiliser le produit de manière à se trouver dans les conditions  d'utilisation pour lesquelles le produit a été évalué et certifié ; c'est pourquoi ce rapport de certification doit être lu conjointement aux guides d'utilisation et d'administration évalués ai nsi qu'à la cible de sécurité du produit qui décrit les menaces, les hypothèses sur l'environnem ent et les conditions d'emploi présupposées afin que l'utilisateur  puisse  juger  de l'adéquation  du  produit  à  son  besoin  en termes d'objectifs de sécurité.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 70.91997163199999,
+      "t": 721.1837115264,
+      "r": 542.1968196132708,
+      "b": 586.5158298152437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/15",
+   "label": "text",
+   "text": "La certification ne constitue pas en soi une recommandation du produit par l'agence nationale de la sécurité des systèmes d'information (ANSSI), et ne garantit pas que le produit certifié soit totalement exempt de vulnérabilités exploitabl es.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 70.91997163200004,
+      "t": 569.3837722464004,
+      "r": 530.851883026017,
+      "b": 531.3158518952439,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/16",
+   "label": "text",
+   "text": "Toute correspondance relative à ce rapport doit êtr e adressée au :",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 141.83997574298706,
+      "t": 279.7038881184005,
+      "r": 459.93217587560065,
+      "b": 269.2359567272438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/17",
+   "label": "text",
+   "text": "Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'info rmation Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 155.28013598792083,
+      "t": 252.1038991584004,
+      "r": 443.15809312852383,
+      "b": 186.43598984724372,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/18",
+   "label": "text",
+   "text": "certification.anssi@ssi.gouv.fr",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 224.2797745520543,
+      "t": 169.30393227840034,
+      "r": 374.03796905702774,
+      "b": 158.8360008872437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/19",
+   "label": "text",
+   "text": "La reproduction de ce document sans altération ni c oupure est autorisée.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 124.20038729982521,
+      "t": 97.3039610784,
+      "r": 477.45220221727453,
+      "b": 86.83602968724335,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/20",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.016",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 52.202659118927954,
+      "r": 159.32881315605354,
+      "b": 45.189145086853046,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/21",
+   "label": "page_footer",
+   "text": "Page 3 sur 18",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 481.19988546196885,
+      "t": 52.202659118927954,
+      "r": 526.5287690459216,
+      "b": 45.189145086853046,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/22",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2015/32",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 92.759962896,
+      "t": 780.5532077785921,
+      "r": 274.4083701341277,
+      "b": 771.864824723932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/23",
+   "label": "page_header",
+   "text": "eTravel Essential 1.0, avec SAC, AA et EAC activés, sur composant M7794 A12/G12",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 354.6004892387476,
+      "t": 792.073203170592,
+      "r": 538.0488185486511,
+      "b": 771.864824723932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/24",
+   "label": "text",
+   "text": "Référence du rapport de certification",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 736.3817054471999,
+      "r": 225.49415890126087,
+      "b": 728.0567087771999,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/25",
+   "label": "section_header",
+   "text": "ANSSI-CC-2015/32",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 224.519910192,
+      "t": 720.3677118528001,
+      "r": 379.017304721463,
+      "b": 704.3337504772218,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/26",
+   "label": "text",
+   "text": "Nom du produit",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 698.8217204712,
+      "r": 134.98051327872608,
+      "b": 690.4967238012,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/27",
+   "label": "section_header",
+   "text": "eTravel Essential 1.0, avec SAC, AA et EAC activés, sur composant M7794 A12/G12",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 114.11995435200001,
+      "t": 682.8077268768,
+      "r": 457.61734631720174,
+      "b": 646.0137738052217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/28",
+   "label": "text",
+   "text": "Référence/version du produit",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 640.6217437511999,
+      "r": 192.9741613976724,
+      "b": 632.2967470811999,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/29",
+   "label": "text",
+   "text": "Conformité à un profil de protection",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 603.0617587752,
+      "r": 215.43360769769433,
+      "b": 594.7367621052,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/30",
+   "label": "section_header",
+   "text": "'ICAO Application', Extended Access Control with PACE",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 104.99990539562103,
+      "t": 565.9887336044159,
+      "r": 512.0671171923913,
+      "b": 551.7719545180698,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/31",
+   "label": "section_header",
+   "text": "Machine Readable Travel Document with (EAC PP)",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 163.919934432,
+      "t": 587.4687250124159,
+      "r": 453.26771747902086,
+      "b": 533.4119618620698,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/32",
+   "label": "text",
+   "text": "Version 1.3.2, BSI-CC-PP-0056-V2-2012-MA-02",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 175.919929632,
+      "t": 527.4317890272,
+      "r": 425.99818096169133,
+      "b": 516.7424814434812,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/33",
+   "label": "text",
+   "text": "Machine Readable Travel Document using Standard Inspection Procedure with PACE (PACE PP)",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 89.279964288,
+      "t": 509.468756212416,
+      "r": 527.9077934990867,
+      "b": 476.77198451806987,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/34",
+   "label": "text",
+   "text": "Version 1.0, BSI-CC-PP-0068-V2-2011",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 207.59991696,
+      "t": 470.7918116832,
+      "r": 408.5981191251666,
+      "b": 460.1025040994811,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/35",
+   "label": "text",
+   "text": "Critères d'évaluation et version",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 454.6218181512,
+      "r": 199.01731546646224,
+      "b": 446.2968214812,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/36",
+   "label": "section_header",
+   "text": "Critères Communs version 3.1 révision 4",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 143.039942784,
+      "t": 438.6078245568,
+      "r": 470.5175158204385,
+      "b": 422.57386318122167,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/37",
+   "label": "text",
+   "text": "Niveau d'évaluation",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 417.0618331752,
+      "r": 154.01735087674922,
+      "b": 408.7368365052,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/38",
+   "label": "text",
+   "text": "Développeurs",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 362.7018549192,
+      "r": 133.49738865995482,
+      "b": 354.3768582492,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/39",
+   "label": "section_header",
+   "text": "Gemalto",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 154.079938368,
+      "t": 347.10882115641596,
+      "r": 216.74761798875394,
+      "b": 332.89204207006986,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/40",
+   "label": "section_header",
+   "text": "EAL 5 augmenté",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 234.479906208,
+      "t": 401.0478395808,
+      "r": 375.06583166078144,
+      "b": 385.01387820522166,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/41",
+   "label": "text",
+   "text": "ALC_DVS.2, AVA_VAN.5",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 230.879907648,
+      "t": 378.87184845120004,
+      "r": 371.158081536708,
+      "b": 368.1825408674811,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/42",
+   "label": "section_header",
+   "text": "Infineon Technologies AG",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 314.999874,
+      "t": 346.6878613248,
+      "r": 520.4971994847924,
+      "b": 330.6538999492217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/43",
+   "label": "text",
+   "text": "6 rue de la verrerie, 92197 Meudon, France",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 124.55994910240044,
+      "t": 326.9118692352,
+      "r": 246.7773227890314,
+      "b": 298.1339129572217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/44",
+   "label": "text",
+   "text": "Commanditaire",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 293.82188247120007,
+      "r": 136.90052858075313,
+      "b": 285.49688580120005,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/45",
+   "label": "text",
+   "text": "Centre d'évaluation",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 239.58190416720004,
+      "r": 152.93735399300778,
+      "b": 231.25690749720002,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/46",
+   "label": "section_header",
+   "text": "Serma technologies",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 225.239909904,
+      "t": 223.44791062080003,
+      "r": 378.2973135056533,
+      "b": 207.41394924522172,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/47",
+   "label": "text",
+   "text": "14 rue Galilée, CS - 10055, 33615 PESSAC Cedex, Fra nce",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 151.19993952,
+      "t": 201.39191944319998,
+      "r": 450.8382107282162,
+      "b": 190.70261185948107,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/48",
+   "label": "text",
+   "text": "Accords de reconnaissance applicables",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 174.1819303272,
+      "r": 231.57995213373684,
+      "b": 165.8569336572,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/49",
+   "label": "section_header",
+   "text": "CCRA",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 157.439937024,
+      "t": 158.16793673279994,
+      "r": 213.89735132245082,
+      "b": 142.13397535722174,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/50",
+   "label": "text",
+   "text": "Le produit est reconnu au niveau EAL4.",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 80.279967888,
+      "t": 83.55216657912001,
+      "r": 289.6781760978445,
+      "b": 72.8628589954011,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/51",
+   "label": "text",
+   "text": "AIM CC SM PS - Am Campeon 1-12, 85579 Neubiberg, Allemagne",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 318.59987256,
+      "t": 324.5118701952,
+      "r": 515.5179592754187,
+      "b": 298.73391271722176,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/52",
+   "label": "section_header",
+   "text": "Gemalto",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 266.519893392,
+      "t": 277.8078888768,
+      "r": 337.017313727383,
+      "b": 261.7739275012216,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/53",
+   "label": "text",
+   "text": "6 rue de la verrerie, 92197 Meudon, France",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 188.639924544,
+      "t": 259.80789607680003,
+      "r": 414.7772555890313,
+      "b": 243.7739347012216,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/54",
+   "label": "section_header",
+   "text": "Version 1.0",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 255.959897616,
+      "t": 624.6077501568001,
+      "r": 347.4573221812748,
+      "b": 608.5737887812218,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/55",
+   "label": "text",
+   "text": "SOG-IS",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 384.959846016,
+      "t": 158.16793673279994,
+      "r": 450.53723824294354,
+      "b": 142.13397535722174,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/56",
+   "label": "page_footer",
+   "text": "Page 4 sur 18",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 52.202659118927954,
+      "r": 116.24881182523819,
+      "b": 45.189145086853046,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/57",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.016",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 438.11998980393395,
+      "t": 53.473698610511974,
+      "r": 527.0082603366116,
+      "b": 44.78531555585198,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/58",
+   "label": "page_header",
+   "text": "eTravel Essential 1.0, avec SAC, AA et EAC activés, sur composant M7794 A12/G12",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 801.313199474592,
+      "r": 254.36841792986232,
+      "b": 781.224820979932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/59",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2015/32",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 319.91989208999195,
+      "t": 789.7932040825921,
+      "r": 499.13669502638874,
+      "b": 781.104821027932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/60",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.016",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 52.202659118927954,
+      "r": 159.32881315605354,
+      "b": 45.189145086853046,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/61",
+   "label": "page_footer",
+   "text": "Page 5 sur 18",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 481.19988546196885,
+      "t": 52.202659118927954,
+      "r": 526.5287690459216,
+      "b": 45.189145086853046,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/62",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2015/32",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 92.759962896,
+      "t": 780.5532077785921,
+      "r": 274.4083701341277,
+      "b": 771.864824723932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/63",
+   "label": "page_header",
+   "text": "eTravel Essential 1.0, avec SAC, AA et EAC activés, sur composant M7794 A12/G12",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 354.6004892387476,
+      "t": 792.073203170592,
+      "r": 538.0488185486511,
+      "b": 771.864824723932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/64",
+   "label": "section_header",
+   "text": "La certification",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 711.330755467584,
+      "r": 166.58794906274977,
+      "b": 698.824265594633,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/65",
+   "label": "text",
+   "text": "La  certification  de  la  sécurité  offerte  par  les  pro duits  et  les  systèmes  des  technologies  de l'information est  régie  par  le  décret  2002-535  du  1 8  avril  2002  modifié.  Ce  décret  indique que :",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.91997163199999,
+      "t": 689.8637240543999,
+      "r": 534.1861659832218,
+      "b": 651.7958037032433,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/66",
+   "label": "list_item",
+   "text": "L'agence nationale de la sécurité des systèmes d'in formation élabore les rapports de certification .  Ces  rapports  précisent  les  caractéristiques  des  o bjectifs  de  sécurité proposés. Ils peuvent comporter tout avertissement  que ses rédacteurs estiment utile de mentionner  pour  des  raisons  de  sécurité.  Ils  sont,  au  choix  des  commanditaires, communiqués ou non à des tiers ou rendus publics (a rticle 7).",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91993817801048,
+      "t": 651.6797393280001,
+      "r": 534.1861095805416,
+      "b": 581.9558316392436,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/67",
+   "label": "list_item",
+   "text": "Les certificats délivrés par le Premier ministre attestent que l'e xemplaire des produits ou systèmes soumis à évaluation répond aux caractér istiques de sécurité spécifiées. Ils attestent également que les évaluations ont été con duites conformément aux règles et normes en vigueur, avec la compétence et l'impartia lité requises (article 8).",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.92009808354642,
+      "t": 581.8397672640002,
+      "r": 540.8540188108872,
+      "b": 525.9158540552437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/68",
+   "label": "text",
+   "text": "Les procédures de certification sont disponibles su r le site Internet www.ssi.gouv.fr.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.920491324992,
+      "t": 508.78379648640043,
+      "r": 477.8382539820699,
+      "b": 498.31586509524374,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/69",
+   "label": "section_header",
+   "text": "Préface",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 268.679892528,
+      "t": 755.0476979808,
+      "r": 337.1458774063019,
+      "b": 739.0137366052217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/70",
+   "label": "page_footer",
+   "text": "Page 6 sur 18",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.919971632,
+      "t": 52.202659118927954,
+      "r": 116.24881182523819,
+      "b": 45.189145086853046,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/71",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.016",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 438.11998980393395,
+      "t": 53.473698610511974,
+      "r": 527.0082603366116,
+      "b": 44.78531555585198,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  }
+ ],
+ "tables": []
+}

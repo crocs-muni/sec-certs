@@ -1,0 +1,82 @@
+PREMIER MINISTRE
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Rapport de certification ANSSI-CC-2012/10
+Carte IAS ECC v1.0.1 sur ID-One Cosmo
+v7.0.1-a : applet (version 3124) masquée sur ID-
+One Cosmo V7.0.1-a (composant Inside Secure)
+en configuration Standard et Basic avec
+correctif 075243
+Paris, le 12 juin 2012
+Le directeur général de l’agence nationale
+de la sécurité des systèmes d’information
+Patrick Pailloux
+[ORIGINAL SIGNE]Rapport de certification ANSSI-CC-2012/10
+Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet
+(version 3124) masquée sur ID-One Cosmo V7.0.1-a
+(composant Inside Secure) en configuration Standard et Basic
+avec correctif 075243
+Page 2 sur 21 ANSSI-CC-CER-F-07.009
+Avertissement
+Ce rapport est destiné à fournir aux commanditaires un document leur permettant d’attester du
+niveau de sécurité offert par le produit dans les conditions d’utilisation ou d’exploitation
+définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à
+l’acquéreur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le
+produit de manière à se trouver dans les conditions d’utilisation pour lesquelles le produit a
+été évalué et certifié ; c’est pourquoi ce rapport de certification doit être lu conjointement aux
+guides d’utilisation et d’administration évalués ainsi qu’à la cible de sécurité du produit qui
+décrit les menaces, les hypothèses sur l’environnement et les conditions d’emploi
+présupposées afin que l’utilisateur puisse juger de l’adéquation du produit à son besoin en
+termes d’objectifs de sécurité.
+La certification ne constitue pas en soi une recommandation du produit par l’agence nationale
+de la sécurité des systèmes d’information (ANSSI), et ne garantit pas que le produit certifié
+soit totalement exempt de vulnérabilités exploitables.
+Toute correspondance relative à ce rapport doit être adressée au :
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Centre de certification
+51, boulevard de la Tour Maubourg
+75700 Paris cedex 07 SP
+certification.anssi@ssi.gouv.fr
+La reproduction de ce document sans altération ni coupure est autorisée.Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet
+(version 3124) masquée sur ID-One Cosmo V7.0.1-a
+(composant Inside Secure) en configuration Standard et
+Basic avec correctif 075243 Rapport de certification ANSSI-CC-2012/10
+ANSSI-CC-CER-F-07.009 Page 3 sur 21
+Référence du rapport de certification
+ANSSI-CC-2012/10
+Nom du produit
+Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-a : applet
+(version 3124) masquée sur ID-One Cosmo V7.0.1-a
+(composant Inside Secure) en configuration Standard et
+Basic avec correctif 075243
+Référence/version du produit
+Version applet 3124
+Version correctif 075243
+Conformité à un profil de protection
+[BSI-PP-0005-2002] : SSCD Type 2, version 1.04
+[BSI-PP-0006-2002] : SSCD Type 3, version 1.05
+Critères d’évaluation et version
+Critères Communs version 3.1 révision 3
+Niveau d’évaluation
+EAL 4 augmenté
+ALC_DVS.2, ATE_DPT.2, AVA_VAN.5
+Développeurs
+Oberthur Technologies
+50 quai Michelet
+92300 Levallois-Perret, France
+Inside Secure
+Maxwell Building – Scottish Enterprise
+Technology Park - East Kilbride – Glasgow
+G75 0QF - Ecosse
+Commanditaire
+Oberthur Technologies
+50 quai Michelet
+92300 Levallois-Perret, France
+Centre d’évaluation
+THALES (TCS – CNES)
+18 avenue Edouard Belin, BPI1414, 31401 Toulouse Cedex 9, France
+Accords de reconnaissance applicables
+CCRA
+Le produit est reconnu au niveau EAL4.
+SOG-IS

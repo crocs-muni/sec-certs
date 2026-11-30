@@ -1,0 +1,2284 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.10.0",
+ "name": "cert_report",
+ "pages": {
+  "1": {
+   "page_no": 1,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "2": {
+   "page_no": 2,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "3": {
+   "page_no": 3,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "4": {
+   "page_no": 4,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "5": {
+   "page_no": 5,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "6": {
+   "page_no": 6,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  }
+ },
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "label": "section_header",
+   "text": "PREMIER MINISTRE",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 229.92022398187362,
+      "t": 710.6237157504,
+      "r": 368.63840042142095,
+      "b": 700.1557843592434,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/1",
+   "label": "text",
+   "text": "Secrétariat général de la défense et de la sécurité",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 134.39994624,
+      "t": 684.254206298208,
+      "r": 430.07571141655035,
+      "b": 672.0067265705547,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/2",
+   "label": "text",
+   "text": "Agence nationale de la sécurité des systèmes d'info",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 131.6405045477771,
+      "t": 656.174217530208,
+      "r": 430.68171354357736,
+      "b": 643.9267378025547,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/3",
+   "label": "text",
+   "text": "nationale rmation",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 406.6801845518611,
+      "t": 684.254206298208,
+      "r": 467.038043184708,
+      "b": 643.9267378025547,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/4",
+   "label": "section_header",
+   "text": "Rapport de certification ANSSI-CC-2016/04",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 128.1602309568871,
+      "t": 606.3677574528,
+      "r": 472.0176458611791,
+      "b": 590.3337960772217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/5",
+   "label": "section_header",
+   "text": "Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 117.83985205494032,
+      "t": 564.9677740128001,
+      "r": 488.46570848882163,
+      "b": 507.53382919722173,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/6",
+   "label": "text",
+   "text": "(Version du patch : 1.3)",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 237.359905056,
+      "t": 498.3918006432,
+      "r": 361.3180869607953,
+      "b": 487.70249305948107,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/7",
+   "label": "text",
+   "text": "Paris, le 9 février 2016",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 283.679841621018,
+      "t": 377.39584904159994,
+      "r": 401.6120286455018,
+      "b": 367.0702309170904,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/8",
+   "label": "text",
+   "text": "Le directeur général de l'agence nationale de la sécurité des systèmes d'information",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 262.56031794883086,
+      "t": 335.9958656015999,
+      "r": 479.0097235021266,
+      "b": 311.87025299709035,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/9",
+   "label": "text",
+   "text": "Guillaume POUPARD [ O R I G I N A L   S I G N E ]",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 332.2799890879512,
+      "t": 267.10389315840007,
+      "r": 470.99804160070795,
+      "b": 242.8359672872433,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/10",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2016/04",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 92.51996299199999,
+      "t": 780.433207826592,
+      "r": 274.1683708472683,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/11",
+   "label": "page_header",
+   "text": "Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 288.48022103964536,
+      "t": 791.953203218592,
+      "r": 538.1686500332994,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/12",
+   "label": "section_header",
+   "text": "Avertissement",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 242.879902848,
+      "t": 754.9276980288,
+      "r": 357.29730918485785,
+      "b": 738.8937366532217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/13",
+   "label": "text",
+   "text": "Ce rapport est destiné à fournir aux commanditaires  un document leur permettant d'attester du niveau  de  sécurité  offert  par  le  produit  dans  les  c onditions  d'utilisation  ou  d'exploitation définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l'acquéreur potentiel du produit les conditions dan s lesquelles il pourra exploiter ou utiliser le produit de manière à se trouver dans les conditions  d'utilisation pour lesquelles le produit a été évalué et certifié ; c'est pourquoi ce rapport de certification doit être lu conjointement aux guides d'utilisation et d'administration évalués ai nsi qu'à la cible de sécurité du produit qui décrit les menaces, les hypothèses sur l'environnem ent et les conditions d'emploi présupposées afin que l'utilisateur  puisse  juger  de l'adéquation  du  produit  à  son  besoin  en termes d'objectifs de sécurité.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 71.03997158399999,
+      "t": 711.8237152703999,
+      "r": 542.3168195652709,
+      "b": 577.1558335592438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/14",
+   "label": "text",
+   "text": "La certification ne constitue pas en soi une recommandation du produit par l'agence nationale de la sécurité des systèmes d'information (ANSSI), et ne garantit pas que le produit certifié soit totalement exempt de vulnérabilités exploitabl es.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 71.03997158400004,
+      "t": 560.0237759904004,
+      "r": 530.9718709851019,
+      "b": 521.9558556392439,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/15",
+   "label": "text",
+   "text": "Toute correspondance relative à ce rapport doit êtr e adressée au :",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 141.95997569498707,
+      "t": 270.2238919104004,
+      "r": 460.0521751080257,
+      "b": 259.7559605192437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/16",
+   "label": "text",
+   "text": "Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'info rmation Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 155.40013593992083,
+      "t": 242.6239029504003,
+      "r": 443.27809308052383,
+      "b": 176.95599363924362,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/17",
+   "label": "text",
+   "text": "certification@ssi.gouv.fr",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 237.959904816,
+      "t": 159.8239360704,
+      "r": 360.598085760708,
+      "b": 149.35600467924337,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/18",
+   "label": "text",
+   "text": "La reproduction de ce document sans altération ni c oupure est autorisée.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 124.32038725182517,
+      "t": 87.82416487032003,
+      "r": 474.23804030470797,
+      "b": 77.35603347924337,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/19",
+   "label": "page_footer",
+   "text": "Page 2 sur 22",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 52.08265916692801,
+      "r": 116.3688117772382,
+      "b": 45.06914513485299,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/20",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.017",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 438.23998975593395,
+      "t": 53.35369865851203,
+      "r": 527.1282602886115,
+      "b": 44.66531560385192,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/21",
+   "label": "page_header",
+   "text": "Application IAS V4.2.0.B sur la plateforme JavaCard",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 803.473198610592,
+      "r": 288.08853501653994,
+      "b": 794.7848155559319,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/22",
+   "label": "page_header",
+   "text": "ouverte MultiApp V3.1 masquée sur le composant P60D144PVA",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.03997158400001,
+      "t": 791.953203218592,
+      "r": 278.1355898864012,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/23",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2016/04",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 320.39967085808047,
+      "t": 780.433207826592,
+      "r": 499.6164737944772,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/24",
+   "label": "text",
+   "text": "Référence du rapport de certification",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 753.0616987752001,
+      "r": 225.61415885326088,
+      "b": 744.7367021051999,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/25",
+   "label": "text",
+   "text": "Nom du produit",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 715.5017137991999,
+      "r": 135.1005132307261,
+      "b": 707.1767171291999,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/26",
+   "label": "section_header",
+   "text": "Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 97.319961072,
+      "t": 699.4877202048001,
+      "r": 513.2973029129967,
+      "b": 642.0537753892218,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/27",
+   "label": "text",
+   "text": "Référence/version du produit Version de l'application IAS : 4.2.0.B",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 636.5417453832,
+      "r": 193.0941613496724,
+      "b": 628.2167487132,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/28",
+   "label": "text",
+   "text": "Version de l'application MOCA Server : 1.0",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 180.83991696060428,
+      "t": 603.6807185276159,
+      "r": 428.5178865128367,
+      "b": 592.1362663371995,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/29",
+   "label": "text",
+   "text": "Version de la plateforme Java Card MultiApp : 3.1 Version du patch : 1.3",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 98.51992871881276,
+      "t": 589.2077643168,
+      "r": 512.0972166610314,
+      "b": 573.1738029412217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/30",
+   "label": "text",
+   "text": "Conformité à un profil de protection",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 568.8617724551999,
+      "r": 215.55360764969433,
+      "b": 560.5367757851999,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/31",
+   "label": "text",
+   "text": "Protection profiles for secure signature creation device - Part 2 : Device with key generation, version 2.0.1,",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 78.59996856,
+      "t": 554.000738399616,
+      "r": 530.7573606686082,
+      "b": 527.4562922091995,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/32",
+   "label": "text",
+   "text": "maintenu sous la référence [PP-SSCD-Part2].",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 176.879784211858,
+      "t": 524.1207503516159,
+      "r": 441.130035046335,
+      "b": 512.5762981611996,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/33",
+   "label": "text",
+   "text": "Protection profiles for secure signature creation device - Part 3 : Device with key import, version 1.0.2, certifié sous la référence [PP-SSCD-Part3].",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 78.59976867487994,
+      "t": 497.120761151616,
+      "r": 530.7571719356387,
+      "b": 455.6963209131996,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/34",
+   "label": "text",
+   "text": "Protection profiles for secure signature creation device - Part 4: Extension for device with key generation and trusted communication with certificate generation application, Version 1.0.1,",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 76.55944131201116,
+      "t": 440.24078390361603,
+      "r": 532.7968096798279,
+      "b": 398.8163436651996,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/35",
+   "label": "text",
+   "text": "certifié sous la référence [PP-SSCD-Part4].",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 183.71875365166912,
+      "t": 395.48080180761605,
+      "r": 438.61518511837835,
+      "b": 383.93634961719965,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/36",
+   "label": "text",
+   "text": "Protection profiles for secure signature creation device - Part 5: Extension for device with key generation and trusted communication with signature creation application, Version 1.0.1,",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 85.19857614295587,
+      "t": 368.48081260761603,
+      "r": 524.156014542135,
+      "b": 327.0563723691996,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/37",
+   "label": "text",
+   "text": "certifié sous la référence [PP-SSCD-Part5].",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 183.71785416862895,
+      "t": 323.60083055961604,
+      "r": 438.61428563533815,
+      "b": 312.0563783691996,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/38",
+   "label": "text",
+   "text": "Protection profiles for secure signature creation device - Part 6: Extension for device with key import and trusted communication with signature creation application, Version 1.0.4,",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 86.63784894984654,
+      "t": 296.720841311616,
+      "r": 522.7152978364562,
+      "b": 255.2964010731996,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/39",
+   "label": "text",
+   "text": "certifié sous la référence [PP-SSCD-Part6].",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 183.71795411118896,
+      "t": 251.84085926361604,
+      "r": 438.6143855778982,
+      "b": 240.2964070731996,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/40",
+   "label": "text",
+   "text": "Critères d'évaluation et version",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 220.0219119912,
+      "r": 199.13731541846224,
+      "b": 211.69691532119998,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/41",
+   "label": "section_header",
+   "text": "Critères Communs version 3.1 révision 4",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 146.639941344,
+      "t": 204.00791839680005,
+      "r": 474.11751436244884,
+      "b": 187.97395702122162,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/42",
+   "label": "text",
+   "text": "Niveau d'évaluation",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 182.4619270152,
+      "r": 154.13735082874922,
+      "b": 174.13693034519997,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/43",
+   "label": "section_header",
+   "text": "ANSSI-CC-2016/04",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 228.11990875200001,
+      "t": 737.0477051808,
+      "r": 382.61730328146297,
+      "b": 721.0137438052217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/44",
+   "label": "text",
+   "text": "EAL 5 augmenté",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 241.679903328,
+      "t": 166.75897329638406,
+      "r": 374.3853981347084,
+      "b": 151.58015652750316,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/45",
+   "label": "text",
+   "text": "ALC_DVS.2, AVA_VAN.5",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 205.79996828457976,
+      "t": 144.84794206080005,
+      "r": 404.9372595250314,
+      "b": 128.81398068522162,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/46",
+   "label": "text",
+   "text": "Développeurs",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 123.54195058319999,
+      "r": 133.61739436865204,
+      "b": 115.21695391319997,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/47",
+   "label": "section_header",
+   "text": "Gemalto",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 154.079938368,
+      "t": 107.52815698871996,
+      "r": 224.5773587753419,
+      "b": 91.49419561314164,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/48",
+   "label": "text",
+   "text": "6 rue de la Verrerie, 92197 Meudon cedex, France",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 112.31998583698771,
+      "t": 85.35216585911996,
+      "r": 266.2173150130314,
+      "b": 59.574208381141716,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/49",
+   "label": "section_header",
+   "text": "NXP Semiconductors",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 336.83986526399997,
+      "t": 107.52815698871996,
+      "r": 505.8572370091324,
+      "b": 91.49419561314164,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/50",
+   "label": "text",
+   "text": "Box 54 02 40,",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 385.079845968,
+      "t": 85.35216585911996,
+      "r": 456.1180508040809,
+      "b": 74.66285827540116,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/51",
+   "label": "text",
+   "text": "D-22502 Hambourg, Allemagne",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 338.03983478601197,
+      "t": 75.60816975672003,
+      "r": 504.77721958903135,
+      "b": 59.574208381141716,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/52",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.017",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 52.08265916692801,
+      "r": 159.44881310805357,
+      "b": 45.06914513485299,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/53",
+   "label": "page_footer",
+   "text": "Page 3 sur 22",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 481.31988541396885,
+      "t": 52.08265916692801,
+      "r": 526.6487689979218,
+      "b": 45.06914513485299,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/54",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2016/04",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 92.51996299199999,
+      "t": 780.433207826592,
+      "r": 274.1683708472683,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/55",
+   "label": "page_header",
+   "text": "Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 288.48022103964536,
+      "t": 791.953203218592,
+      "r": 538.1686500332994,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/56",
+   "label": "text",
+   "text": "SOG-IS",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 390.59984376,
+      "t": 615.4877538048,
+      "r": 451.6020778466895,
+      "b": 599.4537924292217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/57",
+   "label": "text",
+   "text": "CCRA",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 159.59993616,
+      "t": 615.4877538048,
+      "r": 216.0573504584508,
+      "b": 599.4537924292217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/58",
+   "label": "page_footer",
+   "text": "Page 4 sur 22",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 52.08265916692801,
+      "r": 116.3688117772382,
+      "b": 45.06914513485299,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/59",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.017",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 438.23998975593395,
+      "t": 53.35369865851203,
+      "r": 527.1282602886115,
+      "b": 44.66531560385192,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/60",
+   "label": "page_header",
+   "text": "Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 803.473198610592,
+      "r": 288.08853501653994,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/61",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2016/04",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 320.39967085808047,
+      "t": 780.433207826592,
+      "r": 499.6164737944772,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/62",
+   "label": "section_header",
+   "text": "La certification",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 711.210755515584,
+      "r": 166.70794901474977,
+      "b": 698.7042656426329,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/63",
+   "label": "text",
+   "text": "La  certification  de  la  sécurité  offerte  par  les  pro duits  et  les  systèmes  des  technologies  de l'information est  régie  par  le  décret  2002-535  du  1 8  avril  2002  modifié.  Ce  décret  indique que :",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 71.03997158399999,
+      "t": 689.7437241023999,
+      "r": 534.3061659352219,
+      "b": 651.6758037512434,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/64",
+   "label": "list_item",
+   "text": "L'agence nationale de la sécurité des systèmes d'in formation élabore les rapports de certification .  Ces  rapports  précisent  les  caractéristiques  des  o bjectifs  de  sécurité proposés. Ils peuvent comporter tout avertissement  que ses rédacteurs estiment utile de mentionner  pour  des  raisons  de  sécurité.  Ils  sont,  au  choix  des  commanditaires, communiqués ou non à des tiers ou rendus publics (a rticle 7).",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 89.03993813001048,
+      "t": 651.559739376,
+      "r": 534.3061095325415,
+      "b": 581.8358316872435,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/65",
+   "label": "list_item",
+   "text": "Les certificats délivrés par le Premier ministre attestent que l'e xemplaire des produits ou systèmes soumis à évaluation répond aux caractér istiques de sécurité spécifiées. Ils attestent également que les évaluations ont été con duites conformément aux règles et normes en vigueur, avec la compétence et l'impartia lité requises (article 8).",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 89.04009803554642,
+      "t": 581.7197673120003,
+      "r": 540.9740187628872,
+      "b": 525.7958541032438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/66",
+   "label": "text",
+   "text": "Les procédures de certification sont disponibles su r le site Internet www.ssi.gouv.fr.",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 71.040491276992,
+      "t": 508.66379653440043,
+      "r": 477.9580269370127,
+      "b": 498.19586514324334,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/67",
+   "label": "section_header",
+   "text": "Préface",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 268.79989248,
+      "t": 754.9276980288,
+      "r": 337.2658773583019,
+      "b": 738.8937366532217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/68",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.017",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 52.08265916692801,
+      "r": 159.44881310805357,
+      "b": 45.06914513485299,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/69",
+   "label": "page_footer",
+   "text": "Page 5 sur 22",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 481.31988541396885,
+      "t": 52.08265916692801,
+      "r": 526.6487689979218,
+      "b": 45.06914513485299,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/70",
+   "label": "page_header",
+   "text": "Rapport de certification ANSSI-CC-2016/04",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 92.51996299199999,
+      "t": 780.433207826592,
+      "r": 274.1683708472683,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/71",
+   "label": "page_header",
+   "text": "Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 288.48022103964536,
+      "t": 791.953203218592,
+      "r": 538.1686500332994,
+      "b": 771.744824771932,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/72",
+   "label": "section_header",
+   "text": "Table des matières",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 225.839909664,
+      "t": 754.9276980288,
+      "r": 378.34899937089693,
+      "b": 738.8937366532217,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/73",
+   "label": "page_footer",
+   "text": "Page 6 sur 22",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 71.039971584,
+      "t": 52.08265916692801,
+      "r": 116.3688117772382,
+      "b": 45.06914513485299,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/74",
+   "label": "page_footer",
+   "text": "ANSSI-CC-CER-F-07.017",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 438.23998975593395,
+      "t": 53.35369865851203,
+      "r": 527.1282602886115,
+      "b": 44.66531560385192,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "self_ref": "#/tables/0",
+   "label": "table",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 65.9902114868164,
+      "t": 760.4189529418945,
+      "r": 539.6039428710938,
+      "b": 528.0178833007812,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ],
+   "data": {
+    "num_rows": 4,
+    "num_cols": 2,
+    "table_cells": [
+     {
+      "text": "Commanditaire Gemalto 6 rue de la Verrerie, 92197 Meudon cedex, France",
+      "bbox": {
+       "l": 71.039971584,
+       "t": 87.97830160880005,
+       "r": 377.6847855498822,
+       "b": 150.53758844451886,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Centre d'évaluation",
+      "bbox": {
+       "l": 71.039971584,
+       "t": 156.13827434480004,
+       "r": 150.63791943413753,
+       "b": 164.46327101480006,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Serma Technologies",
+      "bbox": {
+       "l": 225.839909664,
+       "t": 172.1522679392001,
+       "r": 380.437876807863,
+       "b": 188.18622931477842,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Accords de reconnaissance applicables CCRA",
+      "bbox": {
+       "l": 71.039971584,
+       "t": 210.37825264880007,
+       "r": 229.25679008800785,
+       "b": 242.54620757077828,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "SOG-IS",
+      "bbox": {
+       "l": 390.59984376,
+       "t": 226.51224619519996,
+       "r": 451.6020778466895,
+       "b": 242.54620757077828,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     }
+    ]
+   }
+  },
+  {
+   "self_ref": "#/tables/1",
+   "label": "document_index",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.34098815917969,
+      "t": 713.1600189208984,
+      "r": 524.6485595703125,
+      "b": 364.3810729980469,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ],
+   "data": {
+    "num_rows": 24,
+    "num_cols": 3,
+    "table_cells": [
+     {
+      "text": "1.1.",
+      "bbox": {
+       "l": 83.03913698703181,
+       "t": 148.571797371392,
+       "r": 99.59748187773,
+       "b": 158.20229425125615,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "PRESENTATION DU PRODUIT ..................................................................................................",
+      "bbox": {
+       "l": 119.03908173004817,
+       "t": 148.571797371392,
+       "r": 516.2379050834331,
+       "b": 158.20229425125615,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 518.5195444836979,
+       "t": 148.571797371392,
+       "r": 524.0362413170184,
+       "b": 158.20229425125615,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2. 1.2.1.",
+      "bbox": {
+       "l": 83.04011083194239,
+       "t": 161.29179228339206,
+       "r": 119.87798292335442,
+       "b": 183.49071587819674,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "DESCRIPTION DU PRODUIT .....................................................................................................",
+      "bbox": {
+       "l": 119.04005557495874,
+       "t": 161.29179228339206,
+       "r": 516.2378755099277,
+       "b": 170.9222891632561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 518.5197636542143,
+       "t": 161.29179228339206,
+       "r": 524.0364604875348,
+       "b": 170.9222891632561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Introduction ....................................................................................................................... 7",
+      "bbox": {
+       "l": 131.03958635648445,
+       "t": 173.9911472036481,
+       "r": 524.0358984800416,
+       "b": 183.49071587819674,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.2.",
+      "bbox": {
+       "l": 95.03934179298798,
+       "t": 186.71114211564804,
+       "r": 119.8776831028743,
+       "b": 196.2107107901968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Identification du produit ....................................................................................................",
+      "bbox": {
+       "l": 131.03928653600434,
+       "t": 186.71114211564804,
+       "r": 516.2374127129507,
+       "b": 196.2107107901968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 518.5190521132156,
+       "t": 186.71114211564804,
+       "r": 524.035748946536,
+       "b": 196.2107107901968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.3.",
+      "bbox": {
+       "l": 95.03914191266801,
+       "t": 199.31113707564816,
+       "r": 119.87748322255433,
+       "b": 208.8107057501968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Services de sécurité .............................. .............................................................................",
+      "bbox": {
+       "l": 131.03908665568437,
+       "t": 199.31113707564816,
+       "r": 516.2364964692391,
+       "b": 208.8107057501968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "8",
+      "bbox": {
+       "l": 518.5181358695039,
+       "t": 199.31113707564816,
+       "r": 524.0348327028244,
+       "b": 208.8107057501968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.4.",
+      "bbox": {
+       "l": 95.03824245122789,
+       "t": 211.91113203564817,
+       "r": 119.87658619949421,
+       "b": 221.41070071019692,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Architecture .......................................................................................................................",
+      "bbox": {
+       "l": 131.03818719424424,
+       "t": 211.91113203564817,
+       "r": 516.2361630842162,
+       "b": 221.41070071019692,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "8",
+      "bbox": {
+       "l": 518.517802484481,
+       "t": 211.91113203564817,
+       "r": 524.0344993178014,
+       "b": 221.41070071019692,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.5.",
+      "bbox": {
+       "l": 95.03794263074776,
+       "t": 224.6311269476481,
+       "r": 119.87628394063408,
+       "b": 234.13069562219687,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Cycle de vie ........................................................................................................................",
+      "bbox": {
+       "l": 131.0378873737641,
+       "t": 224.6311269476481,
+       "r": 516.2355050820403,
+       "b": 234.13069562219687,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "8",
+      "bbox": {
+       "l": 518.5171444823052,
+       "t": 224.6311269476481,
+       "r": 524.0338413156255,
+       "b": 234.13069562219687,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.6.",
+      "bbox": {
+       "l": 95.03734298978763,
+       "t": 237.23112190764823,
+       "r": 119.87568429967396,
+       "b": 246.73069058219687,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Configuration évaluée ............................. ........................................................................",
+      "bbox": {
+       "l": 131.037287732804,
+       "t": 237.23112190764823,
+       "r": 510.7147946135161,
+       "b": 246.73069058219687,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "13",
+      "bbox": {
+       "l": 512.996434013781,
+       "t": 237.23112190764823,
+       "r": 524.0331089344645,
+       "b": 246.73069058219687,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2. L'EVALUATION ....................................................................................................................... 14",
+      "bbox": {
+       "l": 71.03681350020324,
+       "t": 255.93719442521626,
+       "r": 524.0328335339229,
+       "b": 265.77135740223764,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.1.",
+      "bbox": {
+       "l": 83.03647860403522,
+       "t": 274.4517470193922,
+       "r": 99.59482349473342,
+       "b": 284.08224389925635,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "REFERENTIELS D'EVALUATION ............................................................................................",
+      "bbox": {
+       "l": 119.03642334705158,
+       "t": 274.451747019392,
+       "r": 510.71753135206063,
+       "b": 284.08224389925635,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "14",
+      "bbox": {
+       "l": 512.9991707523254,
+       "t": 274.451747019392,
+       "r": 524.035845673009,
+       "b": 284.0822438992561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.",
+      "bbox": {
+       "l": 83.0392916162701,
+       "t": 287.051741979392,
+       "r": 99.5976365069683,
+       "b": 296.68223885925613,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "TRAVAUX D'EVALUATION ................................................................................................... 14",
+      "bbox": {
+       "l": 119.03923635928645,
+       "t": 287.051741979392,
+       "r": 524.0369624051312,
+       "b": 296.68223885925613,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.3.",
+      "bbox": {
+       "l": 83.04031270246163,
+       "t": 299.77173689139204,
+       "r": 99.59865759315983,
+       "b": 309.4022337712562,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "COTATION DES MECANISMES CRYPTOGRAPHIQUES SELON LES REFERENTIELS TECHNIQUES",
+      "bbox": {
+       "l": 119.04025744547798,
+       "t": 299.77173689139204,
+       "r": 516.6804754048234,
+       "b": 309.4022337712562,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "DE L'ANSSI ...................................................................................................................................... 14",
+      "bbox": {
+       "l": 83.03980346906528,
+       "t": 312.3717318513919,
+       "r": 524.0353821632691,
+       "b": 322.0022287312561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.4.",
+      "bbox": {
+       "l": 83.03874319848947,
+       "t": 325.091726763392,
+       "r": 99.59708808918768,
+       "b": 334.7222236432561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANALYSE DU GENERATEUR D'ALEAS ................................................................................... 15",
+      "bbox": {
+       "l": 119.03868794150583,
+       "t": 325.091726763392,
+       "r": 524.0364367133244,
+       "b": 334.7222236432561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "LA CERTIFICATION ............................................................................................................... 16",
+      "bbox": {
+       "l": 95.03982203075596,
+       "t": 343.777159289216,
+       "r": 524.0362955709544,
+       "b": 353.6113222662373,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.1.",
+      "bbox": {
+       "l": 83.03990707652375,
+       "t": 362.291711883392,
+       "r": 99.59825196722194,
+       "b": 371.9222087632561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "CONCLUSION ........................................................................................................................ 16",
+      "bbox": {
+       "l": 119.0398518195401,
+       "t": 362.291711883392,
+       "r": 524.0358379267537,
+       "b": 371.92220876325615,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.2.",
+      "bbox": {
+       "l": 83.03935048884644,
+       "t": 375.01170679539206,
+       "r": 99.59769537954463,
+       "b": 384.64220367525616,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "RESTRICTIONS D'USAGE ....................................................................................................... 16",
+      "bbox": {
+       "l": 119.03929523186278,
+       "t": 375.011706795392,
+       "r": 524.0365795897216,
+       "b": 384.64220367525616,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3. RECONNAISSANCE DU",
+      "bbox": {
+       "l": 83.03999947258696,
+       "t": 387.61170175539206,
+       "r": 216.49337172160486,
+       "b": 397.2421986352561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "CERTIFICAT ......................................................................................",
+      "bbox": {
+       "l": 218.75910304641144,
+       "t": 387.61170175539206,
+       "r": 510.71772878101615,
+       "b": 397.2421986352561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "17",
+      "bbox": {
+       "l": 512.999368181281,
+       "t": 387.61170175539206,
+       "r": 524.0360431019647,
+       "b": 397.2421986352561,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3.1. Reconnaissance européenne (SOG-IS)",
+      "bbox": {
+       "l": 95.0391537723232,
+       "t": 400.43105662764805,
+       "r": 303.3804014336608,
+       "b": 409.9306253021968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "...........................................................................",
+      "bbox": {
+       "l": 304.02627489412225,
+       "t": 400.43105662764805,
+       "r": 510.7168962054471,
+       "b": 409.9306253021968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "17",
+      "bbox": {
+       "l": 512.9985356057119,
+       "t": 400.43105662764805,
+       "r": 524.0352105263955,
+       "b": 409.9306253021968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3.2. Reconnaissance internationale critères communs (CCRA)",
+      "bbox": {
+       "l": 95.03845419120304,
+       "t": 413.0310515876481,
+       "r": 385.8721170753652,
+       "b": 422.5306202621968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": ".............................................",
+      "bbox": {
+       "l": 386.51800962359766,
+       "t": 413.0310515876481,
+       "r": 510.7158854840651,
+       "b": 422.5306202621968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "17",
+      "bbox": {
+       "l": 512.9975248843299,
+       "t": 413.0310515876481,
+       "r": 524.0341998050135,
+       "b": 422.5306202621968,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEXE 1. NIVEAU D'EVALUATION DU PRODUIT .............................................................. 18",
+      "bbox": {
+       "l": 71.0383244622588,
+       "t": 431.7371241052161,
+       "r": 524.0338940117897,
+       "b": 441.5712870822374,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 21,
+      "end_row_offset_idx": 22,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEXE 2. REFERENCES DOCUMENTAIRES DU PRODUIT EVALUE ............................",
+      "bbox": {
+       "l": 71.03752494097859,
+       "t": 450.3371166652161,
+       "r": 510.71565459111383,
+       "b": 460.17127964223744,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 22,
+      "end_row_offset_idx": 23,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "19",
+      "bbox": {
+       "l": 512.9972939913787,
+       "t": 450.3371166652161,
+       "r": 524.0339689120622,
+       "b": 460.17127964223744,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 22,
+      "end_row_offset_idx": 23,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEXE 3. REFERENCES LIEES A LA CERTIFICATION ....................................................",
+      "bbox": {
+       "l": 71.03772482129867,
+       "t": 468.9371092252161,
+       "r": 510.71577155676,
+       "b": 478.77127220223747,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 23,
+      "end_row_offset_idx": 24,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "21",
+      "bbox": {
+       "l": 512.9974109570248,
+       "t": 468.9371092252161,
+       "r": 524.0340858777084,
+       "b": 478.77127220223747,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 23,
+      "end_row_offset_idx": 24,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     }
+    ]
+   }
+  }
+ ]
+}

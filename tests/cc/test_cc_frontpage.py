@@ -1,3 +1,4 @@
+import json
 from collections.abc import Generator
 from importlib.resources import as_file, files
 from pathlib import Path
@@ -1268,3 +1269,934 @@ def test_anssi_product_resembling_an_id_fragment_is_kept(anssi_parser: AnssiFron
 
     assert items[constants.TAG_CERT_ID] == "ANSSI-CC-2016/20"
     assert items[constants.TAG_CERT_ITEM] == "TPM 2.0 v1/12M10"
+
+
+# ANSSI summary table (page 3, 4 or 5): the six fields read off the table pages of the PDFs. Organisations are
+# the first line of their cell (side-by-side developers joined with ", "), the other fields the whole cell.
+_ANSSI_TABLE_TAGS = (
+    constants.TAG_DEVELOPER,
+    constants.TAG_SPONSOR,
+    constants.TAG_EVAL_FACILITY,
+    constants.TAG_CC_VERSION,
+    constants.TAG_CC_SECURITY_LEVEL,
+    constants.TAG_REFERENCED_PROTECTION_PROFILES,
+)
+
+ANSSI_TABLE_2006_EN_EXPECTED = {
+    constants.TAG_CERT_ID: "Certification Report 2006/30",
+    constants.TAG_DEVELOPER: "ATMEL Smart Card ICs",
+    constants.TAG_SPONSOR: "ATMEL Smart Card ICs",
+    constants.TAG_EVAL_FACILITY: "CEA - LETI",
+    constants.TAG_CC_VERSION: "Common Criteria version 2.3 Compliant with ISO 15408:2005",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL 4 augmented ADV_IMP.2, ALC_DVS.2, AVA_MSU.3, AVA_VLA.4",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: "PP/9806",
+}
+
+ANSSI_TABLE_2012_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2011/80",
+    constants.TAG_DEVELOPER: "Gemalto, Infineon Technologies AG",
+    constants.TAG_SPONSOR: "Gemalto",
+    constants.TAG_EVAL_FACILITY: "Serma Technologies",
+    constants.TAG_CC_VERSION: "Critères Communs version 3.1 révision 3",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL 4 augmenté ALC_DVS.2, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+        "ANSSI-CC-PP-2010/06, [PP SAC], version 1.00 Protection Profile – Machine Readable Travel Document – "
+        "SAC (PACE V2) Supplemental Access Control"
+    ),
+}
+
+# The table is alone on page 4, after the "Avertissement" page
+ANSSI_TABLE_2015_P4_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2015/32",
+    constants.TAG_DEVELOPER: "Gemalto, Infineon Technologies AG",
+    constants.TAG_SPONSOR: "Gemalto",
+    constants.TAG_EVAL_FACILITY: "Serma technologies",
+    constants.TAG_CC_VERSION: "Critères Communs version 3.1 révision 4",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL 5 augmenté ALC_DVS.2, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+        "Machine Readable Travel Document with „ICAO Application”, Extended Access Control with PACE (EAC PP) "
+        "Version 1.3.2, BSI-CC-PP-0056-V2-2012-MA-02 Machine Readable Travel Document using Standard Inspection "
+        "Procedure with PACE (PACE PP) Version 1.0, BSI-CC-PP-0068-V2-2011"
+    ),
+}
+
+_ANSSI_SSCD_PP = "Protection profiles for secure signature creation device –"
+
+# The table spills from page 3 to page 4 after the developers
+ANSSI_TABLE_2016_SPILL_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2016/04",
+    constants.TAG_DEVELOPER: "Gemalto, NXP Semiconductors",
+    constants.TAG_SPONSOR: "Gemalto",
+    constants.TAG_EVAL_FACILITY: "Serma Technologies",
+    constants.TAG_CC_VERSION: "Critères Communs version 3.1 révision 4",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL 5 augmenté ALC_DVS.2, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+        f"{_ANSSI_SSCD_PP} Part 2 : Device with key generation, version 2.0.1, maintenu sous la référence "
+        f"[PP-SSCD-Part2]. {_ANSSI_SSCD_PP} Part 3 : Device with key import, version 1.0.2, certifié sous la "
+        f"référence [PP-SSCD-Part3]. {_ANSSI_SSCD_PP} Part 4: Extension for device with key generation and trusted "
+        "communication with certificate generation application, Version 1.0.1, certifié sous la référence "
+        f"[PP-SSCD-Part4]. {_ANSSI_SSCD_PP} Part 5: Extension for device with key generation and trusted "
+        "communication with signature creation application, Version 1.0.1, certifié sous la référence "
+        f"[PP-SSCD-Part5]. {_ANSSI_SSCD_PP} Part 6: Extension for device with key import and trusted communication "
+        "with signature creation application, Version 1.0.4, certifié sous la référence [PP-SSCD-Part6]."
+    ),
+}
+
+# An English table without a protection profile row
+ANSSI_TABLE_2020_EN_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC 2022/05",
+    constants.TAG_DEVELOPER: "APPLE INC",
+    constants.TAG_SPONSOR: "APPLE INC",
+    constants.TAG_EVAL_FACILITY: "THALES / CNES",
+    constants.TAG_CC_VERSION: "Common Criteria version 3.1 revision 5",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL 2 augmented with ADV_FSP.3, ALC_FLR.3",
+}
+
+_ANSSI_TPM_PP = (
+    "Protection Profile PC Client Specific TPM PP PCCS TPM F2.0 L0 r1.59 V1.3, certifié ANSSI-CC-PP-2021/02 le "
+    "30 novembre 2021 avec conformité aux packages : “ECDAA Optional Package”"
+)
+
+ANSSI_TABLE_2024_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2024/04",
+    constants.TAG_DEVELOPER: "STMICROELECTRONICS GRAND OUEST SAS",
+    constants.TAG_SPONSOR: "STMICROELECTRONICS GRAND OUEST SAS",
+    constants.TAG_EVAL_FACILITY: "THALES / CNES",
+    constants.TAG_CC_VERSION: "Critères Communs version 3.1 révision 5",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL4 augmenté ALC_DVS.2, ALC_FLR.1, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: _ANSSI_TPM_PP,
+}
+
+# The table sits under "1 Résumé" on page 5 and spills to page 6 before the evaluation facility
+ANSSI_TABLE_2025_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2020/24-R02",
+    constants.TAG_DEVELOPER: "STMICROELECTRONICS",
+    constants.TAG_SPONSOR: "STMICROELECTRONICS",
+    constants.TAG_EVAL_FACILITY: "THALES / CNES",
+    constants.TAG_CC_VERSION: "Critères Communs version 3.1 révision 5",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL5 augmenté ALC_DVS.2, ALC_FLR.2, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+        "Security IC Platform Protection Profile with Augmentation Packages, version 1.0 certifié "
+        "BSI-CC-PP-0084-2014 le 19 février 2014 avec conformité aux packages : "
+        "“Loader dedicated for usage in Secured Environment only”"
+    ),
+}
+
+# Bilingual labels; all three organisations are on page 6
+ANSSI_TABLE_2026_EUCC_EXPECTED = {
+    constants.TAG_CERT_ID: "EUCC-3090-2026-02",
+    constants.TAG_DEVELOPER: "IN Smart Identity",
+    constants.TAG_SPONSOR: "IN Smart Identity",
+    constants.TAG_EVAL_FACILITY: "SERMA SAFETY & SECURITY",
+    constants.TAG_CC_VERSION: "ISO/IEC 15408-1:2009, 15408-2:2008 15408-3:2008 Critères Communs version 3.1 rev. 5",
+    constants.TAG_CC_SECURITY_LEVEL: (
+        "Elevé (High) / EAL4 augmenté (augmented) ADV_FSP.5, ADV_INT.2, ADV_TDS.4, ALC_CMS.5, ALC_DVS.2, "
+        "ALC_TAT.2, ATE_DPT.3, ALC_FLR.3"
+    ),
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+        'Machine Readable Travel Document with "ICAO Application", Basic Access Control version 1.10, '
+        "BSI-CC-PP-0055-2009"
+    ),
+}
+
+# The anssi_report_* fixtures carry pages one to three; the values are read off their page 3. Organisation names
+# go through the shared identity cleaning, which strips a trailing ")" as it does a trailing "."
+ANSSI_REPORT_2012_FR_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2012/10",
+    constants.TAG_DEVELOPER: "Oberthur Technologies, Inside Secure",
+    constants.TAG_SPONSOR: "Oberthur Technologies",
+    constants.TAG_EVAL_FACILITY: "THALES (TCS – CNES",
+    constants.TAG_CC_VERSION: "Critères Communs version 3.1 révision 3",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL 4 augmenté ALC_DVS.2, ATE_DPT.2, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+        "[BSI-PP-0005-2002] : SSCD Type 2, version 1.04 [BSI-PP-0006-2002] : SSCD Type 3, version 1.05"
+    ),
+}
+
+# "Request made by" and "Evaluation centre" labels. "Conformity with packages" is a row of its own (its label
+# sits in the label column), so the packages are not part of the protection profile.
+ANSSI_REPORT_2020_EN_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2020/20",
+    constants.TAG_DEVELOPER: "WISeKey",
+    constants.TAG_SPONSOR: "WISeKey",
+    constants.TAG_EVAL_FACILITY: "CEA- LETI",
+    constants.TAG_CC_VERSION: "Common Criteria version 3.1 revision 5",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL5 augmented ALC_DVS.2, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+        "Security IC Platform Protection Profile with Augmentation Packages BSI-CC-PP-0084-2014, version 1.0"
+    ),
+}
+
+ANSSI_REPORT_2024_FR_EXPECTED = {
+    **ANSSI_TABLE_2024_EXPECTED,
+    constants.TAG_CERT_ID: "ANSSI-CC-2024/05",
+}
+
+ANSSI_TABLE_REPORTS = [
+    ("anssi_table_2006_en", ANSSI_TABLE_2006_EN_EXPECTED),
+    ("anssi_table_2012", ANSSI_TABLE_2012_EXPECTED),
+    ("anssi_table_2015_p4", ANSSI_TABLE_2015_P4_EXPECTED),
+    ("anssi_table_2016_spill", ANSSI_TABLE_2016_SPILL_EXPECTED),
+    ("anssi_table_2020_en", ANSSI_TABLE_2020_EN_EXPECTED),
+    ("anssi_table_2024", ANSSI_TABLE_2024_EXPECTED),
+    ("anssi_table_2025", ANSSI_TABLE_2025_EXPECTED),
+    ("anssi_table_2026_eucc", ANSSI_TABLE_2026_EUCC_EXPECTED),
+    ("anssi_report_2012_fr", ANSSI_REPORT_2012_FR_EXPECTED),
+    ("anssi_report_2020_en", ANSSI_REPORT_2020_EN_EXPECTED),
+    ("anssi_report_2024_fr", ANSSI_REPORT_2024_FR_EXPECTED),
+]
+
+# Where the Docling text differs from the page. None marks a field whose text Docling lost, so the key must be
+# absent rather than filled with a neighbour's text.
+ANSSI_TABLE_STRUCTURED_OVERRIDES: dict[str, dict[str, str | None]] = {
+    # Docling detects a broken table: the labels "Developer(s)", "Sponsor" and "Evaluation facility" are gone, and
+    # one cell merges the CC version, most of the level and the developer's address
+    "anssi_table_2006_en": {
+        constants.TAG_DEVELOPER: None,
+        constants.TAG_SPONSOR: None,
+        constants.TAG_EVAL_FACILITY: None,
+        constants.TAG_CC_VERSION: None,
+        constants.TAG_CC_SECURITY_LEVEL: None,
+    },
+    # Docling writes the en dashes as hyphens
+    "anssi_table_2012": {
+        constants.TAG_REFERENCED_PROTECTION_PROFILES: ANSSI_TABLE_2012_EXPECTED[
+            constants.TAG_REFERENCED_PROTECTION_PROFILES
+        ].replace("–", "-"),
+    },
+    # Docling glues "(EAC PP)", the third line of the first profile, onto its first line and turns „ ” into ' '
+    "anssi_table_2015_p4": {
+        constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+            "Machine Readable Travel Document with (EAC PP) 'ICAO Application', Extended Access Control with PACE "
+            "Version 1.3.2, BSI-CC-PP-0056-V2-2012-MA-02 Machine Readable Travel Document using Standard "
+            "Inspection Procedure with PACE (PACE PP) Version 1.0, BSI-CC-PP-0068-V2-2011"
+        ),
+    },
+    # Docling writes the en dashes as hyphens
+    "anssi_table_2016_spill": {
+        constants.TAG_REFERENCED_PROTECTION_PROFILES: ANSSI_TABLE_2016_SPILL_EXPECTED[
+            constants.TAG_REFERENCED_PROTECTION_PROFILES
+        ].replace("–", "-"),
+    },
+    # Docling turns “ ” into ' '
+    "anssi_table_2024": {
+        constants.TAG_REFERENCED_PROTECTION_PROFILES: _ANSSI_TPM_PP.replace("“", "'").replace("”", "'"),
+    },
+    # Docling turns “ ” into ' ' and pads them with spaces
+    "anssi_table_2025": {
+        constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+            "Security IC Platform Protection Profile with Augmentation Packages, version 1.0 certifié "
+            "BSI-CC-PP-0084-2014 le 19 février 2014 avec conformité aux packages : "
+            "' Loader dedicated for usage in Secured Environment only '"
+        ),
+    },
+    # Docling pads the parentheses with spaces
+    "anssi_table_2026_eucc": {
+        constants.TAG_CC_SECURITY_LEVEL: (
+            "Elevé ( High ) / EAL4 augmenté ( augmented ) ADV_FSP.5, ADV_INT.2, ADV_TDS.4, ALC_CMS.5, ALC_DVS.2, "
+            "ALC_TAT.2, ATE_DPT.3, ALC_FLR.3"
+        ),
+    },
+    # Docling writes the en dash as a hyphen
+    "anssi_report_2012_fr": {constants.TAG_EVAL_FACILITY: "THALES (TCS - CNES"},
+    # The converters space these differently ("CEA- LETI" / "CEA - LETI", "EAL5" / "EAL 5"); this report's PDF
+    # is not in the survey set, so each converter's own spacing is expected
+    "anssi_report_2020_en": {
+        constants.TAG_EVAL_FACILITY: "CEA - LETI",
+        constants.TAG_CC_SECURITY_LEVEL: "EAL 5 augmented ALC_DVS.2, AVA_VAN.5",
+    },
+    "anssi_report_2024_fr": {
+        constants.TAG_REFERENCED_PROTECTION_PROFILES: _ANSSI_TPM_PP.replace("“", "'").replace("”", "'"),
+    },
+}
+
+ANSSI_TABLE_STRUCTURED_REPORTS = [
+    (
+        name,
+        {
+            tag: value
+            for tag, value in (expected | ANSSI_TABLE_STRUCTURED_OVERRIDES.get(name, {})).items()
+            if value is not None
+        },
+    )
+    for name, expected in ANSSI_TABLE_REPORTS
+]
+
+
+def _anssi_table_fields(items: dict) -> dict:
+    return {tag: items[tag] for tag in _ANSSI_TABLE_TAGS if tag in items}
+
+
+def _docling_page_one(document: dict) -> dict:
+    """The document cut down to its page-one text blocks."""
+    texts = [text for text in document["texts"] if (text.get("prov") or [{}])[0].get("page_no") == 1]
+    return {**document, "texts": texts, "tables": []}
+
+
+@pytest.mark.parametrize(("name", "expected"), ANSSI_TABLE_REPORTS)
+def test_anssi_table_text(anssi_parser: AnssiFrontpageParser, frontpage_dir: Path, name: str, expected: dict):
+    path = frontpage_dir / "pdftotext" / f"{name}.txt"
+    page_one = _parse_anssi_page(anssi_parser, path.read_text(encoding="utf-8").split("\f")[0])
+
+    items = anssi_parser.parse(path)
+
+    assert items.pop(constants.TAG_PARSE_STRATEGY) == "text"
+    assert _anssi_table_fields(items) == _anssi_table_fields(expected)
+    assert items[constants.TAG_CERT_ID] == expected[constants.TAG_CERT_ID]
+    # The table only adds its own fields; page one's stay as page one alone gives them
+    assert items == page_one | _anssi_table_fields(items)
+
+
+@pytest.mark.parametrize(("name", "expected"), ANSSI_TABLE_STRUCTURED_REPORTS)
+@pytest.mark.usefixtures("docling_converter")
+def test_anssi_table_structured(anssi_parser: AnssiFrontpageParser, frontpage_dir: Path, name: str, expected: dict):
+    json_path = frontpage_dir / "docling" / f"{name}.json"
+    page_one = anssi_parser.parse_structured(_docling_page_one(json.loads(json_path.read_text(encoding="utf-8"))))
+
+    items = anssi_parser.parse(frontpage_dir / "docling" / f"{name}.txt", json_path)
+
+    assert items.pop(constants.TAG_PARSE_STRATEGY) == "structured"
+    assert _anssi_table_fields(items) == _anssi_table_fields(expected)
+    assert items[constants.TAG_CERT_ID] == expected[constants.TAG_CERT_ID]
+    assert items == page_one | _anssi_table_fields(items)
+
+
+# Synthetic reports for the table edge cases, one list of lines per page. Each line has a kind that places it
+# on the page when the report is built as a Docling document: _LEFT lines start at the label column (labels and
+# prose), _CENTRED lines are table values, _HEADER and _FOOTER lines are page furniture at the top and bottom,
+# and _TEXT_HEADER lines sit at the top of the page but Docling keeps them as text (as with the spaced-out
+# running headers of 2025+ reports). _COLUMN_LEFT and _COLUMN_RIGHT lines are side-by-side cells (several
+# developers): each right line sits on the line of the left one with the same index. In the pdftotext rendering
+# every line comes in list order (pdftotext prints the left column, then the right one).
+_LEFT, _CENTRED, _HEADER, _TEXT_HEADER, _FOOTER = "left", "centred", "page_header", "text_header", "page_footer"
+_COLUMN_LEFT, _COLUMN_RIGHT = "column_left", "column_right"
+
+
+def _anssi_report_text(pages: list[list[tuple[str, str]]]) -> str:
+    return "\f".join("".join(f"{text}\n" for _, text in page) for page in pages)
+
+
+def _anssi_report_document(pages: list[list[tuple[str, str]]]) -> dict:
+    texts = []
+    for page_no, page in enumerate(pages, start=1):
+        body, header, footer = 760.0, 810.0, 70.0
+        column_tops: list[float] = []
+        right_lines = 0
+        for kind, text in page:
+            width = 5.0 * len(text)
+            if kind not in (_COLUMN_LEFT, _COLUMN_RIGHT):
+                column_tops, right_lines = [], 0
+            if kind in (_HEADER, _TEXT_HEADER):
+                left, top, header = 62.2, header, header - 12
+            elif kind == _FOOTER:
+                left, top, footer = 62.2, footer, footer - 12
+            elif kind == _COLUMN_LEFT:
+                left, top, width, body = 90.0, body, min(width, 230.0), body - 15
+                column_tops.append(top)
+            elif kind == _COLUMN_RIGHT:
+                left, width = 330.0, min(width, 230.0)
+                if right_lines < len(column_tops):
+                    top = column_tops[right_lines]
+                else:
+                    top, body = body, body - 15
+                right_lines += 1
+            else:
+                left = 62.9 if kind == _LEFT else max(70.0, 298.0 - width / 2)
+                top, body = body, body - 15
+            bbox = {"l": left, "t": top, "r": left + width, "b": top - 10, "coord_origin": "BOTTOMLEFT"}
+            label = kind if kind in (_HEADER, _FOOTER) else "text"
+            texts.append({"text": text, "label": label, "prov": [{"page_no": page_no, "bbox": bbox}]})
+    sizes = {str(no): {"page_no": no, "size": {"width": 595.3, "height": 842.0}} for no in range(1, len(pages) + 1)}
+    return {"pages": sizes, "texts": texts, "tables": []}
+
+
+def _parse_anssi_report(parser: AnssiFrontpageParser, pages: list[list[tuple[str, str]]], layout: str) -> dict:
+    if layout == "text":
+        text = _anssi_report_text(pages)
+        return parser.parse_text(text.replace("\n", " "), text)
+    return parser.parse_structured(_anssi_report_document(pages))
+
+
+_ANSSI_REPORT_COVER = [
+    (_LEFT, "PREMIER MINISTRE"),
+    (_LEFT, "Rapport de certification ANSSI-CC-2016/20"),
+    (_LEFT, "Acme Card v1.0"),
+    (_LEFT, "Paris, le 3 mars 2016"),
+]
+_ANSSI_REPORT_WARNING = [
+    (_LEFT, "Avertissement"),
+    (_LEFT, "Ce rapport est destiné à fournir aux commanditaires un document leur permettant d’attester du"),
+    (_LEFT, "niveau de sécurité offert par le produit dans les conditions d’utilisation ou d’exploitation."),
+]
+
+
+def _anssi_table_head(reference: str = "ANSSI-CC-2016/20", product: str = "Acme Card v1.0") -> list:
+    return [
+        (_LEFT, "Référence du rapport de certification"),
+        (_CENTRED, reference),
+        (_LEFT, "Nom du produit"),
+        (_CENTRED, product),
+        (_LEFT, "Référence/version du produit"),
+        (_CENTRED, "Version 1.0"),
+        (_LEFT, "Conformité à un profil de protection"),
+        (_CENTRED, "Security IC Platform Protection Profile"),
+        (_CENTRED, "BSI-CC-PP-0084-2014"),
+        (_LEFT, "Critères d’évaluation et version"),
+        (_CENTRED, "Critères Communs version 3.1 révision 5"),
+        (_LEFT, "Niveau d’évaluation"),
+        (_CENTRED, "EAL4 augmenté"),
+        (_CENTRED, "ALC_DVS.2, AVA_VAN.5"),
+    ]
+
+
+_ANSSI_TABLE_DEVELOPER = [
+    (_LEFT, "Développeur"),
+    (_CENTRED, "Acme SAS"),
+    (_CENTRED, "1 rue de la Paix,"),
+    (_CENTRED, "75002 Paris, France"),
+]
+_ANSSI_TABLE_SPONSOR = [
+    (_LEFT, "Commanditaire"),
+    (_CENTRED, "Acme SAS"),
+    (_CENTRED, "1 rue de la Paix,"),
+    (_CENTRED, "75002 Paris, France"),
+]
+_ANSSI_TABLE_FACILITY = [
+    (_LEFT, "Centre d’évaluation"),
+    (_CENTRED, "Serma Technologies"),
+    (_CENTRED, "14 rue Galilée, CS 10055, 33615 Pessac Cedex, France"),
+]
+_ANSSI_TABLE_RECOGNITION = [
+    (_LEFT, "Accords de reconnaissance applicables"),
+    (_CENTRED, "CCRA"),
+    (_CENTRED, "Le produit est reconnu au niveau EAL2."),
+    (_CENTRED, "SOG-IS"),
+]
+_ANSSI_TABLE_TAIL = _ANSSI_TABLE_DEVELOPER + _ANSSI_TABLE_SPONSOR + _ANSSI_TABLE_FACILITY + _ANSSI_TABLE_RECOGNITION
+
+_ANSSI_TABLE_FIELDS = {
+    constants.TAG_DEVELOPER: "Acme SAS",
+    constants.TAG_SPONSOR: "Acme SAS",
+    constants.TAG_EVAL_FACILITY: "Serma Technologies",
+    constants.TAG_CC_VERSION: "Critères Communs version 3.1 révision 5",
+    constants.TAG_CC_SECURITY_LEVEL: "EAL4 augmenté ALC_DVS.2, AVA_VAN.5",
+    constants.TAG_REFERENCED_PROTECTION_PROFILES: "Security IC Platform Protection Profile BSI-CC-PP-0084-2014",
+}
+
+_ANSSI_DOCUSIGN_STAMP = "Docusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78"
+
+
+def _anssi_spaced(text: str) -> str:
+    """A running header line as the 2018+ templates print it, with a space between characters."""
+    return " ".join(text.replace(" ", ""))
+
+
+# Running lines of page n: (lines printed above the table, lines pdftotext puts after it)
+_ANSSI_RUNNING_LINES = {
+    # 2006–2017: product and id, then the form reference and page number (a footer in Docling's eyes)
+    "product-and-page": lambda n: (
+        [
+            (_HEADER, "Acme Card v1.0 Rapport de certification ANSSI-CC-2016/20"),
+            (_FOOTER, f"ANSSI-CC-CER-F-07.009 Page {n} sur 21"),
+        ],
+        [],
+    ),
+    # 2018+: spaced-out header lines that Docling keeps as text in the label column
+    "spaced-out": lambda n: (
+        [
+            (_TEXT_HEADER, _anssi_spaced("Rapport de certification")),
+            (_TEXT_HEADER, _anssi_spaced("ANSSI-CC-2016/20")),
+            (_TEXT_HEADER, _anssi_spaced("Acme Card v1.0")),
+            (_FOOTER, f"{_anssi_spaced('ANSSI-CC-CER-F-07_v31.5')} {_anssi_spaced(f'Page {n} sur 12')}"),
+        ],
+        [],
+    ),
+    # The page number printed after the table
+    "page-after-table": lambda n: (
+        [(_HEADER, "Acme Card v1.0 Rapport de certification ANSSI-CC-2016/20")],
+        [(_FOOTER, f"ANSSI-CC-CER-F-07.024 Page {n} sur 14")],
+    ),
+    # 2025 DocuSign stamp, at the top of the page but last in pdftotext
+    "docusign-stamp": lambda n: (
+        [(_TEXT_HEADER, _anssi_spaced("Rapport de certification")), (_TEXT_HEADER, _anssi_spaced("ANSSI-CC-2016/20"))],
+        [(_TEXT_HEADER, _ANSSI_DOCUSIGN_STAMP)],
+    ),
+}
+
+
+@pytest.mark.parametrize("style", list(_ANSSI_RUNNING_LINES))
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_ignores_running_lines(anssi_parser: AnssiFrontpageParser, style: str, layout: str):
+    # The table breaks after the level, so page 3's footer and page 4's header sit between two whole-cell values
+    def page(n: int, rows: list) -> list:
+        above, after = _ANSSI_RUNNING_LINES[style](n)
+        return above + rows + after
+
+    pages = [
+        _ANSSI_REPORT_COVER,
+        page(2, _ANSSI_REPORT_WARNING),
+        page(3, _anssi_table_head()),
+        page(4, _ANSSI_TABLE_TAIL),
+    ]
+
+    items = _parse_anssi_report(anssi_parser, pages, layout)
+
+    assert _anssi_table_fields(items) == _ANSSI_TABLE_FIELDS
+
+
+_ANSSI_2025_ROWS = [
+    (_LEFT, "Type de produit"),
+    (_CENTRED, "Cartes à puce et dispositifs similaires"),
+    (_LEFT, "Référence du rapport d’évaluation"),
+    (_CENTRED, "Evaluation Technical Report ACME 2024"),
+    (_CENTRED, "version 2.0"),
+    (_LEFT, "Fonctionnalité de sécurité du produit"),
+    (_CENTRED, "voir 2.2.2 Services de sécurité"),
+    (_LEFT, "Exigences de configuration du produit"),
+    (_CENTRED, "voir 4.2 Restrictions d’usage"),
+    (_LEFT, "Hypothèses liées à l’environnement d’exploitation"),
+    (_CENTRED, "voir 4.2 Restrictions d’usage"),
+]
+
+
+def _anssi_2025_page(n: int, rows: list) -> list:
+    return [
+        (_TEXT_HEADER, _anssi_spaced("Rapport de certification")),
+        (_TEXT_HEADER, _anssi_spaced("ANSSI-CC-2016/20")),
+        (_FOOTER, f"{_anssi_spaced('ANSSI-CC-CER-F-07_v31.8')} {_anssi_spaced(f'Page {n} sur 16')}"),
+        *rows,
+        (_TEXT_HEADER, _ANSSI_DOCUSIGN_STAMP),
+    ]
+
+
+_ANSSI_SPILLED_TABLES = {
+    # ANSSI-CC-2016_04: page 3 ends after the developers
+    "page-3-to-4": [
+        _ANSSI_REPORT_COVER,
+        _ANSSI_REPORT_WARNING,
+        [
+            (_HEADER, "Acme Card v1.0 Rapport de certification ANSSI-CC-2016/20"),
+            (_FOOTER, "ANSSI-CC-CER-F-07.017 Page 3 sur 22"),
+            *_anssi_table_head(),
+            *_ANSSI_TABLE_DEVELOPER,
+        ],
+        [
+            (_HEADER, "Rapport de certification ANSSI-CC-2016/20 Acme Card v1.0"),
+            (_FOOTER, "Page 4 sur 22 ANSSI-CC-CER-F-07.017"),
+            *_ANSSI_TABLE_SPONSOR,
+            *_ANSSI_TABLE_FACILITY,
+            *_ANSSI_TABLE_RECOGNITION,
+        ],
+    ],
+    # ANSSI-CC-2020_24-R02: under "1 Résumé" on page 5, with the extra rows; page 5 ends after the sponsor
+    "page-5-to-6": [
+        _ANSSI_REPORT_COVER,
+        _ANSSI_REPORT_WARNING,
+        [(_LEFT, "Préface"), (_LEFT, "La certification de la sécurité offerte par les produits est régie par")],
+        [(_LEFT, "Table des matières"), (_LEFT, "1 Résumé .......... 5"), (_LEFT, "2 Le produit .......... 7")],
+        _anssi_2025_page(
+            5,
+            [
+                (_LEFT, "1 Résumé"),
+                *_anssi_table_head()[:6],
+                *_ANSSI_2025_ROWS[:2],
+                *_anssi_table_head()[6:],
+                *_ANSSI_2025_ROWS[2:],
+                *_ANSSI_TABLE_DEVELOPER,
+                *_ANSSI_TABLE_SPONSOR,
+            ],
+        ),
+        _anssi_2025_page(6, _ANSSI_TABLE_FACILITY + _ANSSI_TABLE_RECOGNITION),
+    ],
+}
+
+
+@pytest.mark.parametrize("report", list(_ANSSI_SPILLED_TABLES))
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_spills_onto_the_next_page(anssi_parser: AnssiFrontpageParser, report: str, layout: str):
+    items = _parse_anssi_report(anssi_parser, _ANSSI_SPILLED_TABLES[report], layout)
+
+    assert _anssi_table_fields(items) == _ANSSI_TABLE_FIELDS
+
+
+@pytest.mark.parametrize(
+    "facility",
+    [
+        [(_CENTRED, "Serma Technologies SOG-IS")],
+        [(_CENTRED, "Serma Technologies CCRA")],
+        [(_CENTRED, "Serma Technologies"), (_CENTRED, "14 rue Galilée, 33615 Pessac Cedex, France SOG-IS")],
+    ],
+    ids=["sog-is", "ccra", "after-the-address"],
+)
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_facility_without_recognition_logo(anssi_parser: AnssiFrontpageParser, facility: list, layout: str):
+    # The recognition row's logo captions get glued to the facility cell above them
+    rows = [
+        *_anssi_table_head(),
+        *_ANSSI_TABLE_DEVELOPER,
+        *_ANSSI_TABLE_SPONSOR,
+        (_LEFT, "Centre d’évaluation"),
+        *facility,
+        (_LEFT, "Accords de reconnaissance applicables"),
+        (_CENTRED, "CCRA"),
+    ]
+
+    items = _parse_anssi_report(anssi_parser, [_ANSSI_REPORT_COVER, _ANSSI_REPORT_WARNING, rows], layout)
+
+    assert items[constants.TAG_EVAL_FACILITY] == "Serma Technologies"
+
+
+@pytest.mark.parametrize(
+    ("developer", "sponsor", "facility"),
+    [
+        (
+            "Développeur / Developer",
+            "Commanditaire / Sponsor",
+            "Centre d’évaluation (CESTI) / Evaluation center (ITSEF)",
+        ),
+        ("Développeur(s) / Developer(s)", "Commanditaire / Sponsor", "Centre d'évaluation / Evaluation facility"),
+    ],
+    ids=["eucc-2026", "plural-developers"],
+)
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_bilingual_labels(
+    anssi_parser: AnssiFrontpageParser, developer: str, sponsor: str, facility: str, layout: str
+):
+    cover = [
+        (_LEFT, "Rapport de certification / Certification report"),
+        (_LEFT, "EUCC-3090-2026-99"),
+        (_LEFT, "Acme Card v1.0"),
+    ]
+    rows = [
+        (_LEFT, "1 Résumé / Summary"),
+        (_LEFT, "Référence du rapport de certification / Certification report reference"),
+        (_CENTRED, "EUCC-3090-2026-99"),
+        (_LEFT, "Nom du produit / Product name"),
+        (_CENTRED, "Acme Card v1.0"),
+        (_LEFT, "Conformité à un profil de protection / Conformity with a protection profile"),
+        (_CENTRED, "Security IC Platform Protection Profile"),
+        (_CENTRED, "BSI-CC-PP-0084-2014"),
+        (_LEFT, "Critère d’évaluation et version / Evaluation criteria and version"),
+        (_CENTRED, "Critères Communs version 3.1 rev. 5"),
+        (_LEFT, "Niveau d’évaluation / Evaluation level"),
+        (_CENTRED, "Elevé (High) / EAL4 augmenté (augmented)"),
+        (_CENTRED, "ALC_DVS.2, AVA_VAN.5"),
+        (_LEFT, developer),
+        (_CENTRED, "Acme SAS"),
+        (_CENTRED, "1 rue de la Paix, 75002 Paris, France"),
+        (_LEFT, sponsor),
+        (_CENTRED, "Acme SAS"),
+        (_CENTRED, "1 rue de la Paix, 75002 Paris, France"),
+        (_LEFT, facility),
+        (_CENTRED, "Serma Technologies"),
+        (_CENTRED, "14 rue Galilée, 33615 Pessac Cedex, France"),
+        (_LEFT, "Marque EUCC / EUCC Mark"),
+        (_LEFT, "Accords de reconnaissance applicables / Applicable recognition agreements"),
+        (_CENTRED, "CCRA"),
+    ]
+
+    items = _parse_anssi_report(anssi_parser, [cover, _ANSSI_REPORT_WARNING, rows], layout)
+
+    assert _anssi_table_fields(items) == _ANSSI_TABLE_FIELDS | {
+        constants.TAG_CC_VERSION: "Critères Communs version 3.1 rev. 5",
+        constants.TAG_CC_SECURITY_LEVEL: "Elevé (High) / EAL4 augmenté (augmented) ALC_DVS.2, AVA_VAN.5",
+    }
+
+
+_ANSSI_REPORTS_WITHOUT_TABLE = {
+    # 2003_02: the certificate on page 2 lists the developer, sponsor and facility as "Label : value" lines
+    "pre-2006-certificate": [
+        [(_LEFT, "PREMIER MINISTRE"), (_LEFT, "Rapport de certification 2003/02"), (_LEFT, "Acme microcontroller")],
+        [
+            (_LEFT, "C E RT I F I C A T 2 0 0 3 / 0 2"),
+            (_LEFT, "Acme microcontroller"),
+            (_LEFT, "Développeur(s) : Acme Smart Card ICs"),
+            (_LEFT, "Critères Communs"),
+            (_LEFT, "EAL 4 Augmenté"),
+            (_LEFT, "Conforme au profil de protection PP/9806"),
+            (_LEFT, "Commanditaire(s) : Acme Smart Card ICs"),
+            (_LEFT, "Centre d’évaluation : CEA/LETI"),
+        ],
+        [
+            (_LEFT, "Rapport de certification 2003/02"),
+            (_LEFT, "Chapitre 1"),
+            (_LEFT, "Présentation"),
+            (_LEFT, "Développeur : Acme Smart Card ICs"),
+            (_LEFT, "Commanditaire : Acme Smart Card ICs"),
+            (_LEFT, "Centre d'évaluation : CEA/LETI"),
+            (_LEFT, "Niveau d'évaluation : EAL4 augmenté"),
+        ],
+    ],
+    # ANSSI-CC-2014_07-M01: a maintenance report has references and prose, no table
+    "maintenance": [
+        [
+            (_LEFT, "Rapport de maintenance ANSSI-CC-2014/07-M01"),
+            (_LEFT, "Acme Card v1.0"),
+            (_LEFT, "Certificat de référence : ANSSI-CC-2014/07"),
+            (_LEFT, "Paris, le 23 mai 2016"),
+        ],
+        [
+            (_HEADER, "Rapport de maintenance ANSSI-CC-2014/07-M01"),
+            (_LEFT, "1. Références"),
+            (_LEFT, "[CER]"),
+            (_LEFT, "Acme Card v1.0, certificat ANSSI-CC-2014/07 du 3 février 2014."),
+            (_LEFT, "[SOG-IS]"),
+            (_LEFT, "Mutual Recognition Agreement of Information Technology Security Evaluation Certificates"),
+            (_LEFT, "2. Identification du produit maintenu"),
+            (_LEFT, "Le produit maintenu est l’« Acme Card v1.0 », développé par la société ACME."),
+            (_FOOTER, "ANSSI-CC-MAI-F-02/008 Page 2 sur 5"),
+        ],
+    ],
+    "cover-only": [_ANSSI_REPORT_COVER],
+}
+
+
+@pytest.mark.parametrize("report", list(_ANSSI_REPORTS_WITHOUT_TABLE))
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_report_without_table(anssi_parser: AnssiFrontpageParser, report: str, layout: str):
+    items = _parse_anssi_report(anssi_parser, _ANSSI_REPORTS_WITHOUT_TABLE[report], layout)
+
+    assert items[constants.TAG_CERT_LAB] == "ANSSI"
+    assert _anssi_table_fields(items) == {}
+
+
+@pytest.mark.parametrize(
+    ("cover", "cert_id", "cert_item"),
+    [
+        (_ANSSI_REPORT_COVER, "ANSSI-CC-2016/20", "Acme Card v1.0"),
+        # Without an id page one yields no product either, and the table fills in neither
+        ([(_LEFT, "PREMIER MINISTRE"), (_LEFT, "Rapport de certification"), (_LEFT, "Acme Card v1.0")], None, None),
+    ],
+    ids=["page-one-id", "no-page-one-id"],
+)
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_reference_is_not_the_cert_id(
+    anssi_parser: AnssiFrontpageParser, cover: list, cert_id: str | None, cert_item: str | None, layout: str
+):
+    rows = _anssi_table_head(reference="ANSSI-CC-2016/99", product="Other Card v9.9") + _ANSSI_TABLE_TAIL
+
+    items = _parse_anssi_report(anssi_parser, [cover, _ANSSI_REPORT_WARNING, rows], layout)
+
+    assert items.get(constants.TAG_CERT_ID) == cert_id
+    assert items.get(constants.TAG_CERT_ITEM) == cert_item
+    assert _anssi_table_fields(items) == _ANSSI_TABLE_FIELDS
+
+
+def _anssi_one_page_table(rows: list) -> list:
+    return [_ANSSI_REPORT_COVER, _ANSSI_REPORT_WARNING, rows]
+
+
+def _anssi_developer_rows(*lines: str) -> list:
+    return [(_LEFT, "Développeur"), *[(_CENTRED, line) for line in lines]]
+
+
+_ANSSI_TABLE_AFTER_DEVELOPER = _ANSSI_TABLE_SPONSOR + _ANSSI_TABLE_FACILITY + _ANSSI_TABLE_RECOGNITION
+
+# ANSSI-CC_2010-58fr (survey 023), copied from its pdftotext output: both developer names carry a footnote mark
+_ANSSI_2010_58_COVER = (
+    "PREMIER MINISTRE\nSecrétariat général de la défense et de la sécurité nationale\n"
+    "Agence nationale de la sécurité des systèmes d’information\nRapport de certification ANSSI-CC-2010/58\n"
+    "Carte IAS ECC v1.0.1 sur ID-One Cosmo\nv7.0.1-n : applet version 1121, masquée sur ID-\n"
+    "One Cosmo V7.0.1-n (composant NXP) en\nconfiguration Standard dual, Standard ou\nBasic dual\n"
+    "Paris, le 1er\noctobre 2010\nLe directeur général de l’agence nationale\n"
+    "de la sécurité des systèmes d’information\nPatrick Pailloux\n[ORIGINAL SIGNE]"
+)
+_ANSSI_2010_58_TABLE = (
+    "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-n : applet\nversion 1121, masquée sur ID-One Cosmo V7.0.1-n\n"
+    "(composant NXP) en configuration Standard dual, Standard\nou Basic dual Rapport de certification ANSSI-CC-2010/58\n"
+    "CER/F/07.5 Page 3 sur 19\nRéférence du rapport de certification\nANSSI-CC-2010/58\nNom du produit\n"
+    "Carte IAS ECC v1.0.1 sur ID-One Cosmo v7.0.1-n : applet version\n"
+    "1121, masquée sur ID-One Cosmo V7.0.1-n (composant NXP) en\nconfiguration Standard dual, Standard ou Basic dual\n"
+    "Référence/version du produit\nVersion applet 1121\nConformité à un profil de protection\n"
+    "[BSI-PP-0005-2002] : SSCD Type 2, version 1.04\n[BSI-PP-0006-2002] : SSCD Type 3, version 1.05\n"
+    "Critères d’évaluation et version\nCritères Communs version 3.1\nNiveau d’évaluation\nEAL 4 augmenté\n"
+    "ALC_DVS.2, AVA_VAN.5\nDéveloppeurs\nOberthur Technologies1\n50 quai Michelet\n92300 Levallois-Perret, France\n"
+    "NXP Semiconductors GmbH1\nStresemannallee 101\nD-22502 Hamburg, Germany\nCommanditaire\nOberthur Technologies\n"
+    "50 quai Michelet\n92300 Levallois-Perret, France\nCentre d’évaluation\nTHALES - CEACI (T3S – CNES)\n"
+    "18 avenue Edouard Belin, BPI1414, 31401 Toulouse Cedex 9, France\n"
+    "Tél : +33 (0)5 62 88 28 01 ou 18, mél : nathalie.feyt@thalesgroup.com\n"
+    "Accords de reconnaissance applicables\nCCRA\nLe produit est reconnu au niveau EAL4.\nSOG-IS\n1\n"
+    ": il s’agit des sites principaux."
+)
+
+
+def test_anssi_table_real_page_with_footnote_marks(anssi_parser: AnssiFrontpageParser):
+    text = "\f".join([_ANSSI_2010_58_COVER, "Avertissement\nCe rapport est destiné à fournir", _ANSSI_2010_58_TABLE])
+
+    items = anssi_parser.parse_text(text.replace("\n", " "), text)
+
+    assert items[constants.TAG_CERT_ID] == "ANSSI-CC-2010/58"
+    assert _anssi_table_fields(items) == {
+        constants.TAG_DEVELOPER: "Oberthur Technologies, NXP Semiconductors GmbH",
+        constants.TAG_SPONSOR: "Oberthur Technologies",
+        # The identity cleaning strips the trailing ")"
+        constants.TAG_EVAL_FACILITY: "THALES - CEACI (T3S – CNES",
+        constants.TAG_CC_VERSION: "Critères Communs version 3.1",
+        constants.TAG_CC_SECURITY_LEVEL: "EAL 4 augmenté ALC_DVS.2, AVA_VAN.5",
+        constants.TAG_REFERENCED_PROTECTION_PROFILES: (
+            "[BSI-PP-0005-2002] : SSCD Type 2, version 1.04 [BSI-PP-0006-2002] : SSCD Type 3, version 1.05"
+        ),
+    }
+
+
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_side_by_side_developers_with_footnote_marks(anssi_parser: AnssiFrontpageParser, layout: str):
+    rows = [
+        *_anssi_table_head(),
+        (_LEFT, "Développeurs"),
+        (_COLUMN_LEFT, "Oberthur Technologies1"),
+        (_COLUMN_LEFT, "50 quai Michelet"),
+        (_COLUMN_LEFT, "92300 Levallois-Perret, France"),
+        (_COLUMN_RIGHT, "NXP Semiconductors GmbH1"),
+        (_COLUMN_RIGHT, "Stresemannallee 101"),
+        (_COLUMN_RIGHT, "D-22502 Hamburg, Germany"),
+        *_ANSSI_TABLE_AFTER_DEVELOPER,
+    ]
+
+    items = _parse_anssi_report(anssi_parser, _anssi_one_page_table(rows), layout)
+
+    assert items[constants.TAG_DEVELOPER] == "Oberthur Technologies, NXP Semiconductors GmbH"
+
+
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_ends_at_a_quoted_recognition_label(anssi_parser: AnssiFrontpageParser, layout: str):
+    # A stray opening quote before the end row's label, then the report's prose on the same page
+    rows = [
+        *_anssi_table_head(),
+        *_ANSSI_TABLE_DEVELOPER,
+        *_ANSSI_TABLE_SPONSOR,
+        *_ANSSI_TABLE_FACILITY,
+        (_LEFT, "‘Accords de reconnaissance applicables"),
+        (_CENTRED, "CCRA"),
+        (_CENTRED, "Le produit est reconnu au niveau EAL4."),
+        (_CENTRED, "SOG-IS"),
+        (_LEFT, "Introduction"),
+        (_LEFT, "Ce rapport présente les résultats de l’évaluation du produit Acme Card v1.0 développé par Acme SAS."),
+    ]
+
+    items = _parse_anssi_report(anssi_parser, _anssi_one_page_table(rows), layout)
+
+    assert _anssi_table_fields(items) == _ANSSI_TABLE_FIELDS
+
+
+@pytest.mark.parametrize(
+    ("developer", "expected"),
+    [
+        (["1&1 Internet SE", "Elgendorfer Straße 57,", "56410 Montabaur, Allemagne"], "1&1 Internet SE"),
+        (["3M Cogent", "639 North Rosemead Blvd,", "Pasadena, CA 91107, USA"], "3M Cogent"),
+        (["Gemalto", "6 rue de la Verrerie", "Meudon"], "Gemalto"),
+        (["Thales", "Arteparc, Bât D, route de la côte d’Azur", "13590 Meyreuil, France"], "Thales"),
+    ],
+    ids=["name-starts-with-digits", "name-starts-with-digit", "city-line-after-address", "address-without-number"],
+)
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_developer_name(anssi_parser: AnssiFrontpageParser, developer: list, expected: str, layout: str):
+    rows = [*_anssi_table_head(), *_anssi_developer_rows(*developer), *_ANSSI_TABLE_AFTER_DEVELOPER]
+
+    items = _parse_anssi_report(anssi_parser, _anssi_one_page_table(rows), layout)
+
+    assert items[constants.TAG_DEVELOPER] == expected
+
+
+def test_anssi_table_label_glued_to_its_own_value(anssi_parser: AnssiFrontpageParser):
+    # Docling puts the facility label and name in one block on the label's line; the rows above and below have
+    # values of their own, so the glued name can only be the facility's
+    rows = [
+        (_LEFT, "Certification report reference"),
+        (_CENTRED, "ANSSI-CC-2016/20"),
+        (_LEFT, "Product name"),
+        (_CENTRED, "Acme Card v1.0"),
+        (_LEFT, "Evaluation criteria and version"),
+        (_CENTRED, "Common Criteria version 3.1 revision 5"),
+        (_LEFT, "Evaluation level"),
+        (_CENTRED, "EAL 4 augmented"),
+        (_LEFT, "Developer(s)"),
+        (_CENTRED, "Acme SAS"),
+        (_CENTRED, "1 rue de la Paix, 75002 Paris, France"),
+        (_LEFT, "Sponsor"),
+        (_CENTRED, "Acme SAS"),
+        (_CENTRED, "1 rue de la Paix, 75002 Paris, France"),
+        (_LEFT, "Evaluation facility THALES - CEACI (T3S - CNES)"),
+        (_CENTRED, "18 avenue Edouard Belin, 31401 Toulouse Cedex 9, France"),
+        (_LEFT, "Recognition arrangements"),
+        (_CENTRED, "CCRA"),
+    ]
+
+    items = _parse_anssi_report(anssi_parser, _anssi_one_page_table(rows), "structured")
+
+    # The identity cleaning strips the trailing ")"
+    assert items[constants.TAG_EVAL_FACILITY] == "THALES - CEACI (T3S - CNES"
+    assert items[constants.TAG_SPONSOR] == "Acme SAS"
+
+
+_ANSSI_SECOND_DEVELOPER = [
+    (_CENTRED, "NXP Semiconductors GmbH"),
+    (_CENTRED, "Stresemannallee 101"),
+    (_CENTRED, "D-22502 Hamburg, Germany"),
+]
+
+# A cell cut by the page break: (rows on the first page, rows continuing at the top of the next, expected fields)
+_ANSSI_CELLS_ACROSS_PAGES = {
+    "second-developer": (
+        [*_anssi_table_head(), (_LEFT, "Développeurs"), *_ANSSI_TABLE_DEVELOPER[1:]],
+        [*_ANSSI_SECOND_DEVELOPER, *_ANSSI_TABLE_AFTER_DEVELOPER],
+        _ANSSI_TABLE_FIELDS | {constants.TAG_DEVELOPER: "Acme SAS, NXP Semiconductors GmbH"},
+    ),
+    "protection-profile-tail": (
+        _anssi_table_head()[:9],
+        [*_anssi_table_head()[9:], *_ANSSI_TABLE_TAIL],
+        _ANSSI_TABLE_FIELDS,
+    ),
+}
+
+
+@pytest.mark.parametrize("cell", list(_ANSSI_CELLS_ACROSS_PAGES))
+@pytest.mark.parametrize("style", ["product-and-page", "spaced-out"])
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_cell_continues_on_the_next_page(
+    anssi_parser: AnssiFrontpageParser, cell: str, style: str, layout: str
+):
+    first, following, expected = _ANSSI_CELLS_ACROSS_PAGES[cell]
+    pages = [
+        _ANSSI_REPORT_COVER,
+        _ANSSI_REPORT_WARNING,
+        _ANSSI_RUNNING_LINES[style](3)[0] + first,
+        _ANSSI_RUNNING_LINES[style](4)[0] + following,
+    ]
+
+    items = _parse_anssi_report(anssi_parser, pages, layout)
+
+    assert _anssi_table_fields(items) == expected
+
+
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_level_mentioning_cc_is_kept(anssi_parser: AnssiFrontpageParser, layout: str):
+    rows = [
+        *_anssi_table_head()[:-2],
+        (_CENTRED, "EAL4 augmenté"),
+        (_CENTRED, "ALC_DVS.2, AVA_VAN.5 (CC part 3)"),
+        *_ANSSI_TABLE_TAIL,
+    ]
+
+    items = _parse_anssi_report(anssi_parser, _anssi_one_page_table(rows), layout)
+
+    assert items[constants.TAG_CC_SECURITY_LEVEL] == "EAL4 augmenté ALC_DVS.2, AVA_VAN.5 (CC part 3)"
+
+
+@pytest.mark.parametrize("layout", ["text", "structured"])
+def test_anssi_table_protection_profile_is_cut_at_a_glued_label(anssi_parser: AnssiFrontpageParser, layout: str):
+    # The next row's label is glued to the profile's last line, so the profile cell runs on into the CC version
+    head = _anssi_table_head()
+    rows = [
+        *head[:8],
+        (_CENTRED, "BSI-CC-PP-0084-2014 Critères d’évaluation et version"),
+        (_CENTRED, "Critères Communs version 3.1 révision 5"),
+        *head[11:],
+        *_ANSSI_TABLE_TAIL,
+    ]
+
+    items = _parse_anssi_report(anssi_parser, _anssi_one_page_table(rows), layout)
+
+    assert items[constants.TAG_REFERENCED_PROTECTION_PROFILES] == (
+        "Security IC Platform Protection Profile BSI-CC-PP-0084-2014"
+    )

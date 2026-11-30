@@ -1,0 +1,120 @@
+## PREMIER MINISTRE
+
+Secrétariat général de la défense et de la sécurité
+
+Agence nationale de la sécurité des systèmes d'info
+
+nationale rmation
+
+## Rapport de certification ANSSI-CC-2016/04
+
+## Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA
+
+(Version du patch : 1.3)
+
+Paris, le 9 février 2016
+
+Le directeur général de l'agence nationale de la sécurité des systèmes d'information
+
+Guillaume POUPARD [ O R I G I N A L   S I G N E ]
+
+Rapport de certification ANSSI-CC-2016/04
+
+Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA
+
+## Avertissement
+
+Ce rapport est destiné à fournir aux commanditaires  un document leur permettant d'attester du niveau  de  sécurité  offert  par  le  produit  dans  les  c onditions  d'utilisation  ou  d'exploitation définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l'acquéreur potentiel du produit les conditions dan s lesquelles il pourra exploiter ou utiliser le produit de manière à se trouver dans les conditions  d'utilisation pour lesquelles le produit a été évalué et certifié ; c'est pourquoi ce rapport de certification doit être lu conjointement aux guides d'utilisation et d'administration évalués ai nsi qu'à la cible de sécurité du produit qui décrit les menaces, les hypothèses sur l'environnem ent et les conditions d'emploi présupposées afin que l'utilisateur  puisse  juger  de l'adéquation  du  produit  à  son  besoin  en termes d'objectifs de sécurité.
+
+La certification ne constitue pas en soi une recommandation du produit par l'agence nationale de la sécurité des systèmes d'information (ANSSI), et ne garantit pas que le produit certifié soit totalement exempt de vulnérabilités exploitabl es.
+
+Toute correspondance relative à ce rapport doit êtr e adressée au :
+
+Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'info rmation Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP
+
+certification@ssi.gouv.fr
+
+La reproduction de ce document sans altération ni c oupure est autorisée.
+
+Page 2 sur 22
+
+ANSSI-CC-CER-F-07.017
+
+Application IAS V4.2.0.B sur la plateforme JavaCard
+
+ouverte MultiApp V3.1 masquée sur le composant P60D144PVA
+
+Rapport de certification ANSSI-CC-2016/04
+
+Référence du rapport de certification
+
+Nom du produit
+
+## Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA
+
+Référence/version du produit Version de l'application IAS : 4.2.0.B
+
+Version de l'application MOCA Server : 1.0
+
+Version de la plateforme Java Card MultiApp : 3.1 Version du patch : 1.3
+
+Conformité à un profil de protection
+
+Protection profiles for secure signature creation device - Part 2 : Device with key generation, version 2.0.1,
+
+maintenu sous la référence [PP-SSCD-Part2].
+
+Protection profiles for secure signature creation device - Part 3 : Device with key import, version 1.0.2, certifié sous la référence [PP-SSCD-Part3].
+
+Protection profiles for secure signature creation device - Part 4: Extension for device with key generation and trusted communication with certificate generation application, Version 1.0.1,
+
+certifié sous la référence [PP-SSCD-Part4].
+
+Protection profiles for secure signature creation device - Part 5: Extension for device with key generation and trusted communication with signature creation application, Version 1.0.1,
+
+certifié sous la référence [PP-SSCD-Part5].
+
+Protection profiles for secure signature creation device - Part 6: Extension for device with key import and trusted communication with signature creation application, Version 1.0.4,
+
+certifié sous la référence [PP-SSCD-Part6].
+
+Critères d'évaluation et version
+
+## Critères Communs version 3.1 révision 4
+
+Niveau d'évaluation
+
+## ANSSI-CC-2016/04
+
+EAL 5 augmenté
+
+ALC_DVS.2, AVA_VAN.5
+
+Développeurs
+
+## Gemalto
+
+6 rue de la Verrerie, 92197 Meudon cedex, France
+
+## NXP Semiconductors
+
+Box 54 02 40,
+
+D-22502 Hambourg, Allemagne
+
+ANSSI-CC-CER-F-07.017
+
+Page 3 sur 22
+
+Rapport de certification ANSSI-CC-2016/04
+
+Application IAS V4.2.0.B sur la plateforme JavaCard ouverte MultiApp V3.1 masquée sur le composant P60D144PVA
+
+| Commanditaire Gemalto 6 rue de la Verrerie, 92197 Meudon cedex, France   | Commanditaire Gemalto 6 rue de la Verrerie, 92197 Meudon cedex, France   |
+|--------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| Centre d'évaluation                                                      | Centre d'évaluation                                                      |
+| Serma Technologies                                                       | Serma Technologies                                                       |
+| Accords de reconnaissance applicables CCRA                               | SOG-IS                                                                   |
+
+Page 4 sur 22
+

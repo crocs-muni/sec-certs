@@ -1,0 +1,2286 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.10.0",
+ "name": "cert_report",
+ "pages": {
+  "1": {
+   "page_no": 1,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "2": {
+   "page_no": 2,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "3": {
+   "page_no": 3,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "4": {
+   "page_no": 4,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "5": {
+   "page_no": 5,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  },
+  "6": {
+   "page_no": 6,
+   "size": {
+    "width": 595.0,
+    "height": 842.0
+   }
+  }
+ },
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "label": "section_header",
+   "text": "PREMIER MINISTRE",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 229.85999999999999,
+      "t": 710.9123,
+      "r": 368.4420000000003,
+      "b": 701.1319363636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/1",
+   "label": "section_header",
+   "text": "Secretariat General for National Defence Central Directorate for Information Systems Security",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 148.560156,
+      "t": 684.55118,
+      "r": 449.76,
+      "b": 645.0167143636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/2",
+   "label": "section_header",
+   "text": "Certification Report 2006/30 ATMEL Secure Microcontroller AT90SC25672RCT-USB rev. D",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 172.8,
+      "t": 565.0282999999998,
+      "r": 427.51080000000013,
+      "b": 488.25775454545436,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/3",
+   "label": "text",
+   "text": "Paris, 19 December 2006",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 344.46000000000004,
+      "t": 380.4923,
+      "r": 470.8200000000004,
+      "b": 367.2083,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/4",
+   "label": "text",
+   "text": "Courtesy Translation",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 167.7,
+      "t": 298.81394,
+      "r": 427.73382,
+      "b": 275.81121929281767,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/5",
+   "label": "page_header",
+   "text": "Certification report 2006/30",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 92.76,
+      "t": 789.65342,
+      "r": 207.435894,
+      "b": 781.4868163636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/6",
+   "label": "page_header",
+   "text": "ATMEL Secure Microcontroller AT90SC25672RCT-USB rev. D",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 394.139556,
+      "t": 801.173414,
+      "r": 527.0328119999999,
+      "b": 781.4868163636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/7",
+   "label": "section_header",
+   "text": "Warning",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 263.16,
+      "t": 763.8683,
+      "r": 336.6594,
+      "b": 749.1977545454545,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/8",
+   "label": "text",
+   "text": "This  report  is  designed  to  provide  sponsors  with  a  document  enabling  them  to  assess  the security level of a product under the conditions of use and operation defined in this report for the evaluated version. It is also designed to provide the potential purchaser of the product with the conditions under which he may operate or use the product so as to meet the conditions of use for which the product has been evaluated and certified; that is why this certification report must be read alongside the evaluated user and administration guidance, as well as with the product security target, which presents threats, environmental assumptions and the supposed conditions of use so that the user can judge for himself whether the product meets his needs in terms of security objectives.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 70.91999999999999,
+      "t": 720.9322999999999,
+      "r": 527.5740000000005,
+      "b": 600.7519363636367,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/9",
+   "label": "text",
+   "text": "Certification does not, however, constitute a recommendation product from DCSSI (Central Directorate  for  Information  Systems  Security),  and  does  not  guarantee  that  the  certified product is totally free of all exploitable vulnerabilities.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 70.92000000000002,
+      "t": 596.7323000000004,
+      "r": 527.4923999999993,
+      "b": 559.3519363636368,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/10",
+   "label": "text",
+   "text": "Any correspondence about this report has to be addressed to:",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 151.5,
+      "t": 306.9323000000004,
+      "r": 446.8259999999993,
+      "b": 297.1519363636369,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/11",
+   "label": "text",
+   "text": "Secrétariat Général de la Défense Nationale Direction Centrale de la Sécurité des Systèmes d'Information Centre de certification 51, boulevard de la Tour Maubourg 75700 PARIS cedex 07 SP",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 151.13999999999996,
+      "t": 279.3323000000005,
+      "r": 447.1967999999992,
+      "b": 214.3519363636367,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/12",
+   "label": "text",
+   "text": "France",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 281.34,
+      "t": 210.33230000000037,
+      "r": 317.04959999999977,
+      "b": 200.55193636363674,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/13",
+   "label": "text",
+   "text": "certification.dcssi@sgdn.pm.gouv.fr",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 210.17999999999995,
+      "t": 182.73230000000035,
+      "r": 388.14,
+      "b": 172.95193636363638,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/14",
+   "label": "text",
+   "text": "Reproduction of this document without any change or cut is authorised.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 125.87999999999997,
+      "t": 86.19229999999993,
+      "r": 472.5252,
+      "b": 76.4119363636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/15",
+   "label": "page_footer",
+   "text": "Page 2 out 16",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 70.92,
+      "t": 43.175179999999955,
+      "r": 116.72759400000004,
+      "b": 36.671238181818126,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/16",
+   "label": "page_footer",
+   "text": "CER/F/07.5",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 486.0723180000001,
+      "t": 44.513419999999996,
+      "r": 527.025,
+      "b": 36.34681636363632,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/17",
+   "label": "page_header",
+   "text": "ATMEL Secure Microcontroller AT90SC25672RCT-USB rev. D",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 70.92,
+      "t": 801.17342,
+      "r": 206.2511219999998,
+      "b": 781.4868223636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/18",
+   "label": "page_header",
+   "text": "Certification report 2006/30",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 390.47984399999996,
+      "t": 789.653426,
+      "r": 502.620677999999,
+      "b": 781.4868223636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/19",
+   "label": "text",
+   "text": "CCRA SOG-IS",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 157.44,
+      "t": 174.48829999999998,
+      "r": 446.031,
+      "b": 159.8177545454546,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/20",
+   "label": "text",
+   "text": "CCRA",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 157.44,
+      "t": 174.48829999999998,
+      "r": 213.95280000000008,
+      "b": 159.8177545454546,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/21",
+   "label": "page_footer",
+   "text": "Page 3 out 16",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 480.66,
+      "t": 43.175179999999955,
+      "r": 526.4835540000003,
+      "b": 36.671238181818126,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/22",
+   "label": "page_header",
+   "text": "Certification report 2006/30",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 92.76,
+      "t": 789.65342,
+      "r": 207.435894,
+      "b": 781.4868163636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/23",
+   "label": "page_header",
+   "text": "ATMEL Secure Microcontroller AT90SC25672RCT-USB rev. D",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 394.139556,
+      "t": 801.173414,
+      "r": 527.0328119999999,
+      "b": 781.4868163636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/24",
+   "label": "section_header",
+   "text": "The Certification",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.92,
+      "t": 720.19118,
+      "r": 177.48674399999996,
+      "b": 708.7970563636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/25",
+   "label": "text",
+   "text": "Security certification for information technology products and systems is governed by decree number  2002-535  dated  April,  18th  2002,  and  published  in  the  \"Journal  Officiel  de  la République Française\". This decree stipulates that:",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.92,
+      "t": 698.7923,
+      "r": 527.4479999999999,
+      "b": 661.4119363636364,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/26",
+   "label": "list_item",
+   "text": "The central  information  system  security  department  draws  up certification  reports . These reports indicate the features of the proposed security targets. They may include any warnings that the authors feel the need to mention for security reasons. They may or  may  not  be  transmitted  to  third  parties  or  made  public,  as  the  principals  desire (article 7).",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 88.92,
+      "t": 650.6511800000001,
+      "r": 527.5955999999994,
+      "b": 584.1319363636366,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/27",
+   "label": "list_item",
+   "text": "The certificates issued by the Prime Minister certify that the copies of the products or systems  submitted  for  evaluation  fulfil  the  specified  security  features.  They  also certify that the evaluations have been carried out in compliance with applicable rules and standards, with the required degrees of skill and impartiality (article 8).",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 88.91999999999999,
+      "t": 574.1123000000002,
+      "r": 527.5931999999993,
+      "b": 522.9319363636367,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/28",
+   "label": "text",
+   "text": "The procedures are available on the Internet site www.ssi.gouv.fr.",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.91999999999996,
+      "t": 512.9123000000004,
+      "r": 390.78,
+      "b": 503.1319363636364,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/29",
+   "label": "section_header",
+   "text": "Introduction",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 248.7,
+      "t": 763.8683,
+      "r": 351.16679999999997,
+      "b": 749.1977545454545,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/30",
+   "label": "page_footer",
+   "text": "Page 4 out 16",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 70.92,
+      "t": 43.175179999999955,
+      "r": 116.72759400000004,
+      "b": 36.671238181818126,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/31",
+   "label": "page_footer",
+   "text": "CER/F/07.5",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 486.0723180000001,
+      "t": 44.513419999999996,
+      "r": 527.025,
+      "b": 36.34681636363632,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/32",
+   "label": "page_header",
+   "text": "ATMEL Secure Microcontroller AT90SC25672RCT-USB rev. D",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 70.92,
+      "t": 801.17342,
+      "r": 206.2511219999998,
+      "b": 781.4868223636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/33",
+   "label": "page_header",
+   "text": "Certification report 2006/30",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 390.47984399999996,
+      "t": 789.653426,
+      "r": 502.620677999999,
+      "b": 781.4868223636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/34",
+   "label": "section_header",
+   "text": "Content",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 266.7,
+      "t": 763.8683,
+      "r": 333.1794,
+      "b": 749.1977545454545,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/35",
+   "label": "page_footer",
+   "text": "Page 5 out 16",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 480.66,
+      "t": 43.175179999999955,
+      "r": 526.4835540000003,
+      "b": 36.671238181818126,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/36",
+   "label": "page_header",
+   "text": "Certification report 2006/30",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 92.76,
+      "t": 789.65342,
+      "r": 207.435894,
+      "b": 781.4868163636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/37",
+   "label": "page_header",
+   "text": "ATMEL Secure Microcontroller AT90SC25672RCT-USB rev. D",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 394.139556,
+      "t": 801.173414,
+      "r": 527.0328119999999,
+      "b": 781.4868163636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/38",
+   "label": "section_header",
+   "text": "1. The product",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 242.88,
+      "t": 763.8683,
+      "r": 375.70739999999995,
+      "b": 749.1977545454545,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/39",
+   "label": "section_header",
+   "text": "1.1. Presentation of the product",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.92,
+      "t": 696.19118,
+      "r": 274.081554,
+      "b": 684.7970563636363,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/40",
+   "label": "text",
+   "text": "The evaluated product is the secure microcontroller AT90SC9618RCT, reference AT58823 revision D, with Cryptographic software library Toolbox 3.x revision: 00.03.01.04, developed by ATMEL Smart Card ICs. This certification report covers the product with and without the cryptographic software library.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.92,
+      "t": 668.7923,
+      "r": 527.5811999999995,
+      "b": 617.6119363636365,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/41",
+   "label": "text",
+   "text": "The microcontroller aims to host one or several software applications and can be embedded in a  plastic  support  to  create  a  Smartcard  with  multiple  possible  usages  (secure  identity documents,  banking,  health  card,  pay-TV  or  transport  applications…)  depending  on  the Embedded  Software  applications.  However,  only  the  microcontroller  is  evaluated.  The software applications are not in the scope of this evaluation.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.92000000000007,
+      "t": 599.8523000000001,
+      "r": 527.4959999999992,
+      "b": 534.8719363636367,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/42",
+   "label": "section_header",
+   "text": "1.2. Evaluated product description",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.92,
+      "t": 506.11118,
+      "r": 295.80507599999993,
+      "b": 494.71705636363635,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/43",
+   "label": "text",
+   "text": "The security target [ST] defines the evaluated product, its evaluated security functionalities and its operation environment.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.91999999999996,
+      "t": 478.7123,
+      "r": 527.4360000000001,
+      "b": 455.1319363636364,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/44",
+   "label": "text",
+   "text": "This security target is compliant to [PP9806] protection profile.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.91999999999996,
+      "t": 451.1123,
+      "r": 378.9144000000003,
+      "b": 441.3319363636364,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/45",
+   "label": "section_header",
+   "text": "1.2.1. Product identification",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 90.77999999999997,
+      "t": 422.0123,
+      "r": 231.88800000000006,
+      "b": 408.7283,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/46",
+   "label": "text",
+   "text": "The configuration list [CONF] identifies the product's constituent elements.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.91999999999997,
+      "t": 399.5123,
+      "r": 438.9407999999992,
+      "b": 389.73193636363635,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/47",
+   "label": "text",
+   "text": "The certified version of the product can be identified by the following elements:",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.91999999999996,
+      "t": 385.71229999999997,
+      "r": 458.41919999999925,
+      "b": 375.93193636363634,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/48",
+   "label": "list_item",
+   "text": "-Product name: AT90SC25672RCT-USB, and product identification number: AT58829. This information can be checked using Serial number register SN_0, which content  should  be  hexadecimal  0x23  (see  [GUIDES],  'AT90SC25672RCT-USB Technical Data Sheet' section 21.1.1.),",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91999999999996,
+      "t": 371.91229999999996,
+      "r": 527.4816000000003,
+      "b": 320.73193636363635,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/49",
+   "label": "list_item",
+   "text": "-Silicon revision: D. Contrary to the specifications described in the technical datasheet, This information cannot be checked using Serial number register SN_1, which was not properly updated. So ATMEL proposed the following process:",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91999999999996,
+      "t": 316.77229999999986,
+      "r": 527.5199999999998,
+      "b": 279.3919363636362,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/50",
+   "label": "text",
+   "text": "Customers will contact ATMEL with batch number information (Registers SN_2 to SN_8),",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 106.91999999999996,
+      "t": 275.3722999999999,
+      "r": 527.4863999999999,
+      "b": 251.79193636363618,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/51",
+   "label": "text",
+   "text": "ATMEL reply with required identification information (silicon revision).",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 106.91999999999996,
+      "t": 247.77229999999986,
+      "r": 460.57559999999955,
+      "b": 237.99193636363623,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/52",
+   "label": "list_item",
+   "text": "-Toolbox revision: 00.03.01.04. This information can be checked using Tool-box 3.x \"Selftest\" command, which answer should be hexadecimal 0x00030104 (see [TBX], section 4.1).",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91999999999996,
+      "t": 233.9722999999999,
+      "r": 527.5895999999991,
+      "b": 196.59193636363614,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/53",
+   "label": "list_item",
+   "text": "-The TOE can be physically identified by the mask numbers visible on the metal layer, and listed in the 'Patern and mask list' document (cf. [CONF]).",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91999999999999,
+      "t": 192.5722999999998,
+      "r": 527.5512000000002,
+      "b": 168.9919363636361,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/54",
+   "label": "section_header",
+   "text": "1.2.2. Security services",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 90.77999999999997,
+      "t": 149.67229999999972,
+      "r": 205.91279999999992,
+      "b": 136.38829999999973,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/55",
+   "label": "text",
+   "text": "The product provides mainly the following security services:",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.91999999999997,
+      "t": 127.17229999999972,
+      "r": 366.1655999999995,
+      "b": 117.39193636363609,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/56",
+   "label": "list_item",
+   "text": "-Test Mode Entry,",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91999999999999,
+      "t": 113.37229999999977,
+      "r": 194.2319999999999,
+      "b": 103.59193636363614,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/57",
+   "label": "list_item",
+   "text": "-Protected Test Memory Access,",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91999999999999,
+      "t": 99.57229999999981,
+      "r": 263.25239999999997,
+      "b": 89.79193636363618,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/58",
+   "label": "list_item",
+   "text": "-Test Mode Disable,",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 88.91999999999999,
+      "t": 85.77229999999975,
+      "r": 204.258,
+      "b": 75.99193636363611,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/59",
+   "label": "page_footer",
+   "text": "Page 6 out 16",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 70.92,
+      "t": 43.175179999999955,
+      "r": 116.72759400000004,
+      "b": 36.671238181818126,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/60",
+   "label": "page_footer",
+   "text": "CER/F/07.5",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 486.0723180000001,
+      "t": 44.513419999999996,
+      "r": 527.025,
+      "b": 36.34681636363632,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "self_ref": "#/tables/0",
+   "label": "table",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 65.74208068847656,
+      "t": 755.1925048828125,
+      "r": 532.6141967773438,
+      "b": 97.3046875,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ],
+   "data": {
+    "num_rows": 20,
+    "num_cols": 2,
+    "table_cells": [
+     {
+      "text": "Certification report reference",
+      "bbox": {
+       "l": 70.92,
+       "t": 93.13470000000007,
+       "r": 184.91760000000022,
+       "b": 103.17870000000005,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": true,
+      "row_header": false
+     },
+     {
+      "text": "2006/30",
+      "bbox": {
+       "l": 270.0,
+       "t": 113.95169999999996,
+       "r": 328.9824,
+       "b": 128.62224545454546,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": true,
+      "row_header": false
+     },
+     {
+      "text": "Product name",
+      "bbox": {
+       "l": 70.92,
+       "t": 136.3347,
+       "r": 126.91800000000002,
+       "b": 146.37869999999998,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ATMEL Secure Microcontroller",
+      "bbox": {
+       "l": 77.28,
+       "t": 157.1517,
+       "r": 327.183,
+       "b": 171.8222454545455,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "AT90SC25672RCT-USB",
+      "bbox": {
+       "l": 331.6812,
+       "t": 157.1517,
+       "r": 521.6585999999999,
+       "b": 171.8222454545455,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "rev. D",
+      "bbox": {
+       "l": 276.0,
+       "t": 177.85170000000005,
+       "r": 322.99440000000004,
+       "b": 192.52224545454555,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Product reference",
+      "bbox": {
+       "l": 70.92,
+       "t": 200.17470000000003,
+       "r": 142.4052,
+       "b": 210.2187,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "AT90SC25672RCT-USB, reference AT58829 revision D,",
+      "bbox": {
+       "l": 90.0,
+       "t": 220.43057999999996,
+       "r": 474.84525600000006,
+       "b": 233.4873654545455,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "with",
+      "bbox": {
+       "l": 478.8342360000001,
+       "t": 220.43057999999996,
+       "r": 509.0623740000001,
+       "b": 233.4873654545455,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Cryptographic software library Toolbox 3.x revision:",
+      "bbox": {
+       "l": 77.759118,
+       "t": 238.7911019999999,
+       "r": 441.2288879999999,
+       "b": 251.84788745454546,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "00.03.01.04",
+      "bbox": {
+       "l": 445.21946999999994,
+       "t": 238.7911019999999,
+       "r": 521.2183499999999,
+       "b": 251.84788745454546,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Protection profile conformity",
+      "bbox": {
+       "l": 70.92,
+       "t": 259.4547,
+       "r": 182.4057000000001,
+       "b": 269.4987,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "PP/9806",
+      "bbox": {
+       "l": 268.02,
+       "t": 280.21169999999995,
+       "r": 331.0308,
+       "b": 294.88224545454545,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Evaluation criteria and version",
+      "bbox": {
+       "l": 70.92,
+       "t": 302.5947,
+       "r": 191.43900000000016,
+       "b": 312.6387,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Common Criteria version 2.3 Compliant with ISO 15408:2005 EAL 4 augmented ALC_DVS.2, AVA_MSU.3, AVA_VLA.4 ATMEL Smart Card ICs - Scottish Enterprise technology Park, East Kilbride, Glasgow G75 0QR, Scotland",
+      "bbox": {
+       "l": 187.02,
+       "t": 323.35169999999994,
+       "r": 481.47240000000016,
+       "b": 488.8680636363636,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Evaluation level",
+      "bbox": {
+       "l": 70.92,
+       "t": 362.53470000000004,
+       "r": 133.91189999999995,
+       "b": 372.5787,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ADV_IMP.2,",
+      "bbox": {
+       "l": 159.24,
+       "t": 405.3477,
+       "r": 226.57199999999997,
+       "b": 415.1280636363636,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Maxwell Building",
+      "bbox": {
+       "l": 117.48,
+       "t": 465.2877,
+       "r": 208.4604000000001,
+       "b": 475.0680636363636,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ATMEL Smart Card ICs",
+      "bbox": {
+       "l": 202.2,
+       "t": 516.9717,
+       "r": 396.7476000000001,
+       "b": 531.6422454545454,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Building - Scottish Enterprise technology Park, East Kilbride, Glasgow G75 0QR, Scotland",
+      "bbox": {
+       "l": 164.40720000000005,
+       "t": 539.0277,
+       "r": 481.47240000000016,
+       "b": 562.6080636363636,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "CEA - LETI",
+      "bbox": {
+       "l": 251.52,
+       "t": 590.7717,
+       "r": 347.5248000000001,
+       "b": 605.4422454545454,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "17 rue des martyrs, 38054 Grenoble Cedex 9, France Phone: +33 (0)4 38 78 40 87, email : cesti.leti@cea.fr",
+      "bbox": {
+       "l": 164.82,
+       "t": 612.7677,
+       "r": 434.2104000000005,
+       "b": 639.3480636363637,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "arrangements",
+      "bbox": {
+       "l": 120.93119999999999,
+       "t": 646.6947,
+       "r": 176.44500000000008,
+       "b": 656.7387,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "CCRA SOG-IS",
+      "bbox": {
+       "l": 157.44,
+       "t": 667.5117,
+       "r": 446.031,
+       "b": 682.1822454545454,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     }
+    ]
+   }
+  },
+  {
+   "self_ref": "#/tables/1",
+   "label": "document_index",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 70.1856918334961,
+      "t": 716.6131362915039,
+      "r": 524.58984375,
+      "b": 393.26470947265625,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ],
+   "data": {
+    "num_rows": 19,
+    "num_cols": 3,
+    "table_cells": [
+     {
+      "text": "1.1.",
+      "bbox": {
+       "l": 82.92,
+       "t": 145.49681999999996,
+       "r": 99.46905600000001,
+       "b": 154.44585272727272,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "PRESENTATION OF THE PRODUCT...........................................................................................",
+      "bbox": {
+       "l": 118.92,
+       "t": 145.49681999999996,
+       "r": 516.1384800000016,
+       "b": 154.44585272727272,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "6",
+      "bbox": {
+       "l": 518.4936900000015,
+       "t": 145.49681999999996,
+       "r": 523.9836900000015,
+       "b": 154.44585272727272,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2. EVALUATED PRODUCT DESCRIPTION .....................................................................................",
+      "bbox": {
+       "l": 82.92,
+       "t": 158.15681999999993,
+       "r": 516.1362480000014,
+       "b": 167.1058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "6",
+      "bbox": {
+       "l": 518.4914580000013,
+       "t": 158.15681999999993,
+       "r": 523.9814580000013,
+       "b": 167.1058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.1.",
+      "bbox": {
+       "l": 94.92,
+       "t": 168.29652,
+       "r": 119.68758600000002,
+       "b": 180.45137999999997,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Product identification....................................................................................................",
+      "bbox": {
+       "l": 142.92,
+       "t": 168.29652,
+       "r": 516.219138000002,
+       "b": 180.45137999999997,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "6",
+      "bbox": {
+       "l": 518.5743480000019,
+       "t": 168.29652,
+       "r": 524.0643480000019,
+       "b": 180.45137999999997,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.2.",
+      "bbox": {
+       "l": 94.92,
+       "t": 180.95651999999995,
+       "r": 119.68758600000002,
+       "b": 193.11137999999994,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Security services............................................................................................................",
+      "bbox": {
+       "l": 142.92,
+       "t": 180.95651999999995,
+       "r": 516.1774140000006,
+       "b": 193.11137999999994,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "6",
+      "bbox": {
+       "l": 518.5326240000006,
+       "t": 180.95651999999995,
+       "r": 524.0226240000006,
+       "b": 193.11137999999994,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.3.",
+      "bbox": {
+       "l": 94.92,
+       "t": 193.55651999999998,
+       "r": 119.68758600000002,
+       "b": 205.71137999999996,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Architecture...................................................................................................................",
+      "bbox": {
+       "l": 142.92,
+       "t": 193.55651999999998,
+       "r": 516.1543560000006,
+       "b": 205.71137999999996,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 518.460156,
+       "t": 193.55651999999998,
+       "r": 523.950156,
+       "b": 205.71137999999996,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.4.",
+      "bbox": {
+       "l": 94.92,
+       "t": 206.21651999999995,
+       "r": 119.68758600000002,
+       "b": 218.37137999999993,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Life cycle .......................................................................................................................",
+      "bbox": {
+       "l": 142.92,
+       "t": 206.21651999999995,
+       "r": 516.103848,
+       "b": 218.37137999999993,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "8",
+      "bbox": {
+       "l": 518.45796,
+       "t": 206.21651999999995,
+       "r": 523.94796,
+       "b": 218.37137999999993,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.5.",
+      "bbox": {
+       "l": 94.92,
+       "t": 218.87652000000003,
+       "r": 119.68758600000002,
+       "b": 231.03138,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Evaluated configuration................................................................................................",
+      "bbox": {
+       "l": 142.92,
+       "t": 218.87652000000003,
+       "r": 516.1071420000005,
+       "b": 231.03138,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "9",
+      "bbox": {
+       "l": 518.4623520000006,
+       "t": 218.87652000000003,
+       "r": 523.9523520000006,
+       "b": 231.03138,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2. THE EVALUATION..................................................................................................................",
+      "bbox": {
+       "l": 70.92,
+       "t": 240.11681999999996,
+       "r": 510.58546800000005,
+       "b": 249.06585272727273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "10",
+      "bbox": {
+       "l": 512.940678,
+       "t": 240.11681999999996,
+       "r": 523.9503240000001,
+       "b": 249.06585272727273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.1.",
+      "bbox": {
+       "l": 82.92,
+       "t": 258.71682,
+       "r": 99.46905600000001,
+       "b": 267.66585272727275,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "EVALUATION REFERENTIAL ................................................................................................. 10",
+      "bbox": {
+       "l": 118.92,
+       "t": 258.71682,
+       "r": 523.9712940000018,
+       "b": 267.66585272727275,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.",
+      "bbox": {
+       "l": 82.92,
+       "t": 271.3168199999999,
+       "r": 99.46905600000001,
+       "b": 280.26585272727266,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "EVALUATION WORK............................................................................................................. 10",
+      "bbox": {
+       "l": 118.92,
+       "t": 271.3168199999999,
+       "r": 523.975758000002,
+       "b": 280.26585272727266,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.3.",
+      "bbox": {
+       "l": 82.92,
+       "t": 283.97682,
+       "r": 99.46905600000001,
+       "b": 292.92585272727274,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "CRYPTOGRAPHIC MECHANISMS ROBUSTNESS ANALYSIS..................................................... 10",
+      "bbox": {
+       "l": 118.92,
+       "t": 283.97682,
+       "r": 523.9549260000009,
+       "b": 292.92585272727274,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.1.",
+      "bbox": {
+       "l": 82.92,
+       "t": 321.2968199999999,
+       "r": 99.46905600000001,
+       "b": 330.2458527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "CONCLUSION........................................................................................................................",
+      "bbox": {
+       "l": 118.92,
+       "t": 321.2968199999999,
+       "r": 510.6292680000021,
+       "b": 330.2458527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "11",
+      "bbox": {
+       "l": 512.9844780000021,
+       "t": 321.2968199999999,
+       "r": 523.9798500000021,
+       "b": 330.2458527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.2.",
+      "bbox": {
+       "l": 82.92,
+       "t": 333.95682,
+       "r": 99.46905600000001,
+       "b": 342.9058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "RESTRICTIONS...................................................................................................................... 11",
+      "bbox": {
+       "l": 118.92,
+       "t": 333.95682,
+       "r": 523.979106000002,
+       "b": 342.9058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3.",
+      "bbox": {
+       "l": 82.92,
+       "t": 346.55682,
+       "r": 99.46905600000001,
+       "b": 355.5058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "RECOGNITION OF THE CERTIFICATE..................................................................................... 11",
+      "bbox": {
+       "l": 118.92,
+       "t": 346.55682,
+       "r": 523.9668300000016,
+       "b": 355.5058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3.1.",
+      "bbox": {
+       "l": 94.92,
+       "t": 356.69651999999996,
+       "r": 119.68758600000002,
+       "b": 368.85138,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "European recognition (SOG-IS).................................................................................. 11",
+      "bbox": {
+       "l": 142.92,
+       "t": 356.69651999999996,
+       "r": 523.988586000002,
+       "b": 368.85138,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3.2.",
+      "bbox": {
+       "l": 94.92,
+       "t": 369.35652,
+       "r": 119.68758600000002,
+       "b": 381.51138000000003,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "International common criteria recognition (CCRA)...................................................",
+      "bbox": {
+       "l": 142.92,
+       "t": 369.35652,
+       "r": 510.7038840000003,
+       "b": 381.51138000000003,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "12",
+      "bbox": {
+       "l": 513.0590940000003,
+       "t": 369.35652,
+       "r": 524.0533680000003,
+       "b": 381.51138000000003,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEX 1.",
+      "bbox": {
+       "l": 70.92,
+       "t": 390.59682,
+       "r": 121.02173999999998,
+       "b": 399.5458527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "EVALUATION LEVEL OF THE PRODUCT..........................................................",
+      "bbox": {
+       "l": 134.7,
+       "t": 390.59682,
+       "r": 510.59151599999933,
+       "b": 399.5458527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "13",
+      "bbox": {
+       "l": 512.9467259999993,
+       "t": 390.59682,
+       "r": 523.9399019999994,
+       "b": 399.5458527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEX 2.",
+      "bbox": {
+       "l": 70.92,
+       "t": 415.25682,
+       "r": 121.02173999999998,
+       "b": 424.2058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "EVALUATED PRODUCT REFERENCES.............................................................. 14",
+      "bbox": {
+       "l": 134.7,
+       "t": 415.25682,
+       "r": 523.9574700000004,
+       "b": 424.2058527272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEX 3. CERTIFICATION REFERENCES",
+      "bbox": {
+       "l": 70.92,
+       "t": 439.91682000000003,
+       "r": 301.24244399999964,
+       "b": 448.86585272727274,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "...........................................................................",
+      "bbox": {
+       "l": 303.71623799999963,
+       "t": 439.91682000000003,
+       "r": 510.566261999999,
+       "b": 448.86585272727274,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "16",
+      "bbox": {
+       "l": 512.921471999999,
+       "t": 439.91682000000003,
+       "r": 523.914647999999,
+       "b": 448.86585272727274,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     }
+    ]
+   }
+  }
+ ]
+}

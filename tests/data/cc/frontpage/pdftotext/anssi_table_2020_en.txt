@@ -1,0 +1,162 @@
+Secrétariat général de la défense
+et de la sécurité nationale
+Agence nationale de la sécurité des
+systèmes d’information
+5 1 b o ul e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Certification Report
+ANSSI-CC 2022/05
+Strong Customer Authentication for Apple Pay on iPhone with
+iPhone SE (2nd
+generation) running iOS 14.5.1
+Version 18E212
+Paris, January 19th 2022
+COURTESY TRANSLATIONC e r t i f i c a t i o n R e p o r t
+A N S S I - C C 2 0 2 2 / 5
+S t r o n g C u s t o m e r A u t h e n t i c a t i o n f o r A p p l e P a y
+O n i P h o n e S E ( 2 n d
+g e n e r a t i o n ) r u n n i n g i O S 1 4 . 5 . 1
+( V e r s i o n 1 8 E 2 1 2 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1 P a g e 2 s u r 1 3
+WARNING
+This report is intended to provide people who request evaluations with a document to certify the level of security provided
+by the product under the usage or operating conditions defined in this report for the version which was evaluated. It is
+also intended to provide potential acquirer of the product with the conditions under which they may use the product to
+ensure that they meet the conditions for which the product was evaluated and certified; this is why the certification report
+must be read in conjunction with the evaluated usage and administration guides and with the product’s security target
+which describes the pre-supposed threats, environmental hypotheses and usage conditions so that the user can judge
+whether the product is suitable for their needs in terms of security objectives.
+The certification does not in itself constitute a product recommendation by the Agence nationale de la sécurité des
+systèmes d’information (ANSSI) and does not guarantee that the certified product is completely free of vulnerabilities
+that can be exploited.
+All correspondance relating to this report must be sent to:
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Centre de certification
+51, boulevard de la Tour Maubourg
+75700 Paris cedex 07 SP
+certification@ssi.gouv.fr
+Reproduction of this document without alteration or division is authorized.C e r t i f i c a t i o n R e p o r t
+A N S S I - C C 2 0 2 2 / 5
+S t r o n g C u s t o m e r A u t h e n t i c a t i o n f o r A p p l e P a y
+O n i P h o n e S E ( 2 n d
+g e n e r a t i o n ) r u n n i n g i O S 1 4 . 5 . 1
+( V e r s i o n 1 8 E 2 1 2 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1 P a g e 3 s u r 1 3
+Certification Report reference
+ANSSI-CC 2022/05
+Product name
+Strong Customer Authentication for Apple Pay on iPhone SE (2nd
+generation)
+running iOS 14.5.1
+Product reference/version
+Version 18E212
+Evaluation criteria and version
+Common Criteria version 3.1 revision 5
+Evaluation level
+EAL 2 augmented with
+ADV_FSP.3, ALC_FLR.3
+Developer
+APPLE INC.
+7 place d’Iena
+75016 Paris, France
+Sponsor
+APPLE INC.
+7 place d’Iena
+75016 Paris, France
+Evaluation facility
+THALES / CNES
+290 allée du Lac,
+31670 Labège, France
+Applicable recognition agreements
+CCRA
+This certificate is recognized at the level EAL2
+augmented with FLR.3.
+SOG-IS
+This certificate is recognized at the level EAL2
+augmented with FLR.3.C e r t i f i c a t i o n R e p o r t
+A N S S I - C C 2 0 2 2 / 5
+S t r o n g C u s t o m e r A u t h e n t i c a t i o n f o r A p p l e P a y
+O n i P h o n e S E ( 2 n d
+g e n e r a t i o n ) r u n n i n g i O S 1 4 . 5 . 1
+( V e r s i o n 1 8 E 2 1 2 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1 P a g e 4 s u r 1 3
+FOREWORD
+Certification of the security provided by information technology products and systems is governed by amended decree
+2002-535 of 18th April 2002. This decree indicates that:
+- The Agence nationale de la sécurité des systèmes d’information establishes certification reports. These reports
+specify the characteristics of the security objectives proposed. They may contain any warnings that their authors
+consider are worth mentioning for security reasons. The people who order the reports may choose whether or
+not to communicate them to third parties or to make them public (article 7).
+- The certificates awarded by the directeur général de l’Agence nationale de la sécurité des systèmes
+d’information certify that the individual product or system submitted for evaluation meets the specified security
+characteristics. They also certify that the evaluations were carried out according to current rules and standards,
+with the required levels of competence and impartiality (article 8).
+The certification procedures are available on the website www.ssi.gouv.fr.C e r t i f i c a t i o n R e p o r t
+A N S S I - C C 2 0 2 2 / 5
+S t r o n g C u s t o m e r A u t h e n t i c a t i o n f o r A p p l e P a y
+O n i P h o n e S E ( 2 n d
+g e n e r a t i o n ) r u n n i n g i O S 1 4 . 5 . 1
+( V e r s i o n 1 8 E 2 1 2 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1 P a g e 5 s u r 1 3
+TABLE OF CONTENTS
+1 The product...................................................................................................................................................................6
+1.1 Presentation of the product.......................................................................................................................................................6
+1.2 Product description ..................................................................................................................................................................6
+1.2.1 Introduction.......................................................................................................................................................................................... 6
+1.2.2 Security services .................................................................................................................................................................................. 6
+1.2.3 Architecture ......................................................................................................................................................................................... 6
+1.2.4 Product identification........................................................................................................................................................................... 7
+1.2.5 Life cycle............................................................................................................................................................................................. 8
+1.2.6 Evaluated configuration....................................................................................................................................................................... 8
+2 The evaluation...............................................................................................................................................................9
+2.1 Evaluation standards................................................................................................................................................................9
+2.2 Evaluation work.......................................................................................................................................................................9
+2.3 Cryptographic mechanisms analysis according to the ANSSI's technical reference bases.......................................................9
+2.4 Random number generator analysis.........................................................................................................................................9
+3 The certification..........................................................................................................................................................10
+3.1 Conclusion.............................................................................................................................................................................10
+3.2 Usage restrictions...................................................................................................................................................................10
+3.3 Recognition of the certificate.................................................................................................................................................10
+3.3.1 European recognition (SOG-IS)......................................................................................................................................................... 10
+3.3.2 International Common Criteria recognition (CCRA)......................................................................................................................... 11
+ANNEXE A. Document references of the evaluated product....................................................................................12
+ANNEXE B. Reference related to the certification....................................................................................................13C e r t i f i c a t i o n R e p o r t
+A N S S I - C C 2 0 2 2 / 5
+S t r o n g C u s t o m e r A u t h e n t i c a t i o n f o r A p p l e P a y
+O n i P h o n e S E ( 2 n d
+g e n e r a t i o n ) r u n n i n g i O S 1 4 . 5 . 1
+( V e r s i o n 1 8 E 2 1 2 )
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1 P a g e 6 s u r 1 3
+1 The product
+1.1 Presentation of the product
+The evaluated product is «Strong Customer Authentication for Apple Pay on iPhone SE (2nd
+generation) running iOS
+14.5.1, version 18E212» developed by APPLE INC.
+Apple Payis a mobile payment solutiondeveloped byApple. After registeringa bankcard in their Apple device,users can
+make payments with their device. For the payment to succeed, users must sign in on the device through a password, a
+digital fingerprint, or facial recognition. This device can be an iPhone, an iPad, an Apple Watch, or a Mac device.
+For the evaluation, the only Apple hardware taken into account is iPhone SE (2nd
+generation) with the chip A13 Bionic,
+running iOS 14.5.1 (18E212) with fingerprint (Touch ID) and password as a means of user authentication.
+1.2 Product description
+1.2.1 Introduction
+The security target [ST] defines the evaluated product, its evaluated security functionalities, and its operating
+environment.
+1.2.2 Security services
+The main security services provided by the product are:
+- user authentication management (enrolment, authentication, etc.);
+- secure use of Apple Pay and Apple Cash (provisioning of cards, management of transactions including anti-
+replay).
+- protection of stored data (data encryption, secure erasure);
+- protection of data in transit (biometric sensor to SEP, SEP to SE);
+- secure software update.
+1.2.3 Architecture
+The TOE corresponds to the following elements of iPhone SE (2nd
+generation) running iOS 14.5.1 (18E212), which are
+involved in the implementation of the services covered by this evaluation:
+- System on Chip A13 Bionic including:
+o the Application Processor (AP): application processor running the operating system and user
+applications;
+o the Secure Enclave Processor (SEP): secure processor executing a secure operating system (SEPOS)
+and secure applications in a dedicated environment;
+- the screen allowing, among other things, the user to type in their password to authenticate.

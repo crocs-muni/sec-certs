@@ -1,0 +1,165 @@
+PREMIER MINISTRE
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Rapport de certification ANSSI-CC-2011/80
+Mécanisme SAC de l'application eTravel EAC
+v1.3 chargée sur la carte à puce MultiApp V2
+SAC (PACE) masquée sur le composant
+SLE66CLX1440PE m2091/a13
+Paris, le 7 février 2012
+Le directeur général de l’agence nationale
+de la sécurité des systèmes d’information
+Patrick Pailloux
+[ORIGINAL SIGNE]Rapport de certification ANSSI-CC-2011/80
+Mécanisme SAC de l'application eTravel EAC v1.3
+chargée sur la carte à puce MultiApp V2 SAC (PACE)
+masquée sur le composant SLE66CLX1440PE m2091/a13
+Page 2 sur 23 ANSSI-CC-CER-F-07.008
+Avertissement
+Ce rapport est destiné à fournir aux commanditaires un document leur permettant d’attester du
+niveau de sécurité offert par le produit dans les conditions d’utilisation ou d’exploitation
+définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à
+l’acquéreur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le
+produit de manière à se trouver dans les conditions d’utilisation pour lesquelles le produit a
+été évalué et certifié ; c’est pourquoi ce rapport de certification doit être lu conjointement aux
+guides d’utilisation et d’administration évalués ainsi qu’à la cible de sécurité du produit qui
+décrit les menaces, les hypothèses sur l’environnement et les conditions d’emploi
+présupposées afin que l’utilisateur puisse juger de l’adéquation du produit à son besoin en
+termes d’objectifs de sécurité.
+La certification ne constitue pas en soi une recommandation du produit par l’agence nationale
+de la sécurité des systèmes d’information (ANSSI), et ne garantit pas que le produit certifié
+soit totalement exempt de vulnérabilités exploitables.
+Toute correspondance relative à ce rapport doit être adressée au :
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Centre de certification
+51, boulevard de la Tour Maubourg
+75700 Paris cedex 07 SP
+certification.anssi@ssi.gouv.fr
+La reproduction de ce document sans altération ni coupure est autorisée.Mécanisme SAC de l'application eTravel EAC v1.3 chargée
+sur la carte à puce MultiApp V2 SAC (PACE) masquée sur
+le composant SLE66CLX1440PE m2091/a13 Rapport de certification ANSSI-CC-2011/80
+ANSSI-CC-CER-F-07.008 Page 3 sur 23
+Référence du rapport de certification
+ANSSI-CC-2011/80
+Nom du produit
+Mécanisme SAC de l'application eTravel EAC v1.3 chargée
+sur la carte à puce MultiApp V2 SAC (PACE) masquée sur
+le composant SLE66CLX1440PE m2091/a13
+Référence/version du produit
+Version du masque : 1.0
+Version plateforme Java Card MultiApp : 2.0
+Version du patch : 3.0
+Conformité à un profil de protection
+ANSSI-CC-PP-2010/06, [PP SAC], version 1.00
+Protection Profile – Machine Readable Travel Document – SAC (PACE V2)
+Supplemental Access Control
+Critères d’évaluation et version
+Critères Communs version 3.1 révision 3
+Niveau d’évaluation
+EAL 4 augmenté
+ALC_DVS.2, AVA_VAN.5
+Développeur(s)
+Gemalto
+6 rue de la Verrerie,
+92197 Meudon cedex, France
+Infineon Technologies AG
+AIM CC SM PS – Am Campeon 1-12,
+85579 Neubiberg, Allemagne
+Commanditaire
+Gemalto
+6 rue de la Verrerie,
+92197 Meudon cedex, France
+Centre d’évaluation
+Serma Technologies
+30 avenue Gustave Eiffel, 33608 Pessac, France
+Accords de reconnaissance applicables
+CCRA
+Le produit est reconnu au niveau EAL4.
+SOG-ISRapport de certification ANSSI-CC-2011/80
+Mécanisme SAC de l'application eTravel EAC v1.3
+chargée sur la carte à puce MultiApp V2 SAC (PACE)
+masquée sur le composant SLE66CLX1440PE m2091/a13
+Page 4 sur 23 ANSSI-CC-CER-F-07.008
+Préface
+La certification
+La certification de la sécurité offerte par les produits et les systèmes des technologies de
+l’information est régie par le décret 2002-535 du 18 avril 2002 modifié. Ce décret indique
+que :
+• L’agence nationale de la sécurité des systèmes d’information élabore les rapports de
+certification. Ces rapports précisent les caractéristiques des objectifs de sécurité
+proposés. Ils peuvent comporter tout avertissement que ses rédacteurs estiment utile de
+mentionner pour des raisons de sécurité. Ils sont, au choix des commanditaires,
+communiqués ou non à des tiers ou rendus publics (article 7).
+• Les certificats délivrés par le Premier ministre attestent que l’exemplaire des produits
+ou systèmes soumis à évaluation répond aux caractéristiques de sécurité spécifiées. Ils
+attestent également que les évaluations ont été conduites conformément aux règles et
+normes en vigueur, avec la compétence et l’impartialité requises (article 8).
+Les procédures de certification sont disponibles sur le site Internet www.ssi.gouv.fr.Mécanisme SAC de l'application eTravel EAC v1.3 chargée
+sur la carte à puce MultiApp V2 SAC (PACE) masquée sur
+le composant SLE66CLX1440PE m2091/a13 Rapport de certification ANSSI-CC-2011/80
+ANSSI-CC-CER-F-07.008 Page 5 sur 23
+Table des matières
+1. LE PRODUIT ............................................................................................................................... 6
+1.1. PRESENTATION DU PRODUIT .................................................................................................. 6
+1.2. DESCRIPTION DU PRODUIT ..................................................................................................... 6
+1.2.1. Identification du produit................................................................................................ 6
+1.2.2. Services de sécurité....................................................................................................... 7
+1.2.3. Architecture................................................................................................................... 7
+1.2.4. Cycle de vie................................................................................................................... 8
+1.2.5. Configuration évaluée................................................................................................. 13
+2. L’EVALUATION....................................................................................................................... 14
+2.1. REFERENTIELS D’EVALUATION............................................................................................ 14
+2.2. TRAVAUX D’EVALUATION ................................................................................................... 14
+2.3. COTATION DES MECANISMES CRYPTOGRAPHIQUES SELON LE REFERENTIEL TECHNIQUE DE
+L’ANSSI............................................................................................................................................ 15
+2.4. ANALYSE DU GENERATEUR D’ALEAS................................................................................... 15
+3. LA CERTIFICATION............................................................................................................... 16
+3.1. CONCLUSION........................................................................................................................ 16
+3.2. RESTRICTIONS D’USAGE....................................................................................................... 16
+3.3. RECONNAISSANCE DU CERTIFICAT ...................................................................................... 16
+3.3.1. Reconnaissance européenne (SOG-IS) ....................................................................... 16
+3.3.2. Reconnaissance internationale critères communs (CCRA) ........................................ 17
+ANNEXE 1. NIVEAU D’EVALUATION DU PRODUIT.............................................................. 18
+ANNEXE 2. REFERENCES DOCUMENTAIRES DU PRODUIT EVALUE ............................ 20
+ANNEXE 3. REFERENCES LIEES A LA CERTIFICATION.................................................... 23Rapport de certification ANSSI-CC-2011/80
+Mécanisme SAC de l'application eTravel EAC v1.3
+chargée sur la carte à puce MultiApp V2 SAC (PACE)
+masquée sur le composant SLE66CLX1440PE m2091/a13
+Page 6 sur 23 ANSSI-CC-CER-F-07.008
+1. Le produit
+1.1. Présentation du produit
+Le produit évalué est la carte à puce « MultiApp v2 SAC (PACE) », pouvant être en mode
+contact ou dual. Le produit est développé par la société Gemalto et embarqué sur le
+microcontrôleur SLE66CLX1440PE m2091/a13 fabriqué par la société Infineon
+Technologies AG.
+Le produit évalué est composé :
+- de l’application native eTravel EAC v1.3, comportant le mécanisme SAC, qui réalise
+les fonctions du passeport électronique ;
+- de la plateforme ouverte JavaCard MultiApp v2.0, qui permet de charger des applets,
+durant la phase opérationnelle. Cette plateforme est certifiée par ailleurs sous la
+référence [ANSSI-CC-2011/10].
+Deux autres applications, en dehors du périmètre de cette évaluation, sont embarquées dans la
+ROM du produit. Il s’agit de l’applet IAS Classic, destinée à faire de la signature
+électronique, et de l’applet MPCOS qui est une application de fidélité et de porte-monnaie
+électronique.
+1.2. Description du produit
+La cible de sécurité [ST] définit le produit évalué, ses fonctionnalités de sécurité évaluées et
+son environnement d’exploitation.
+Cette cible de sécurité [ST] est strictement conforme au profil de protection [PP SAC].
+1.2.1. Identification du produit
+Les éléments constitutifs du produit sont identifiés dans la liste de configuration [CONF].
+La version certifiée du produit est identifiable par les éléments présents dans la réponse que
+donne le produit suite à la commande GET DATA (cf. [GUIDES]).
+La commande GET DATA pour le tag ‘01 03’ donne la réponse ‘B0 85 2E 35 11 30 40 90 00
+E9 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00’, dont les éléments
+d’identification sont les suivants :
+Nom de la famille Java Card B0
+Nom du système d’exploitation MultiApp ID v2.0 85
+Numéro du masque G207 2E
+Nom du produit G207 SAC 35
+Configuration du produit Configuration certifiée 11
+Version du patch version 3.0 30
+Fabriquant du microcontrôleur Infineon 40 90
+Version du microcontrôleur SLE66CLX1440 00 E9
+Identifiant du sous-masque SLE66CLX1440PE (G207A) 0A 00

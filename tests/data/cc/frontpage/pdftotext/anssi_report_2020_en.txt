@@ -1,0 +1,66 @@
+PREMIER MINISTRE
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d’information
+Certification report ANSSI-CC-2020/20
+MS6003
+(Rev C)
+Paris, April 16th
+, 2020
+COURTESY TRANSLATIONCertification report ANSSI-CC-2020/20 MS6003 Rev C
+Warning
+This report is intended to provide people who request evaluations with a document to certify
+the level of security provided by the product under the usage or operating conditions defined
+in this report for the version which was evaluated. It is also intended to provide potential
+acquirers of the product with the conditions under which they may use the product to ensure
+that they meet the conditions for which the product was evaluated and certified; this is why
+the certification report must be read in conjunction with the evaluated usage and
+administration guides and with the product's security target which describes the pre-supposed
+threats, environmental hypotheses and usage conditions so that the user can judge whether the
+product is suitable for their needs in terms of security objectives.
+The certification does not in itself constitute a product recommendation by the agence
+nationale de la sécurité des systèmes d’information (ANSSI) and does not guarantee that the
+certified product is completely free of vulnerabilities that can be exploited.
+All correspondence relating to this report must be sent to:
+Secrétariat général de la défense et de la sécurité nationale
+Agence nationale de la sécurité des systèmes d'information
+Centre de certification
+51, boulevard de la Tour Maubourg
+75700 Paris cedex 07 SP
+certification@ssi.gouv.fr
+Reproduction of this document without alteration or division is authorised.
+Page 2 of 14 ANSSI-CC-CER-F-07.024MS6003 Rev C Certification report ANSSI-CC-2020/20
+Certification report reference
+ANSSI-CC-2020/20
+Product name
+MS6003
+Product reference/version
+Rev C
+Conformity with a protection profile
+Security IC Platform Protection Profile
+with Augmentation Packages
+BSI-CC-PP-0084-2014, version 1.0
+Conformity with packages
+“Authentication of the security IC”
+“Loader dedicated for usage in Secured Environment only”
+“Loader dedicated for usage by authorized users only”
+Evaluation criteria and version
+Common Criteria version 3.1 revision 5
+Evaluation level
+EAL5 augmented
+ALC_DVS.2, AVA_VAN.5
+Developer(s)
+WISeKey
+Arteparc Bachasson, bat A, Rue de la carrière de Bachasson, CS70025
+13590 Meyreuil, France
+Request made by
+WISeKey
+Arteparc Bachasson, bat A, Rue de la carrière de Bachasson, CS70025
+13590 Meyreuil, France
+Evaluation centre
+CEA- LETI
+17 rue des martyrs, 38054 Grenoble Cedex 9, France
+Applicable recognition agreements
+CCRA
+This certificate is recognised at EAL2 level
+SOG-IS
+ANSSI-CC-CER-F-07.024 Page 3 of 14

@@ -1,0 +1,120 @@
+Agence nationale de la sécurité des systèmes d'information
+
+## Rapport de certification ANSSI-CC-2024/04
+
+## Trusted Platform Modules ST33KTPM2XSPI &amp; ST33KTPM2X (TPM Firmware 9.257)
+
+Paris, le 04 Avril 2024
+
+Le directeur général de l'Agence nationale de la sécurité des systèmes d'information
+
+Vincent STRUBEL
+
+[ORIGINAL SIGNE]
+
+## Secrétariat général de la défense et de la sécurité nationale
+
+5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2
+
+R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 4
+
+T r u s t e d   P l a t f o r m   M o d u l e s   S T 3 3 K T P M 2 X S P I   &amp;   S T 3 3 K T P M 2 X ( T P M   F i r m w a r e   9 . 2 5 7 )
+
+## AVERTISSEMENT
+
+Ce rapport est destiné à fournir aux commanditaires un document leur permettant d'attester du niveau de sécurité offert par le produit dans les conditions d'utilisation ou d'exploitation définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l'acquéreur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de manière à se trouver dans les conditions d'utilisation pour lesquelles le produit a été évalué et certifié ; c'est pourquoi  ce  rapport  de  certification  doit  être  lu  conjointement  aux  guides  d'utilisation  et d'administration  évalués  ainsi  qu'à  la  cible  de  sécurité  du  produit  qui  décrit  les  menaces,  les hypothèses sur l'environnement et les conditions d'emploi présupposées afin que l'utilisateur puisse juger de l'adéquation du produit à son besoin en termes d'objectifs de sécurité.
+
+La certification ne constitue pas en soi une recommandation du produit par l'Agence nationale de la sécurité des systèmes d'information (ANSSI) et ne garantit pas que le produit certifié soit totalement exempt de vulnérabilités exploitables.
+
+Toute correspondance relative à ce rapport doit être adressée au :
+
+Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP
+
+[certification@ssi.gouv.fr](mailto:certification@ssi.gouv.fr)
+
+La reproduction de ce document sans altération ni coupure est autorisée.
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 5
+
+P a g e 2 s u r 1 2
+
+R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 4
+
+T r u s t e d   P l a t f o r m   M o d u l e s   S T 3 3 K T P M 2 X S P I   &amp;   S T 3 3 K T P M 2 X ( T P M   F i r m w a r e   9 . 2 5 7 )
+
+Référence du rapport de certification
+
+Nom du produit
+
+## ANSSI-CC-2024/04
+
+## Trusted Platform Modules ST33KTPM2XSPI &amp; ST33KTPM2X
+
+Référence/version du produit
+
+Conformité à un profil de protection TPM Firmware 9.257
+
+## Protection Profile PC Client Specific TPM
+
+avec conformité aux packages :
+
+PP PCCS TPM F2.0 L0 r1.59 V1.3, certifié ANSSI-CC-PP-2021/02 le 30 novembre 2021
+
+Critère d'évaluation et version
+
+'ECDAA Optional Package'
+
+Niveau d'évaluation
+
+## Critères Communs version 3.1 révision 5
+
+## EAL4 augmenté
+
+ALC_DVS.2, ALC_FLR.1, AVA_VAN.5
+
+## STMICROELECTRONICS GRAND OUEST SAS
+
+10 rue de Jouanet, 35700, Rennes, France
+
+## STMICROELECTRONICS GRAND OUEST SAS
+
+Centre d'évaluation
+
+Accords de reconnaissance applicables
+
+10 rue de Jouanet,
+
+35700, Rennes, France
+
+## THALES / CNES
+
+290 allée du Lac, 31670 Labège, France
+
+Ce certificat est reconnu au niveau EAL2 augmenté de ALC_FLR.1.
+
+Développeur
+
+Commanditaire SOG-IS
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 5
+
+P a g e 3 s u r 1 2
+
+R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 4
+
+T r u s t e d   P l a t f o r m   M o d u l e s   S T 3 3 K T P M 2 X S P I   &amp;   S T 3 3 K T P M 2 X ( T P M   F i r m w a r e   9 . 2 5 7 )
+
+## PREFACE
+
+La  certification  de  la  sécurité  offerte  par  les  produits  et  les  systèmes  des  technologies  de l'information est régie par le décret 2002-535 du 18 avril 2002 modifié. Ce décret indique que :
+
+- -l'Agence  nationale  de  la  sécurité  des  systèmes  d'information  élabore  les  rapports  de certification. Ces rapports précisent les caractéristiques des objectifs de sécurité proposés. Ils peuvent comporter tout avertissement que ses rédacteurs estiment utile de mentionner pour des raisons de sécurité. Ils sont, au choix des commanditaires, communiqués ou non à des tiers ou rendus publics (article 7) ;
+- -les  certificats  délivrés  par  le  directeur  général  de  l'Agence  nationale  de  la  sécurité  des systèmes  d'information  attestent  que  l'exemplaire  des  produits  ou  systèmes  soumis  à évaluation répond aux caractéristiques de sécurité spécifiées. Ils attestent également que les évaluations  ont  été  conduites  conformément  aux  règles  et  normes  en  vigueur,  avec  la compétence et l'impartialité requises (article 8).
+
+Les procédures de certification sont disponibles sur le site Internet www.cyber.gouv.fr.
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 5
+
+P a g e 4 s u r 1 2
+
+R a p p o r t   d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 2 4 / 0 4

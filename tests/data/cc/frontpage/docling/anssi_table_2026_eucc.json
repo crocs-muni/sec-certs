@@ -1,0 +1,3006 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.10.0",
+ "name": "cert_report",
+ "pages": {
+  "1": {
+   "page_no": 1,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 842.0399780273438
+   }
+  },
+  "2": {
+   "page_no": 2,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 842.0399780273438
+   }
+  },
+  "3": {
+   "page_no": 3,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 842.0399780273438
+   }
+  },
+  "4": {
+   "page_no": 4,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 842.0399780273438
+   }
+  },
+  "5": {
+   "page_no": 5,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 842.0399780273438
+   }
+  },
+  "6": {
+   "page_no": 6,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 842.0399780273438
+   }
+  }
+ },
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 17.0,
+      "t": 831.8719780273437,
+      "r": 265.45600000000013,
+      "b": 822.9439780273437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/1",
+   "label": "text",
+   "text": "Agence nationale de la sécurité des systèmes d'information",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 62.04,
+      "t": 677.5319780273437,
+      "r": 216.39709199999996,
+      "b": 655.0562761639898,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/2",
+   "label": "section_header",
+   "text": "Rapport de certification / Certification report EUCC-3090-2026-02",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 112.19999999999999,
+      "t": 496.4399780273438,
+      "r": 492.18,
+      "b": 455.90640355925865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/3",
+   "label": "text",
+   "text": "CombICAO v3.1 on Cosmo X² (BAC and CA Configuration)",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 108.94200000000001,
+      "t": 422.4059780273438,
+      "r": 491.082,
+      "b": 381.9778662261015,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/4",
+   "label": "text",
+   "text": "(Applet Code Versions : '20 38 21 FF';Applet Internal",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 70.16999999999996,
+      "t": 372.4739780273438,
+      "r": 529.7820000000002,
+      "b": 357.0118662261015,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/5",
+   "label": "text",
+   "text": "Version : '01 03 04 11')",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 202.52399999999997,
+      "t": 347.50797802734377,
+      "r": 397.33799999999997,
+      "b": 332.0458662261015,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/6",
+   "label": "text",
+   "text": "Paris, le 18/2/2026 | 17:19 CET",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 297.6,
+      "t": 220.85085802734375,
+      "r": 456.42503999999997,
+      "b": 205.17627616398977,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/7",
+   "label": "section_header",
+   "text": "Secrétariat général de la défense et de la sécurité nationale",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 372.36,
+      "t": 780.2399780273438,
+      "r": 564.3455999999994,
+      "b": 753.2552836075032,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/8",
+   "label": "page_footer",
+   "text": "5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 129.36,
+      "t": 25.879658027343794,
+      "r": 467.66136000000034,
+      "b": 19.79007802734384,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/9",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 17.0,
+      "t": 831.8719780273437,
+      "r": 265.45600000000013,
+      "b": 822.9439780273437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/10",
+   "label": "page_header",
+   "text": "C o m b I C A O   v 3 . 1   o n   C o s m o   X ²   ( B A C   a n d   C A   C o n f i g u r a t i o n ) ( A p p l e t   C o d e   V e r s i o n s   :   ' 2 0   3 8   2 1   F F ' ; A p p l e t   I n t e r n a l V e r s i o n   :   ' 0 1   0 3   0 4   1 1 ' )",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 284.76,
+      "t": 780.9196580273438,
+      "r": 535.0830480000012,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/11",
+   "label": "text",
+   "text": "R a p p o r t   d e   c e r t i f i c a t i o n   /   C e r t i f i c a t i o n   r e p o r t E U C C - 3 0 9 0 - 2 0 2 6 - 0 2",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 62.16,
+      "t": 773.3596580273438,
+      "r": 259.801296,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/12",
+   "label": "section_header",
+   "text": "AVERTISSEMENT / WARNING",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 201.72,
+      "t": 729.1079780273437,
+      "r": 393.47999999999996,
+      "b": 717.0514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/13",
+   "label": "text",
+   "text": "Ce rapport est destiné à fournir aux commanditaires un document leur permettant d'attester du niveau de sécurité offert par le produit dans les conditions d'utilisation ou d'exploitation définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l'acquéreur potentiel du produit les conditions dans lesquelles il pourra exploiter ou utiliser le produit de manière à se trouver dans les conditions d'utilisation pour lesquelles le produit a été évalué et certifié ; c'est pourquoi  ce  rapport  de  certification  doit  être  lu  conjointement  aux  guides  d'utilisation  et d'administration  évalués  ainsi  qu'à  la  cible  de  sécurité  du  produit  qui  décrit  les  menaces,  les hypothèses sur l'environnement et les conditions d'emploi présupposées afin que l'utilisateur puisse juger de l'adéquation du produit à son besoin en termes d'objectifs de sécurité.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 56.639999999999986,
+      "t": 687.3719780273437,
+      "r": 541.2786600000005,
+      "b": 567.7821961639896,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/14",
+   "label": "text",
+   "text": "La certification ne constitue pas en soi une recommandation du produit par l'Agence nationale de la sécurité des systèmes d'information (ANSSI) et ne garantit pas que le produit certifié soit totalement exempt de vulnérabilités exploitables.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 56.639999999999986,
+      "t": 556.5374180273436,
+      "r": 541.2906120000008,
+      "b": 520.2530761639896,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/15",
+   "label": "text",
+   "text": "This report is intended to provide individuals requesting evaluations with a document certifying the level of security provided by the product, under the usage or operating conditions defined in this report, for the version that was evaluated.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 56.639999999999986,
+      "t": 489.5399780273438,
+      "r": 540.9678000000006,
+      "b": 456.88140508304673,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/16",
+   "label": "text",
+   "text": "It is also intended to inform potential purchasers of the product about the conditions under which it can be used to ensure compliance with the requirements for which the product was evaluated and certified. For this reason, the certification report must be read in conjunction with the evaluated usage and administration guides, as well as the  product's  security  target,  which  describes  the  assumed  threats,  environmental  assumptions,  and  usage conditions. This allows users to determine whether the product meets their security objectives.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 56.639999999999986,
+      "t": 446.0969780273438,
+      "r": 540.9903000000008,
+      "b": 388.47240508304674,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/17",
+   "label": "text",
+   "text": "The certification itself does not constitute a product endorsement by the Agence nationale de la sécurité des systèmes d'information (ANSSI), nor does it guarantee that the certified product is entirely free from exploitable vulnerabilities.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 56.64000000000004,
+      "t": 377.68797802734383,
+      "r": 541.0082999999996,
+      "b": 345.02940508304675,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/18",
+   "label": "section_header",
+   "text": "Toute correspondance relative à ce rapport doit être adressée au :",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 132.96,
+      "t": 291.13197802734385,
+      "r": 457.48920000000004,
+      "b": 282.57627616398975,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/19",
+   "label": "text",
+   "text": "All correspondence related to this report must be sent to:",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 171.12,
+      "t": 271.7399780273438,
+      "r": 419.07,
+      "b": 264.04740508304667,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/20",
+   "label": "text",
+   "text": "Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 149.99783999999997,
+      "t": 231.00333802734372,
+      "r": 440.33184000000006,
+      "b": 166.99035616398965,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/21",
+   "label": "text",
+   "text": "certification@ssi.gouv.fr",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 235.93271999999996,
+      "t": 147.8174180273437,
+      "r": 354.54636,
+      "b": 139.26171616398972,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/22",
+   "label": "text",
+   "text": "La reproduction de ce document sans altération ni coupure est autorisée.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 115.92467999999997,
+      "t": 120.0078980273438,
+      "r": 474.41496,
+      "b": 111.4521961639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/23",
+   "label": "text",
+   "text": "Reproduction of this document without alteration or cutting is authorized.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 131.28,
+      "t": 106.61997802734379,
+      "r": 458.907,
+      "b": 98.88892212672272,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/24",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 62.16216000000003,
+      "t": 71.48085802734374,
+      "r": 180.492144,
+      "b": 65.39127802734379,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/25",
+   "label": "page_footer",
+   "text": "P a g e 2 s u r 1 7",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 473.2857600000001,
+      "t": 71.48085802734374,
+      "r": 535.0920000000001,
+      "b": 65.1891707546165,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/26",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 17.0,
+      "t": 831.8719780273437,
+      "r": 265.45600000000013,
+      "b": 822.9439780273437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/27",
+   "label": "text",
+   "text": "R a p p o r t   d e   c e r t i f i c a t i o n   /   C e r t i f i c a t i o n   r e p o r t E U C C - 3 0 9 0 - 2 0 2 6 - 0 2",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.16,
+      "t": 773.3596580273438,
+      "r": 259.801296,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/28",
+   "label": "section_header",
+   "text": "PREFACE / FOREWORD",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 56.64,
+      "t": 729.1079780273437,
+      "r": 200.52000000000004,
+      "b": 717.0514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/29",
+   "label": "text",
+   "text": "La  certification  de  la  sécurité  offerte  par  les  produits  et  les  systèmes  des  technologies  de l'information est régie par le décret 2002-535 du 18 avril 2002 modifié. Ce décret indique que :",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 56.64,
+      "t": 687.3719780273437,
+      "r": 541.2408120000005,
+      "b": 664.8921961639898,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/30",
+   "label": "list_item",
+   "text": "-l'Agence  nationale  de  la  sécurité  des  systèmes  d'information  élabore  les  rapports  de certification. Ces rapports précisent les caractéristiques des objectifs de sécurité proposés. Ils peuvent comporter tout avertissement que ses rédacteurs estiment utile de mentionner pour des raisons de sécurité;",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 74.64768000000004,
+      "t": 659.6433380273437,
+      "r": 541.2537599999999,
+      "b": 609.4349161639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/31",
+   "label": "list_item",
+   "text": "-Les  certificats  délivrés  par  le  directeur  général  de  l'Agence  nationale  de  la  sécurité  des systèmes d'information attestent que l'exemplaire des produits soumis à évaluation répond aux caractéristiques de sécurité spécifiées. Ils attestent également que les évaluations ont été  conduites  conformément  aux  règles  et  normes  en  vigueur,  avec  la  compétence  et l'impartialité requises (article 8).",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 74.63772000000003,
+      "t": 604.1860580273436,
+      "r": 541.2278640000001,
+      "b": 540.0535561639896,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/32",
+   "label": "text",
+   "text": "Certification of the security provided by information technology products and systems is governed by amended Decree 2002-535 of April 18 th , 2002. This decree states that:",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 56.64,
+      "t": 515.4599780273438,
+      "r": 541.0083000000008,
+      "b": 495.28440508304675,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/33",
+   "label": "list_item",
+   "text": "-The Agence nationale de la sécurité des systèmes d'information drafts the certification reports. These reports specify the characteristics of the proposed security objectives. They may include any warnings authors deem necessary to mention for security reasons . .",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 74.63399999999999,
+      "t": 490.4969780273438,
+      "r": 541.0230000000012,
+      "b": 457.68292212672264,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/34",
+   "label": "list_item",
+   "text": "-The  certificates  issued  by  the  Director  General  of  ANSSI  certify  that  the  specific  product  or  system submitted for evaluation meets the defined security characteristics. They also confirm that the evaluations were carried out according to current rules and standards, with the required levels of competence and impartiality (Article 8).",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 74.64300000000009,
+      "t": 452.9399780273438,
+      "r": 541.0584000000005,
+      "b": 407.7984050830467,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/35",
+   "label": "section_header",
+   "text": "Ce rapport est conforme à [EUCC].",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 56.64,
+      "t": 388.68789802734375,
+      "r": 228.16115999999997,
+      "b": 380.1321961639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/36",
+   "label": "text",
+   "text": "This report is in compliance with [EUCC].",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 56.64,
+      "t": 375.2999780273438,
+      "r": 231.627,
+      "b": 367.60740508304673,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/37",
+   "label": "text",
+   "text": "Les procédures de certification sont disponibles sur le site Internet https://www.cyber.gouv.fr/.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 56.64,
+      "t": 342.49197802734375,
+      "r": 517.36968,
+      "b": 333.9362761639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/38",
+   "label": "text",
+   "text": "The certification procedures are available on the website www.cyber.gouv.fr.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 56.64,
+      "t": 323.7719780273437,
+      "r": 385.48920000000004,
+      "b": 315.2588639689884,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/39",
+   "label": "text",
+   "text": "C o m b I C A O   v 3 . 1   o n   C o s m o   X ²   ( B A C   a n d   C A   C o n f i g u r a t i o n ) ( A p p l e t   C o d e   V e r s i o n s   :   ' 2 0   3 8   2 1   F F ' ; A p p l e t   I n t e r n a l V e r s i o n   :   ' 0 1   0 3   0 4   1 1 ' )",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 284.76,
+      "t": 780.9196580273438,
+      "r": 535.0830480000012,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/40",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.16216000000003,
+      "t": 71.48085802734374,
+      "r": 180.492144,
+      "b": 65.39127802734379,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/41",
+   "label": "page_footer",
+   "text": "P a g e 3 s u r 1 7",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 473.2857600000001,
+      "t": 71.48085802734374,
+      "r": 535.0920000000001,
+      "b": 65.1891707546165,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/42",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 17.0,
+      "t": 831.8719780273437,
+      "r": 265.45600000000013,
+      "b": 822.9439780273437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/43",
+   "label": "page_header",
+   "text": "C o m b I C A O   v 3 . 1   o n   C o s m o   X ²   ( B A C   a n d   C A   C o n f i g u r a t i o n ) ( A p p l e t   C o d e   V e r s i o n s   :   ' 2 0   3 8   2 1   F F ' ; A p p l e t   I n t e r n a l V e r s i o n   :   ' 0 1   0 3   0 4   1 1 ' )",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 284.76,
+      "t": 780.9196580273438,
+      "r": 535.0830480000012,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/44",
+   "label": "text",
+   "text": "R a p p o r t   d e   c e r t i f i c a t i o n   /   C e r t i f i c a t i o n   r e p o r t E U C C - 3 0 9 0 - 2 0 2 6 - 0 2",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 62.16,
+      "t": 773.3596580273438,
+      "r": 259.801296,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/45",
+   "label": "section_header",
+   "text": "TABLE DES MATIERES / TABLE OF CONTENT",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 156.96,
+      "t": 729.1079780273437,
+      "r": 438.34799999999996,
+      "b": 717.0514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/46",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 62.16216000000003,
+      "t": 71.48085802734374,
+      "r": 180.492144,
+      "b": 65.39127802734379,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/47",
+   "label": "page_footer",
+   "text": "P a g e 4 s u r 1 7",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 473.2857600000001,
+      "t": 71.48085802734374,
+      "r": 535.0920000000001,
+      "b": 65.1891707546165,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/48",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 17.0,
+      "t": 831.8719780273437,
+      "r": 265.45600000000013,
+      "b": 822.9439780273437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/49",
+   "label": "page_header",
+   "text": "C o m b I C A O   v 3 . 1   o n   C o s m o   X ²   ( B A C   a n d   C A   C o n f i g u r a t i o n ) ( A p p l e t   C o d e   V e r s i o n s   :   ' 2 0   3 8   2 1   F F ' ; A p p l e t   I n t e r n a l V e r s i o n   :   ' 0 1   0 3   0 4   1 1 ' )",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 284.76,
+      "t": 780.9196580273438,
+      "r": 535.0830480000012,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/50",
+   "label": "text",
+   "text": "R a p p o r t   d e   c e r t i f i c a t i o n   /   C e r t i f i c a t i o n   r e p o r t E U C C - 3 0 9 0 - 2 0 2 6 - 0 2",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.16,
+      "t": 773.3596580273438,
+      "r": 259.801296,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/51",
+   "label": "section_header",
+   "text": "1 Résumé / Summary",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 56.64,
+      "t": 729.9599780273437,
+      "r": 183.36249600000005,
+      "b": 719.6552836075032,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/52",
+   "label": "text",
+   "text": "Référence du rapport de certification / Certification report reference",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 695.0999780273437,
+      "r": 328.6440239999994,
+      "b": 687.3689221267226,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/53",
+   "label": "section_header",
+   "text": "EUCC-3090-2026-02",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 229.56,
+      "t": 677.5079780273437,
+      "r": 369.5508,
+      "b": 665.4514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/54",
+   "label": "text",
+   "text": "Nom du produit / Product name",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 660.2279780273439,
+      "r": 186.08691600000006,
+      "b": 653.3215680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/55",
+   "label": "section_header",
+   "text": "CombICAO v3.1 on Cosmo X² (BAC and CA Configuration)",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 99.36,
+      "t": 643.5479780273438,
+      "r": 499.75079999999997,
+      "b": 631.4914855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/56",
+   "label": "text",
+   "text": "Référence/version du produit / Product reference/version",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 622.7399780273438,
+      "r": 282.758748,
+      "b": 615.0089221267227,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/57",
+   "label": "text",
+   "text": "Applet Code Versions : '20 38 21 FF';Applet Internal Version : '01 03 04 11'",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 68.88,
+      "t": 605.1478780273437,
+      "r": 530.349527999999,
+      "b": 573.6514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/58",
+   "label": "text",
+   "text": "Type de produit / Type of product",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 568.4279780273438,
+      "r": 194.44408799999997,
+      "b": 561.5215680894555,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/59",
+   "label": "section_header",
+   "text": "Cartes à puce et dispositifs similaires ( Smart cards and similar devices)",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 171.96,
+      "t": 551.7479780273437,
+      "r": 427.2745920000006,
+      "b": 522.8552836075032,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/60",
+   "label": "text",
+   "text": "Conformité à un profil de protection / Conformity with a protection profile",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 517.7879780273438,
+      "r": 351.0900119999996,
+      "b": 510.8815680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/61",
+   "label": "section_header",
+   "text": "Machine Readable Travel Document with \"ICAO Application\", Basic",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 73.44,
+      "t": 503.9879780273438,
+      "r": 525.6571679999998,
+      "b": 491.9528056135507,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/62",
+   "label": "section_header",
+   "text": "Access Control",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 247.8,
+      "t": 484.66797802734374,
+      "r": 347.4994439999998,
+      "b": 472.63280561355066,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/63",
+   "label": "text",
+   "text": "version 1.10, BSI-CC-PP-0055-2009",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 216.24,
+      "t": 466.81197802734374,
+      "r": 381.8892,
+      "b": 458.2562761639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/64",
+   "label": "text",
+   "text": "Critère d'évaluation et version / Evaluation criteria and version",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 453.46797802734375,
+      "r": 301.2534360000001,
+      "b": 446.5615680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/65",
+   "label": "text",
+   "text": "ISO/IEC 15408-1:2009, 15408-2:2008 15408-3:2008",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 153.24,
+      "t": 434.6399780273438,
+      "r": 445.4399999999998,
+      "b": 424.33528360750324,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/66",
+   "label": "text",
+   "text": "Critères Communs version 3.1 rev. 5",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 193.56,
+      "t": 411.95997802734377,
+      "r": 408.24,
+      "b": 401.65528360750324,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/67",
+   "label": "text",
+   "text": "Niveau d'évaluation / Evaluation level",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 396.58797802734375,
+      "r": 205.84195199999996,
+      "b": 389.6815680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/68",
+   "label": "section_header",
+   "text": "Elevé ( High ) / EAL4 augmenté ( augmented )",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 160.92,
+      "t": 379.90797802734374,
+      "r": 438.3048,
+      "b": 367.8514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/69",
+   "label": "text",
+   "text": "ADV_FSP.5, ADV_INT.2, ADV_TDS.4, ALC_CMS.5, ALC_DVS.2, ALC_TAT.2, ATE_DPT.3, ALC_FLR.3",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 87.48,
+      "t": 362.05197802734375,
+      "r": 510.51705600000014,
+      "b": 339.57627616398975,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/70",
+   "label": "text",
+   "text": "Référence du rapport d'évaluation / Evaluation report reference",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 334.7879780273438,
+      "r": 309.8508,
+      "b": 327.88156808945564,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/71",
+   "label": "text",
+   "text": "Evaluation Technical Report SELENE eMRTD Project",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 176.16,
+      "t": 322.6919780273438,
+      "r": 424.60224000000005,
+      "b": 314.17886396898837,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/72",
+   "label": "text",
+   "text": "Ref. SELENE_eMRTD_ETR_v1.1",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 225.1134,
+      "t": 308.88741802734376,
+      "r": 372.8899200000001,
+      "b": 300.33171616398977,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/73",
+   "label": "text",
+   "text": "version 1.1",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 273.00108,
+      "t": 294.96333802734375,
+      "r": 325.13172000000003,
+      "b": 286.40763616398976,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/74",
+   "label": "section_header",
+   "text": "30/01/2026.",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 269.4,
+      "t": 281.0519780273437,
+      "r": 328.60920000000004,
+      "b": 272.4962761639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/75",
+   "label": "text",
+   "text": "Fonctionnalité de sécurité du produit /",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 267.70797802734376,
+      "r": 214.92912,
+      "b": 260.8015680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/76",
+   "label": "text",
+   "text": "Product's  security features § 2.2.2Services de sécurité / Security services",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 212.04,
+      "t": 267.70797802734376,
+      "r": 383.3560319999997,
+      "b": 249.76156808945552,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/77",
+   "label": "text",
+   "text": "Résumé des menaces / Threat summary T.Chip_ID",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.88,
+      "t": 245.0279780273438,
+      "r": 214.16750399999998,
+      "b": 238.12156808945565,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/78",
+   "label": "text",
+   "text": "T.Skimming",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 270.35495999999995,
+      "t": 219.12741802734377,
+      "r": 327.76439999999997,
+      "b": 210.61430396898834,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/79",
+   "label": "text",
+   "text": "T.Eavesdropping",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 258.59219999999993,
+      "t": 205.20333802734376,
+      "r": 339.39768,
+      "b": 196.69022396898833,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/80",
+   "label": "text",
+   "text": "T.Forgery",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 275.62379999999996,
+      "t": 191.27925802734376,
+      "r": 322.47564,
+      "b": 182.76614396898833,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/81",
+   "label": "text",
+   "text": "T.Abuse-Func",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 265.90283999999997,
+      "t": 177.47469802734372,
+      "r": 332.18664,
+      "b": 168.9615839689883,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/82",
+   "label": "text",
+   "text": "T.Information_Leakage",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 243.45299999999997,
+      "t": 163.55061802734372,
+      "r": 354.507,
+      "b": 155.0375039689883,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/83",
+   "label": "text",
+   "text": "T.Phys-Tamper",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 262.89491999999996,
+      "t": 149.7460580273438,
+      "r": 335.1846,
+      "b": 141.23294396898837,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/84",
+   "label": "text",
+   "text": "T.Malfunction",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 264.9367199999999,
+      "t": 135.8219780273438,
+      "r": 333.02327999999994,
+      "b": 127.30886396898836,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/85",
+   "label": "text",
+   "text": "T.Counterfeit",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 265.7733599999999,
+      "t": 121.89789802734379,
+      "r": 332.30616,
+      "b": 113.38478396898836,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/86",
+   "label": "text",
+   "text": "T.Configuration",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 260.64,
+      "t": 108.13197802734373,
+      "r": 337.48920000000004,
+      "b": 99.61886396898831,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/87",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.16216000000003,
+      "t": 71.48085802734374,
+      "r": 180.492144,
+      "b": 65.39127802734379,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/88",
+   "label": "page_footer",
+   "text": "P a g e 5 s u r 1 7",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 473.2857600000001,
+      "t": 71.48085802734374,
+      "r": 535.0920000000001,
+      "b": 65.1891707546165,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/89",
+   "label": "page_header",
+   "text": "Docusign Envelope ID: D5365C0C-7E16-40D2-8A58-49A2FCB476D7",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 17.0,
+      "t": 831.8719780273437,
+      "r": 265.45600000000013,
+      "b": 822.9439780273437,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/90",
+   "label": "text",
+   "text": "R a p p o r t   d e   c e r t i f i c a t i o n   /   C e r t i f i c a t i o n   r e p o r t E U C C - 3 0 9 0 - 2 0 2 6 - 0 2",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.16,
+      "t": 773.3596580273438,
+      "r": 259.801296,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/91",
+   "label": "text",
+   "text": "C o m b I C A O   v 3 . 1   o n   C o s m o   X ²   ( B A C   a n d   C A   C o n f i g u r a t i o n ) ( A p p l e t   C o d e   V e r s i o n s   :   ' 2 0   3 8   2 1   F F ' ; A p p l e t   I n t e r n a l V e r s i o n   :   ' 0 1   0 3   0 4   1 1 ' )",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 284.76,
+      "t": 780.9196580273438,
+      "r": 535.0830480000012,
+      "b": 756.8300780273438,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/92",
+   "label": "section_header",
+   "text": "T.ADMIN_Configuration T.Key_Usage",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 240.6,
+      "t": 730.8119780273438,
+      "r": 357.40920000000006,
+      "b": 708.3788639689883,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/93",
+   "label": "text",
+   "text": "Exigences de configuration du produit / Product configuration requirements",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.88,
+      "t": 703.5479780273438,
+      "r": 353.2380239999993,
+      "b": 696.6415680894555,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/94",
+   "label": "text",
+   "text": "§ 4.2 Restrictions d'usage / Use Restriction",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 216.96,
+      "t": 692.5079780273438,
+      "r": 378.6381719999998,
+      "b": 685.6015680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/95",
+   "label": "text",
+   "text": "Hypothèses liées à l'environnement d'exploitation / Operating environment assumptions",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.88,
+      "t": 680.8679780273438,
+      "r": 402.08158799999933,
+      "b": 673.9615680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/96",
+   "label": "text",
+   "text": "§ 4.2Restrictions d'usage / Use Restriction",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 218.04,
+      "t": 669.8279780273439,
+      "r": 377.55817199999984,
+      "b": 662.9215680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/97",
+   "label": "section_header",
+   "text": "IN Smart Identity",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 237.96,
+      "t": 641.5079780273437,
+      "r": 361.14696,
+      "b": 629.4514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/98",
+   "label": "text",
+   "text": "2 place Samuel de Champlain",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 225.96,
+      "t": 623.6519780273437,
+      "r": 372.17280000000005,
+      "b": 615.0962761639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/99",
+   "label": "text",
+   "text": "92400 Courbevoie, France",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 234.12,
+      "t": 609.7319780273438,
+      "r": 363.8892,
+      "b": 601.1762761639898,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/100",
+   "label": "section_header",
+   "text": "IN Smart Identity",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 237.96,
+      "t": 579.7079780273438,
+      "r": 361.14696,
+      "b": 567.6514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/101",
+   "label": "text",
+   "text": "2 place Samuel de Champlain",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 225.96,
+      "t": 561.8519780273438,
+      "r": 372.17280000000005,
+      "b": 553.2962761639898,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/102",
+   "label": "text",
+   "text": "92400 Courbevoie, France",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 234.12,
+      "t": 548.0519780273438,
+      "r": 363.8892,
+      "b": 539.4962761639898,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/103",
+   "label": "text",
+   "text": "Centre d'évaluation (CESTI) / Evaluation center (ITSEF)",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.88,
+      "t": 534.7079780273439,
+      "r": 270.6162479999999,
+      "b": 527.8015680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/104",
+   "label": "section_header",
+   "text": "SERMA SAFETY & SECURITY",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 200.76,
+      "t": 517.9079780273438,
+      "r": 398.47128,
+      "b": 505.8514855561303,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/105",
+   "label": "text",
+   "text": "14 rue Galilée, CS 10071,",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 239.4,
+      "t": 500.17197802734376,
+      "r": 361.37016000000006,
+      "b": 491.6162761639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/106",
+   "label": "text",
+   "text": "33608 Pessac Cedex, France",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 229.67904000000001,
+      "t": 486.24789802734375,
+      "r": 368.33220000000006,
+      "b": 477.6921961639897,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/107",
+   "label": "text",
+   "text": "Marque EUCC / EUCC Mark",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.88,
+      "t": 458.9879780273438,
+      "r": 168.8508,
+      "b": 452.08156808945563,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/108",
+   "label": "text",
+   "text": "Accords de reconnaissance applicables / Applicable recognition agreements",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.88,
+      "t": 369.82797802734376,
+      "r": 358.45079999999996,
+      "b": 362.9215680894556,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/109",
+   "label": "text",
+   "text": "CCRA",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 280.56,
+      "t": 341.9879780273438,
+      "r": 324.91236,
+      "b": 329.9314855561304,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/110",
+   "label": "text",
+   "text": "Ce certificat est reconnu au niveau EAL2 augmenté de ALC_FLR.3. This certificate is recognized at EAL2 level augmented with ALC_FLR.3.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 141.24,
+      "t": 274.6919780273438,
+      "r": 463.12728000000004,
+      "b": 254.95594619710505,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/111",
+   "label": "text",
+   "text": "Développeur / Developer",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.88,
+      "t": 658.1879780273438,
+      "r": 159.69932400000005,
+      "b": 651.2815680894555,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/112",
+   "label": "text",
+   "text": "Commanditaire / Sponsor R a p p o r t   d e   c e r t i f i c a t i o n   /   C e r t i f i c a t i o n   r e p o r t E U C C - 3 0 9 0 - 2 0 2 6 - 0 2",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.88,
+      "t": 596.3879780273438,
+      "r": 161.98294800000005,
+      "b": 589.4815680894555,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/113",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 2 . 1",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.16216000000003,
+      "t": 71.48085802734374,
+      "r": 180.492144,
+      "b": 65.39127802734379,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/114",
+   "label": "page_footer",
+   "text": "P a g e 6 s u r 1 7",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 473.2857600000001,
+      "t": 71.48085802734374,
+      "r": 535.0920000000001,
+      "b": 65.1891707546165,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "self_ref": "#/tables/0",
+   "label": "document_index",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 55.12312902485514,
+      "t": 688.6843694361887,
+      "r": 538.5672104813597,
+      "b": 266.5945664467356,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ],
+   "data": {
+    "num_rows": 23,
+    "num_cols": 3,
+    "table_cells": [
+     {
+      "text": "1",
+      "bbox": {
+       "l": 56.64,
+       "t": 154.668,
+       "r": 61.24152,
+       "b": 163.223701863354,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Résumé / Summary ........................................................................................................................................... 5 7",
+      "bbox": {
+       "l": 70.8,
+       "t": 154.668,
+       "r": 538.5415200000001,
+       "b": 183.14370186335395,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2 Le",
+      "bbox": {
+       "l": 56.64,
+       "t": 174.58799999999997,
+       "r": 81.74604,
+       "b": 183.14370186335395,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "produit / Product .........................................................................................................................................",
+      "bbox": {
+       "l": 84.47806799999998,
+       "t": 174.58799999999997,
+       "r": 530.6133600000022,
+       "b": 183.14370186335395,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.1 Présentation",
+      "bbox": {
+       "l": 70.8,
+       "t": 193.98000000000002,
+       "r": 147.19469999999995,
+       "b": 201.7110559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "du produit / Product presentation",
+      "bbox": {
+       "l": 149.64899999999997,
+       "t": 193.98000000000002,
+       "r": 294.51300000000015,
+       "b": 201.7110559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": ".................................................................................................. 7",
+      "bbox": {
+       "l": 295.206,
+       "t": 193.98000000000002,
+       "r": 538.089,
+       "b": 201.7110559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2",
+      "bbox": {
+       "l": 70.8,
+       "t": 212.46000000000004,
+       "r": 84.00300000000001,
+       "b": 220.1910559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Description du produit / Product description ......................................................................................................",
+      "bbox": {
+       "l": 92.04,
+       "t": 212.46000000000004,
+       "r": 530.7360000000012,
+       "b": 220.1910559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 532.6800000000001,
+       "t": 212.46000000000004,
+       "r": 538.08,
+       "b": 220.1910559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.1",
+      "bbox": {
+       "l": 84.96,
+       "t": 230.41199999999992,
+       "r": 102.59493599999999,
+       "b": 237.3184099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Introduction ..........................................................................................................................................................................",
+      "bbox": {
+       "l": 113.28,
+       "t": 230.41199999999992,
+       "r": 531.8343599999981,
+       "b": 237.3184099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 533.27352,
+       "t": 230.41199999999992,
+       "r": 538.0975199999999,
+       "b": 237.3184099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.2",
+      "bbox": {
+       "l": 84.96,
+       "t": 247.45199999999988,
+       "r": 103.704456,
+       "b": 254.35840993788815,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Services de sécurité / Security services.............................................................................................................................",
+      "bbox": {
+       "l": 113.28,
+       "t": 247.45199999999988,
+       "r": 531.7137599999985,
+       "b": 254.35840993788815,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 533.2815599999999,
+       "t": 247.45199999999988,
+       "r": 538.1055599999999,
+       "b": 254.35840993788815,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.3",
+      "bbox": {
+       "l": 84.96,
+       "t": 264.61199999999997,
+       "r": 103.704456,
+       "b": 271.51840993788824,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Architecture ..........................................................................................................................................................................",
+      "bbox": {
+       "l": 113.28,
+       "t": 264.61199999999997,
+       "r": 531.8343599999981,
+       "b": 271.51840993788824,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "8",
+      "bbox": {
+       "l": 533.27352,
+       "t": 264.61199999999997,
+       "r": 538.0975199999999,
+       "b": 271.51840993788824,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.4",
+      "bbox": {
+       "l": 84.96,
+       "t": 281.65199999999993,
+       "r": 103.704456,
+       "b": 288.5584099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Identification du produit / Product identification ..........................................................................................................",
+      "bbox": {
+       "l": 113.28,
+       "t": 281.65199999999993,
+       "r": 531.6655199999985,
+       "b": 288.5584099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "8",
+      "bbox": {
+       "l": 533.2815599999999,
+       "t": 281.65199999999993,
+       "r": 538.1055599999999,
+       "b": 288.5584099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.5",
+      "bbox": {
+       "l": 84.96,
+       "t": 298.6919999999999,
+       "r": 103.704456,
+       "b": 305.59840993788816,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Cycle de vie / Lifecycle ........................................................................................................................................................",
+      "bbox": {
+       "l": 113.28,
+       "t": 298.6919999999999,
+       "r": 531.7861199999983,
+       "b": 305.59840993788816,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "8",
+      "bbox": {
+       "l": 533.28156,
+       "t": 298.6919999999999,
+       "r": 538.10556,
+       "b": 305.59840993788816,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2.6",
+      "bbox": {
+       "l": 84.96,
+       "t": 315.852,
+       "r": 103.704456,
+       "b": 322.75840993788825,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Configuration évaluée / Evaluated configuration",
+      "bbox": {
+       "l": 113.28,
+       "t": 315.852,
+       "r": 298.7523480000001,
+       "b": 322.75840993788825,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "........................................................................................................... 9",
+      "bbox": {
+       "l": 300.23411999999996,
+       "t": 315.852,
+       "r": 538.0975199999999,
+       "b": 322.75840993788825,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.3",
+      "bbox": {
+       "l": 70.8,
+       "t": 333.41999999999996,
+       "r": 84.00300000000001,
+       "b": 341.1510559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Contacts du produit / Product contacts ...............................................................................................................",
+      "bbox": {
+       "l": 92.04,
+       "t": 333.41999999999996,
+       "r": 530.7630000000014,
+       "b": 341.1510559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "9",
+      "bbox": {
+       "l": 532.6800000000001,
+       "t": 333.41999999999996,
+       "r": 538.08,
+       "b": 341.1510559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3 L'évaluation / Evaluation",
+      "bbox": {
+       "l": 56.64,
+       "t": 352.428,
+       "r": 186.94853999999995,
+       "b": 360.98370186335404,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "................................................................................................................................",
+      "bbox": {
+       "l": 187.44156,
+       "t": 352.428,
+       "r": 525.3345600000023,
+       "b": 360.98370186335404,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "10",
+      "bbox": {
+       "l": 527.88432,
+       "t": 352.428,
+       "r": 538.422,
+       "b": 360.98370186335404,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.1",
+      "bbox": {
+       "l": 70.8,
+       "t": 371.81999999999994,
+       "r": 82.76100000000001,
+       "b": 379.55105590062107,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Référentiels d'évaluation / Evaluation reference bases ......................................................................................",
+      "bbox": {
+       "l": 92.04,
+       "t": 371.81999999999994,
+       "r": 528.288000000001,
+       "b": 379.55105590062107,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "10",
+      "bbox": {
+       "l": 528.486,
+       "t": 371.81999999999994,
+       "r": 538.0889999999999,
+       "b": 379.55105590062107,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.2 3.3",
+      "bbox": {
+       "l": 70.8,
+       "t": 390.29999999999995,
+       "r": 84.00300000000001,
+       "b": 416.5110559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Travaux d'évaluation / Evaluation tasks ................................................................................................................",
+      "bbox": {
+       "l": 92.04,
+       "t": 390.29999999999995,
+       "r": 528.3600000000015,
+       "b": 398.0310559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "10",
+      "bbox": {
+       "l": 528.4770000000001,
+       "t": 390.29999999999995,
+       "r": 538.08,
+       "b": 398.0310559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Analyse des mécanismes cryptographiques selon les référentiels techniques de l'ANSSI / Analysis of cryptographic mechanisms according to ANSSI technical standards .......................................................................",
+      "bbox": {
+       "l": 70.81800000000004,
+       "t": 408.78,
+       "r": 528.2610000000008,
+       "b": 428.9940559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "11",
+      "bbox": {
+       "l": 529.818,
+       "t": 421.263,
+       "r": 538.179,
+       "b": 428.9940559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "4 La certification / Certification",
+      "bbox": {
+       "l": 56.64,
+       "t": 440.268,
+       "r": 212.15032800000006,
+       "b": 448.823701863354,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "......................................................................................................................",
+      "bbox": {
+       "l": 213.84552000000002,
+       "t": 440.268,
+       "r": 525.3445200000023,
+       "b": 448.823701863354,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "12",
+      "bbox": {
+       "l": 527.8843200000001,
+       "t": 440.268,
+       "r": 538.4220000000001,
+       "b": 448.823701863354,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "4.1",
+      "bbox": {
+       "l": 70.8,
+       "t": 459.65999999999997,
+       "r": 82.76100000000001,
+       "b": 467.3910559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Conclusion / Conclusion ..........................................................................................................................................",
+      "bbox": {
+       "l": 92.04,
+       "t": 459.65999999999997,
+       "r": 528.4410000000021,
+       "b": 467.3910559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "12",
+      "bbox": {
+       "l": 528.4770000000001,
+       "t": 459.65999999999997,
+       "r": 538.08,
+       "b": 467.3910559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "4.2",
+      "bbox": {
+       "l": 70.8,
+       "t": 478.13999999999993,
+       "r": 84.00300000000001,
+       "b": 485.87105590062106,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Restrictions d'usage / Use Restriction ...................................................................................................................",
+      "bbox": {
+       "l": 92.04,
+       "t": 478.13999999999993,
+       "r": 528.3780000000015,
+       "b": 485.87105590062106,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "12",
+      "bbox": {
+       "l": 528.486,
+       "t": 478.13999999999993,
+       "r": 538.0889999999999,
+       "b": 485.87105590062106,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "4.3",
+      "bbox": {
+       "l": 70.8,
+       "t": 496.61999999999995,
+       "r": 84.00300000000001,
+       "b": 504.3510559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Reconnaissance du certificat / Certificate recognition .....................................................................................",
+      "bbox": {
+       "l": 92.04,
+       "t": 496.61999999999995,
+       "r": 528.279000000001,
+       "b": 504.3510559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "13",
+      "bbox": {
+       "l": 528.4770000000001,
+       "t": 496.61999999999995,
+       "r": 538.08,
+       "b": 504.3510559006211,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "4.3.1",
+      "bbox": {
+       "l": 84.96,
+       "t": 514.572,
+       "r": 102.59493599999999,
+       "b": 521.4784099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Reconnaissance internationale critères communs (CCRA) / International Common Criteria Recognition .........",
+      "bbox": {
+       "l": 113.28,
+       "t": 514.572,
+       "r": 529.2374399999995,
+       "b": 521.4784099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "13",
+      "bbox": {
+       "l": 529.56708,
+       "t": 514.572,
+       "r": 538.1136,
+       "b": 521.4784099378882,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEXE A.",
+      "bbox": {
+       "l": 56.64,
+       "t": 532.668,
+       "r": 110.44790399999998,
+       "b": 541.1811140583554,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 21,
+      "end_row_offset_idx": 22,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Références documentaires du produit évalué / Documentary references for",
+      "bbox": {
+       "l": 128.64,
+       "t": 532.668,
+       "r": 516.4784160000002,
+       "b": 541.2237018633541,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 21,
+      "end_row_offset_idx": 22,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "the",
+      "bbox": {
+       "l": 522.7133760000002,
+       "t": 532.668,
+       "r": 538.3973880000001,
+       "b": 541.1811140583554,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 21,
+      "end_row_offset_idx": 22,
+      "start_col_offset_idx": 2,
+      "end_col_offset_idx": 3,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "product evaluated ................................................................................................................................................ 14",
+      "bbox": {
+       "l": 56.63915999999995,
+       "t": 546.59208,
+       "r": 538.42428,
+       "b": 555.1477818633541,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 22,
+      "end_row_offset_idx": 23,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     }
+    ]
+   }
+  }
+ ]
+}

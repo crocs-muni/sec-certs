@@ -1,0 +1,2209 @@
+{
+ "schema_name": "DoclingDocument",
+ "version": "1.10.0",
+ "name": "cert_report",
+ "pages": {
+  "1": {
+   "page_no": 1,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 841.9200439453125
+   }
+  },
+  "2": {
+   "page_no": 2,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 841.9200439453125
+   }
+  },
+  "3": {
+   "page_no": 3,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 841.9200439453125
+   }
+  },
+  "4": {
+   "page_no": 4,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 841.9200439453125
+   }
+  },
+  "5": {
+   "page_no": 5,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 841.9200439453125
+   }
+  },
+  "6": {
+   "page_no": 6,
+   "size": {
+    "width": 595.3200073242188,
+    "height": 841.9200439453125
+   }
+  }
+ },
+ "texts": [
+  {
+   "self_ref": "#/texts/0",
+   "label": "text",
+   "text": "Agence nationale de la sécurité des systèmes d'information",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 62.04000075,
+      "t": 666.7138206953125,
+      "r": 205.26610791255035,
+      "b": 647.0015511725852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/1",
+   "label": "section_header",
+   "text": "Secrétariat général de la défense et de la sécurité nationale",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 385.199982,
+      "t": 761.6643478418125,
+      "r": 551.1309645364217,
+      "b": 737.9941574249489,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/2",
+   "label": "section_header",
+   "text": "Certification Report ANSSI-CC 2022/05",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 215.75999475000003,
+      "t": 523.4705230703125,
+      "r": 388.7227150107901,
+      "b": 486.8393040874396,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/3",
+   "label": "text",
+   "text": "Strong Customer Authentication for Apple Pay on iPhone with iPhone SE (2 nd generation) running iOS 14.5.1 Version 18E212",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 71.04000074999999,
+      "t": 457.35648354531247,
+      "r": 528.467387981788,
+      "b": 401.15119209531247,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/4",
+   "label": "text",
+   "text": "Paris, January 19th 2022",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 297.599991,
+      "t": 325.19380869531255,
+      "r": 399.05652637089906,
+      "b": 317.0015511725852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/5",
+   "label": "text",
+   "text": "COURTESY TRANSLATION",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 165.359997,
+      "t": 241.74703769181247,
+      "r": 433.2809579169341,
+      "b": 225.26382384767612,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/6",
+   "label": "page_footer",
+   "text": "5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2",
+   "prov": [
+    {
+     "page_no": 1,
+     "bbox": {
+      "l": 129.359997,
+      "t": 25.879912655312523,
+      "r": 467.6094757574997,
+      "b": 20.158276581986456,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/7",
+   "label": "page_header",
+   "text": "Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 787.3999074053124,
+      "r": 149.62389825750006,
+      "b": 771.2382668319865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/8",
+   "label": "page_header",
+   "text": "S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 317.400009,
+      "t": 798.6799051553124,
+      "r": 535.0922684324994,
+      "b": 772.0782690819865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/9",
+   "label": "section_header",
+   "text": "WARNING",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 262.2000045,
+      "t": 737.3348779988125,
+      "r": 336.5234647750872,
+      "b": 725.7867595384034,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/10",
+   "label": "text",
+   "text": "This report is intended to provide people who request evaluations with a document to certify the level of security provided by the product under the usage or operating conditions defined in this report for the version which was evaluated. It is also intended to provide potential acquirer of the product with the conditions under which they may use the product to ensure that they meet the conditions for which the product was evaluated and certified; this is why the certification report must be read in conjunction with the evaluated usage and administration guides and with the product's security target which describes the pre-supposed threats, environmental hypotheses and usage conditions so that the user can judge whether the product is suitable for their needs in terms of security objectives.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 698.5138161953125,
+      "r": 541.1015490139184,
+      "b": 621.3215586725853,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/11",
+   "label": "text",
+   "text": "The certification  does  not  in  itself  constitute  a  product  recommendation  by  the Agence nationale  de  la  sécurité  des systèmes d'information (ANSSI) and does not guarantee that the certified product is completely free of vulnerabilities that can be exploited.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 611.9938274453125,
+      "r": 541.0842137496104,
+      "b": 580.7615684225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/12",
+   "label": "text",
+   "text": "All correspondance relating to this report must be sent to:",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 182.640003,
+      "t": 236.51381619531253,
+      "r": 415.2984108020528,
+      "b": 228.32155867258518,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/13",
+   "label": "text",
+   "text": "Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 179.04000075,
+      "t": 213.47383794531254,
+      "r": 418.8852471019062,
+      "b": 159.32155867258518,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/14",
+   "label": "text",
+   "text": "certification@ssi.gouv.fr",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 247.7999955,
+      "t": 144.47383794531254,
+      "r": 349.97943622265626,
+      "b": 136.2815804225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/15",
+   "label": "text",
+   "text": "Reproduction of this document without alteration or division is authorized.",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 147.95999925,
+      "t": 121.55379444531252,
+      "r": 449.8972895567897,
+      "b": 113.36153692258517,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/16",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 61.03991640531251,
+      "r": 180.4698763575001,
+      "b": 55.31828033198644,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/17",
+   "label": "page_footer",
+   "text": "P a g e 2 s u r 1 3",
+   "prov": [
+    {
+     "page_no": 2,
+     "bbox": {
+      "l": 473.2799835,
+      "t": 61.15994190531251,
+      "r": 535.0491371324999,
+      "b": 55.438305831986554,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/18",
+   "label": "page_header",
+   "text": "Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 787.3999074053124,
+      "r": 149.62389825750006,
+      "b": 771.2382668319865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/19",
+   "label": "page_header",
+   "text": "S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 317.400009,
+      "t": 798.6799051553124,
+      "r": 535.0922684324994,
+      "b": 772.0782690819865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/20",
+   "label": "text",
+   "text": "Certification Report reference",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 725.8027280453125,
+      "r": 160.92391773483067,
+      "b": 719.1897031180398,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/21",
+   "label": "text",
+   "text": "Product name",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 697.0027212953125,
+      "r": 111.09258809363615,
+      "b": 690.3896963680397,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/22",
+   "label": "section_header",
+   "text": "Strong Customer Authentication for Apple Pay on iPhone SE (2 nd  generation) running iOS 14.5.1",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 65.88116177167801,
+      "t": 682.9742057912824,
+      "r": 532.9962407720712,
+      "b": 655.3435496051945,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/23",
+   "label": "text",
+   "text": "Product reference/version",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 652.1227235453125,
+      "r": 147.35716777366537,
+      "b": 645.5096986180397,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/24",
+   "label": "text",
+   "text": "Evaluation criteria and version",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 623.3227280453125,
+      "r": 163.2662832502279,
+      "b": 616.7097031180398,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/25",
+   "label": "text",
+   "text": "Evaluation level",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 594.5227332953125,
+      "r": 117.10930790625005,
+      "b": 587.9097083680398,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/26",
+   "label": "text",
+   "text": "Developer",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 535.1227235453125,
+      "r": 100.16170602740075,
+      "b": 528.5096986180397,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/27",
+   "label": "text",
+   "text": "Sponsor",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 474.7627152953125,
+      "r": 91.19928412115071,
+      "b": 468.1496903680398,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/28",
+   "label": "text",
+   "text": "Evaluation facility",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 411.52271004531246,
+      "r": 128.26789378509937,
+      "b": 404.90968511803976,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/29",
+   "label": "text",
+   "text": "Applicable recognition agreements",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.879997,
+      "t": 348.1627250453124,
+      "r": 178.9217837850994,
+      "b": 341.5497001180397,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/30",
+   "label": "text",
+   "text": "CCRA",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 157.319552126421,
+      "t": 334.2556585793568,
+      "r": 201.2648233028487,
+      "b": 322.7079526032643,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/31",
+   "label": "text",
+   "text": "This certificate is recognized at the level EAL2 augmented with FLR.3.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 83.04000074999999,
+      "t": 269.87380119531247,
+      "r": 274.5717867357439,
+      "b": 250.1615549225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/32",
+   "label": "section_header",
+   "text": "ANSSI-CC 2022/05",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 239.88010320795829,
+      "t": 711.7740839982221,
+      "r": 358.93949604377514,
+      "b": 700.2263780221296,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/33",
+   "label": "text",
+   "text": "Version 18E212",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 250.43753820897675,
+      "t": 638.0913774171942,
+      "r": 348.57729716208536,
+      "b": 626.5436714411017,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/34",
+   "label": "section_header",
+   "text": "Common Criteria version 3.1 revision 5",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 179.40105779102328,
+      "t": 609.2914992531012,
+      "r": 419.4319856401344,
+      "b": 597.7437932770085,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/35",
+   "label": "section_header",
+   "text": "EAL 2 augmented with",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 228.23949062693026,
+      "t": 580.4916419982221,
+      "r": 374.1153268962861,
+      "b": 568.9439360221295,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/36",
+   "label": "text",
+   "text": "ADV_FSP.3, ALC_FLR.3",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 244.32000750000003,
+      "t": 565.6738199453125,
+      "r": 353.4522568751949,
+      "b": 557.4815624225853,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/37",
+   "label": "section_header",
+   "text": "APPLE INC.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 258.36000824999996,
+      "t": 524.0948719988124,
+      "r": 340.52751454785823,
+      "b": 512.5467535384034,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/38",
+   "label": "text",
+   "text": "7 place d'Iena 75016 Paris, France",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 257.879997,
+      "t": 509.2738109453125,
+      "r": 340.0698210624027,
+      "b": 489.5615639225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/39",
+   "label": "section_header",
+   "text": "APPLE INC.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 258.36247141795354,
+      "t": 460.85667474334315,
+      "r": 340.49660444737924,
+      "b": 449.3089687672506,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/40",
+   "label": "text",
+   "text": "7 place d'Iena 75016 Paris, France",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 257.879997,
+      "t": 445.9138251953125,
+      "r": 340.0698210624027,
+      "b": 426.3215586725852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/41",
+   "label": "section_header",
+   "text": "THALES / CNES",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 245.1588102538605,
+      "t": 397.4931517961614,
+      "r": 353.6881860346229,
+      "b": 385.9454458200688,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/42",
+   "label": "text",
+   "text": "290 allée du Lac, 31670 Labège, France",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 253.08000149999998,
+      "t": 382.6738199453125,
+      "r": 344.753775596631,
+      "b": 362.96157367258525,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/43",
+   "label": "section_header",
+   "text": "SOG-IS",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 394.08043074410256,
+      "t": 334.2556585793568,
+      "r": 445.114302481939,
+      "b": 322.7079526032643,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/44",
+   "label": "text",
+   "text": "This certificate is recognized at the level EAL2 augmented with FLR.3.",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 323.28000675,
+      "t": 265.31383419531255,
+      "r": 514.8117927357438,
+      "b": 245.72156767258525,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/45",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 61.03991640531251,
+      "r": 180.4698763575001,
+      "b": 55.31828033198644,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/46",
+   "label": "page_footer",
+   "text": "P a g e 3 s u r 1 3",
+   "prov": [
+    {
+     "page_no": 3,
+     "bbox": {
+      "l": 473.2799835,
+      "t": 61.15994190531251,
+      "r": 535.0491371324999,
+      "b": 55.438305831986554,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/47",
+   "label": "page_header",
+   "text": "Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 787.3999074053124,
+      "r": 149.62389825750006,
+      "b": 771.2382668319865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/48",
+   "label": "page_header",
+   "text": "S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 317.400009,
+      "t": 798.6799051553124,
+      "r": 535.0922684324994,
+      "b": 772.0782690819865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/49",
+   "label": "section_header",
+   "text": "FOREWORD",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 255.599991,
+      "t": 737.3348779988125,
+      "r": 343.07245709154046,
+      "b": 725.7867595384034,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/50",
+   "label": "text",
+   "text": "Certification of the security provided by information technology products and systems is governed by amended decree 2002-535 of 18th April 2002. This decree indicates that:",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 698.5138161953125,
+      "r": 541.0235390381864,
+      "b": 678.8015579225853,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/51",
+   "label": "list_item",
+   "text": "-The Agence nationale de la sécurité des systèmes d'information establishes certification reports. These reports specify the characteristics of the security objectives proposed. They may contain any warnings that their authors consider are worth mentioning for security reasons. The people who order the reports may choose whether or not to communicate them to third parties or to make them public (article 7).",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 74.63999775,
+      "t": 669.4738154453125,
+      "r": 541.1216397271008,
+      "b": 626.8415474225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/52",
+   "label": "list_item",
+   "text": "-The  certificates  awarded  by  the directeur  général  de  l'Agence  nationale  de  la  sécurité  des  systèmes d'information certify that the individual product or system submitted for evaluation meets the specified security characteristics. They also certify that the evaluations were carried out according to current rules and standards, with the required levels of competence and impartiality (article 8).",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 74.63999775,
+      "t": 617.5138161953125,
+      "r": 541.090835161233,
+      "b": 574.7615684225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/53",
+   "label": "text",
+   "text": "The certification procedures are available on the website www.ssi.gouv.fr.",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 565.5538169453125,
+      "r": 356.89938825,
+      "b": 557.3615594225853,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/54",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 61.03991640531251,
+      "r": 180.4698763575001,
+      "b": 55.31828033198644,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/55",
+   "label": "page_footer",
+   "text": "P a g e 4 s u r 1 3",
+   "prov": [
+    {
+     "page_no": 4,
+     "bbox": {
+      "l": 473.2799835,
+      "t": 61.15994190531251,
+      "r": 535.0491371324999,
+      "b": 55.438305831986554,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/56",
+   "label": "page_header",
+   "text": "Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 787.3999074053124,
+      "r": 149.62389825750006,
+      "b": 771.2382668319865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/57",
+   "label": "page_header",
+   "text": "S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 317.400009,
+      "t": 798.6799051553124,
+      "r": 535.0922684324994,
+      "b": 772.0782690819865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/58",
+   "label": "section_header",
+   "text": "TABLE OF CONTENTS",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 222.120003,
+      "t": 737.3348779988125,
+      "r": 376.55589754850814,
+      "b": 725.7867595384034,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/59",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 61.03991640531251,
+      "r": 180.4698763575001,
+      "b": 55.31828033198644,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/60",
+   "label": "page_footer",
+   "text": "P a g e 5 s u r 1 3",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 473.2799835,
+      "t": 61.15994190531251,
+      "r": 535.0491371324999,
+      "b": 55.438305831986554,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/61",
+   "label": "page_header",
+   "text": "Cert i f i c a t i o n   R e p o r t A N S S I - C C   2 0 2 2 / 5",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 787.3999074053124,
+      "r": 149.62389825750006,
+      "b": 771.2382668319865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/62",
+   "label": "page_header",
+   "text": "S t r o n g   C u s t o m e r   A u t h e n t i c a t i o n   f o r   A p p l e   P a y On i P h o n e   S E   ( 2 n d g e n e r a t i o n )   r u n n i n g   i O S   1 4 . 5 . 1 ( V e r s i o n   1 8 E 2 1 2 )",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 317.400009,
+      "t": 798.6799051553124,
+      "r": 535.0922684324994,
+      "b": 772.0782690819865,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/63",
+   "label": "section_header",
+   "text": "1 The product",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 737.9043470918125,
+      "r": 144.75016347683857,
+      "b": 728.0341581749489,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/64",
+   "label": "section_header",
+   "text": "1.1 Presentation of the product",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 706.5488220953125,
+      "r": 206.95675453795724,
+      "b": 697.468219249858,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/65",
+   "label": "text",
+   "text": "The evaluated product is «Strong Customer Authentication for Apple Pay on iPhone SE (2 nd  generation) running iOS 14.5.1, version 18E212» developed by APPLE INC.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 682.1938199453125,
+      "r": 541.0527116611815,
+      "b": 662.4815624225853,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/66",
+   "label": "text",
+   "text": "Apple Pay is a mobile payment solution developed by Apple. After registering a bank card in their Apple device, users can make payments with their device. For the payment to succeed, users must sign in on the device through a password, a digital fingerprint, or facial recognition. This device can be an iPhone, an iPad, an Apple Watch, or a Mac device.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 653.1538079453126,
+      "r": 541.0591395997583,
+      "b": 621.9215496725852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/67",
+   "label": "text",
+   "text": "For the evaluation, the only Apple hardware taken into account is iPhone SE (2 nd  generation) with the chip A13 Bionic, running iOS 14.5.1 (18E212) with fingerprint (Touch ID) and password as a means of user authentication.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 612.5938176953125,
+      "r": 541.0354491893559,
+      "b": 593.0015511725852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/68",
+   "label": "section_header",
+   "text": "1.2 Product description",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 571.4288303453125,
+      "r": 173.95357185436342,
+      "b": 562.348227499858,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/69",
+   "label": "section_header",
+   "text": "1.2.1 Introduction",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 540.9538259453125,
+      "r": 145.19595533276436,
+      "b": 532.7615684225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/70",
+   "label": "text",
+   "text": "The  security  target  [ST]  defines  the  evaluated  product,  its  evaluated  security  functionalities,  and  its  operating environment.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 523.5538169453125,
+      "r": 541.096685542092,
+      "b": 503.8415474225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/71",
+   "label": "section_header",
+   "text": "1.2.2 Security services",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 482.51381619531253,
+      "r": 162.53401121147576,
+      "b": 474.32155867258524,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/72",
+   "label": "text",
+   "text": "The main security services provided by the product are:",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 464.9938274453125,
+      "r": 281.86995010796034,
+      "b": 456.80156992258526,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/73",
+   "label": "list_item",
+   "text": "-user authentication management (enrolment, authentication, etc.);",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 74.63999775,
+      "t": 453.47383794531254,
+      "r": 357.93283501040156,
+      "b": 445.2815804225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/74",
+   "label": "list_item",
+   "text": "-secure use of Apple Pay and Apple Cash (provisioning of cards, management of transactions including antireplay).",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 74.63999775,
+      "t": 441.9538034453125,
+      "r": 538.4830352121116,
+      "b": 422.3615369225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/75",
+   "label": "list_item",
+   "text": "-protection of stored data (data encryption, secure erasure);",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 74.63999775,
+      "t": 419.03380494531257,
+      "r": 328.3715314164567,
+      "b": 410.8415474225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/76",
+   "label": "list_item",
+   "text": "-protection of data in transit (biometric sensor to SEP, SEP to SE);",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 74.63999775,
+      "t": 407.51381619531253,
+      "r": 358.41276168544965,
+      "b": 399.3215586725852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/77",
+   "label": "list_item",
+   "text": "-secure software update.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 74.63999775,
+      "t": 395.9938274453125,
+      "r": 189.1784034186044,
+      "b": 387.80156992258514,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/78",
+   "label": "section_header",
+   "text": "1.2.3 Architecture",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 366.47383794531254,
+      "r": 145.19595533276433,
+      "b": 358.2815804225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/79",
+   "label": "text",
+   "text": "The TOE corresponds to the following elements of iPhone SE (2 nd generation) running iOS 14.5.1 (18E212), which are involved in the implementation of the services covered by this evaluation:",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 56.639997750000006,
+      "t": 350.12997029031243,
+      "r": 541.0986628565913,
+      "b": 329.3615369225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/80",
+   "label": "list_item",
+   "text": "-System on Chip A13 Bionic including:",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 74.52000075,
+      "t": 326.03380494531257,
+      "r": 250.3793092499999,
+      "b": 317.8415474225852,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/81",
+   "label": "list_item",
+   "text": "o the Application  Processor (AP):  application  processor  running  the  operating  system  and  user applications;",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 110.64000300000001,
+      "t": 314.51381619531253,
+      "r": 541.0778189107925,
+      "b": 294.80156992258514,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/82",
+   "label": "list_item",
+   "text": "o the Secure Enclave Processor (SEP): secure processor executing a secure operating system (SEPOS) and secure applications in a dedicated environment;",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 110.64000300000001,
+      "t": 291.47383794531254,
+      "r": 541.0848629293955,
+      "b": 271.4015601725853,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/83",
+   "label": "list_item",
+   "text": "-the screen allowing, among other things, the user to type in their password to authenticate.",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 74.52000075,
+      "t": 267.8338236953125,
+      "r": 456.0614928830586,
+      "b": 259.64156617258516,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/84",
+   "label": "page_footer",
+   "text": "A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 1",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 62.15999775,
+      "t": 61.03991640531251,
+      "r": 180.4698763575001,
+      "b": 55.31828033198644,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  },
+  {
+   "self_ref": "#/texts/85",
+   "label": "page_footer",
+   "text": "P a g e 6 s u r 1 3",
+   "prov": [
+    {
+     "page_no": 6,
+     "bbox": {
+      "l": 473.2799835,
+      "t": 61.15994190531251,
+      "r": 535.0491371324999,
+      "b": 55.438305831986554,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ]
+  }
+ ],
+ "tables": [
+  {
+   "self_ref": "#/tables/0",
+   "label": "document_index",
+   "prov": [
+    {
+     "page_no": 5,
+     "bbox": {
+      "l": 55.18246038673062,
+      "t": 699.9857846103861,
+      "r": 538.4102657659965,
+      "b": 352.3280510923907,
+      "coord_origin": "BOTTOMLEFT"
+     }
+    }
+   ],
+   "data": {
+    "num_rows": 24,
+    "num_cols": 2,
+    "table_cells": [
+     {
+      "text": "1 The product ................................................................................................................................................................... 6",
+      "bbox": {
+       "l": 56.639997750000006,
+       "t": 143.40622774999997,
+       "r": 538.5559418124016,
+       "b": 151.5984852727272,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 0,
+      "end_row_offset_idx": 1,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.1 Presentation of the product.......................................................................................................................................................6",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 160.72175149999998,
+       "r": 538.0331923823924,
+       "b": 168.12442356818178,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 1,
+      "end_row_offset_idx": 2,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2 Product description ..................................................................................................................................................................6",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 177.04174775,
+       "r": 537.9910031335803,
+       "b": 184.4444198181818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 2,
+      "end_row_offset_idx": 3,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.1 Introduction",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 193.03732564999996,
+       "r": 152.9079952265625,
+       "b": 199.65035057727277,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": ".......................................................................................................................................................................................... 6",
+      "bbox": {
+       "l": 152.98839822656248,
+       "t": 193.03732564999996,
+       "r": 538.1187682265646,
+       "b": 199.65035057727277,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 3,
+      "end_row_offset_idx": 4,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.2",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 208.27730840000004,
+       "r": 100.96019625,
+       "b": 214.89033332727274,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Security services .................................................................................................................................................................................. 6",
+      "bbox": {
+       "l": 113.27999475000001,
+       "t": 208.27730840000004,
+       "r": 538.1176689647889,
+       "b": 214.89033332727274,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 4,
+      "end_row_offset_idx": 5,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.3",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 223.51731365,
+       "r": 100.96019625,
+       "b": 230.1303385772727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Architecture ......................................................................................................................................................................................... 6",
+      "bbox": {
+       "l": 113.27999475000001,
+       "t": 223.51731365,
+       "r": 538.110916375116,
+       "b": 230.1303385772727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 5,
+      "end_row_offset_idx": 6,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.4 Product identification ...........................................................................................................................................................................",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 238.63731665,
+       "r": 532.4478441328146,
+       "b": 245.2503415772727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "7",
+      "bbox": {
+       "l": 534.1363071328146,
+       "t": 238.63731665,
+       "r": 538.1564571328146,
+       "b": 245.2503415772727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 6,
+      "end_row_offset_idx": 7,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.5",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 253.87732189999997,
+       "r": 100.96019625,
+       "b": 260.4903468272728,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Life cycle ............................................................................................................................................................................................. 8",
+      "bbox": {
+       "l": 113.27999475000001,
+       "t": 253.87732189999997,
+       "r": 538.160383058539,
+       "b": 260.4903468272728,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 7,
+      "end_row_offset_idx": 8,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "1.2.6",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 269.11732714999994,
+       "r": 100.96019625,
+       "b": 275.73035207727276,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Evaluated configuration ....................................................................................................................................................................... 8",
+      "bbox": {
+       "l": 113.27999475000001,
+       "t": 269.11732714999994,
+       "r": 538.1322734219909,
+       "b": 275.73035207727276,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 8,
+      "end_row_offset_idx": 9,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2 The evaluation ............................................................................................................................................................... 9",
+      "bbox": {
+       "l": 56.639997750000006,
+       "t": 284.76623599999994,
+       "r": 538.5113924714352,
+       "b": 292.9584935227273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 9,
+      "end_row_offset_idx": 10,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.1",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 302.0817485,
+       "r": 82.140474,
+       "b": 309.4844205681818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Evaluation standards ................................................................................................................................................................9",
+      "bbox": {
+       "l": 92.04000074999999,
+       "t": 302.0817485,
+       "r": 538.0451460144396,
+       "b": 309.4844205681818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 10,
+      "end_row_offset_idx": 11,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.2",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 318.521759,
+       "r": 82.140474,
+       "b": 325.9244310681818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Evaluation work",
+      "bbox": {
+       "l": 92.04000074999999,
+       "t": 318.521759,
+       "r": 151.88686926562497,
+       "b": 325.9244310681818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 11,
+      "end_row_offset_idx": 12,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": ".......................................................................................................................................................................9",
+      "bbox": {
+       "l": 152.78690676562496,
+       "t": 318.521759,
+       "r": 538.0029567656275,
+       "b": 325.9244310681818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 12,
+      "end_row_offset_idx": 13,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.3 to the ANSSI's",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 334.84174325000004,
+       "r": 315.5846701671436,
+       "b": 342.24441531818184,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Cryptographic mechanisms analysis according technical reference bases .......................................................9",
+      "bbox": {
+       "l": 92.04000074999999,
+       "t": 334.84174325000004,
+       "r": 538.0150861299953,
+       "b": 342.24441531818184,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 13,
+      "end_row_offset_idx": 14,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "2.4",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 351.16175075,
+       "r": 82.140474,
+       "b": 358.5644228181818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Random number generator analysis .........................................................................................................................................9",
+      "bbox": {
+       "l": 92.04000074999999,
+       "t": 351.16175075,
+       "r": 538.0590333140528,
+       "b": 358.5644228181818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 14,
+      "end_row_offset_idx": 15,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3",
+      "bbox": {
+       "l": 56.639997750000006,
+       "t": 367.6862345,
+       "r": 61.62018525,
+       "b": 375.8784920227273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 16,
+      "end_row_offset_idx": 17,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "The certification ..........................................................................................................................................................",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 367.6862345,
+       "r": 526.6585462313957,
+       "b": 375.8784920227273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "10",
+      "bbox": {
+       "l": 528.6506212313957,
+       "t": 367.6862345,
+       "r": 538.6109962313957,
+       "b": 375.8784920227273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 15,
+      "end_row_offset_idx": 16,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.1",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 385.0017695,
+       "r": 82.140474,
+       "b": 392.4044415681818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Conclusion ............................................................................................................................................................................. 10",
+      "bbox": {
+       "l": 92.04000074999999,
+       "t": 385.0017695,
+       "r": 538.1766358769555,
+       "b": 392.4044415681818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 17,
+      "end_row_offset_idx": 18,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.2",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 401.32173124999997,
+       "r": 82.140474,
+       "b": 408.7244033181818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Usage restrictions ................................................................................................................................................................... 10",
+      "bbox": {
+       "l": 92.04000074999999,
+       "t": 401.32173124999997,
+       "r": 538.1634517226387,
+       "b": 408.7244033181818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 18,
+      "end_row_offset_idx": 19,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3",
+      "bbox": {
+       "l": 70.80000150000001,
+       "t": 417.76176424999994,
+       "r": 82.140474,
+       "b": 425.1644363181818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Recognition of the certificate ................................................................................................................................................. 10",
+      "bbox": {
+       "l": 92.04000074999999,
+       "t": 417.76176424999994,
+       "r": 538.1427086573804,
+       "b": 425.1644363181818,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 19,
+      "end_row_offset_idx": 20,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3.1 European",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 433.7573189000001,
+       "r": 143.9754103751139,
+       "b": 440.3703438272728,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "recognition (SOG-IS) ......................................................................................................................................................... 10",
+      "bbox": {
+       "l": 146.0658883751139,
+       "t": 433.7573189000001,
+       "r": 538.1553578790791,
+       "b": 440.3703438272728,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 20,
+      "end_row_offset_idx": 21,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "3.3.2",
+      "bbox": {
+       "l": 84.95999925000001,
+       "t": 448.8772994,
+       "r": 100.96019625,
+       "b": 455.4903243272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 21,
+      "end_row_offset_idx": 22,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "International Common Criteria recognition (CCRA) ......................................................................................................................... 11",
+      "bbox": {
+       "l": 113.27999475000001,
+       "t": 448.8772994,
+       "r": 538.1109163831563,
+       "b": 455.4903243272727,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 21,
+      "end_row_offset_idx": 22,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEXE A.",
+      "bbox": {
+       "l": 56.639997750000006,
+       "t": 464.64623300000005,
+       "r": 109.8799529796382,
+       "b": 472.83849052272734,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 22,
+      "end_row_offset_idx": 23,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Document references of the evaluated product .................................................................................... 12",
+      "bbox": {
+       "l": 128.640003,
+       "t": 464.64623300000005,
+       "r": 538.6314099285634,
+       "b": 472.83849052272734,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 22,
+      "end_row_offset_idx": 23,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "ANNEXE B.",
+      "bbox": {
+       "l": 56.639997750000006,
+       "t": 482.1662225,
+       "r": 109.35197529418872,
+       "b": 490.3584800227273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 23,
+      "end_row_offset_idx": 24,
+      "start_col_offset_idx": 0,
+      "end_col_offset_idx": 1,
+      "column_header": false,
+      "row_header": false
+     },
+     {
+      "text": "Reference related to the certification.................................................................................................... 13",
+      "bbox": {
+       "l": 128.640003,
+       "t": 482.1662225,
+       "r": 538.579857188965,
+       "b": 490.3584800227273,
+       "coord_origin": "TOPLEFT"
+      },
+      "start_row_offset_idx": 23,
+      "end_row_offset_idx": 24,
+      "start_col_offset_idx": 1,
+      "end_col_offset_idx": 2,
+      "column_header": false,
+      "row_header": false
+     }
+    ]
+   }
+  }
+ ]
+}

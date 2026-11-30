@@ -1,0 +1,150 @@
+PREMIER MINISTRE
+Secretariat General for National Defence
+Central Directorate for Information Systems Security
+Certification Report 2006/30
+ATMEL Secure Microcontroller
+AT90SC25672RCT-USB rev. D
+Paris, 19 December 2006
+Courtesy TranslationCertification report 2006/30
+ATMEL Secure Microcontroller
+AT90SC25672RCT-USB rev. D
+Page 2 out 16 CER/F/07.5
+Warning
+This report is designed to provide sponsors with a document enabling them to assess the
+security level of a product under the conditions of use and operation defined in this report for
+the evaluated version. It is also designed to provide the potential purchaser of the product with
+the conditions under which he may operate or use the product so as to meet the conditions of
+use for which the product has been evaluated and certified; that is why this certification report
+must be read alongside the evaluated user and administration guidance, as well as with the
+product security target, which presents threats, environmental assumptions and the supposed
+conditions of use so that the user can judge for himself whether the product meets his needs in
+terms of security objectives.
+Certification does not, however, constitute a recommendation product from DCSSI (Central
+Directorate for Information Systems Security), and does not guarantee that the certified
+product is totally free of all exploitable vulnerabilities.
+Any correspondence about this report has to be addressed to:
+Secrétariat Général de la Défense Nationale
+Direction Centrale de la Sécurité des Systèmes d'Information
+Centre de certification
+51, boulevard de la Tour Maubourg
+75700 PARIS cedex 07 SP
+France
+certification.dcssi@sgdn.pm.gouv.fr
+Reproduction of this document without any change or cut is authorised.ATMEL Secure Microcontroller
+AT90SC25672RCT-USB rev. D Certification report 2006/30
+Page 3 out 16
+Certification report reference
+2006/30
+Product name
+ATMEL Secure Microcontroller AT90SC25672RCT-USB
+rev. D
+Product reference
+AT90SC25672RCT-USB, reference AT58829 revision D, with
+Cryptographic software library Toolbox 3.x revision: 00.03.01.04
+Protection profile conformity
+PP/9806
+Evaluation criteria and version
+Common Criteria version 2.3
+Compliant with ISO 15408:2005
+Evaluation level
+EAL 4 augmented
+ADV_IMP.2, ALC_DVS.2, AVA_MSU.3, AVA_VLA.4
+Developer(s)
+ATMEL Smart Card ICs
+Maxwell Building - Scottish Enterprise technology Park, East Kilbride,
+Glasgow G75 0QR, Scotland
+Sponsor
+ATMEL Smart Card ICs
+Maxwell Building - Scottish Enterprise technology Park, East Kilbride,
+Glasgow G75 0QR, Scotland
+Evaluation facility
+CEA - LETI
+17 rue des martyrs, 38054 Grenoble Cedex 9, France
+Phone: +33 (0)4 38 78 40 87, email : cesti.leti@cea.fr
+Recognition arrangements
+CCRA
+The product is recognised at EAL4 level.
+SOG-ISCertification report 2006/30
+ATMEL Secure Microcontroller
+AT90SC25672RCT-USB rev. D
+Page 4 out 16 CER/F/07.5
+Introduction
+The Certification
+Security certification for information technology products and systems is governed by decree
+number 2002-535 dated April, 18th 2002, and published in the "Journal Officiel de la
+République Française". This decree stipulates that:
+• The central information system security department draws up certification reports.
+These reports indicate the features of the proposed security targets. They may include
+any warnings that the authors feel the need to mention for security reasons. They may
+or may not be transmitted to third parties or made public, as the principals desire
+(article 7).
+• The certificates issued by the Prime Minister certify that the copies of the products or
+systems submitted for evaluation fulfil the specified security features. They also
+certify that the evaluations have been carried out in compliance with applicable rules
+and standards, with the required degrees of skill and impartiality (article 8).
+The procedures are available on the Internet site www.ssi.gouv.fr.ATMEL Secure Microcontroller
+AT90SC25672RCT-USB rev. D Certification report 2006/30
+Page 5 out 16
+Content
+1. THE PRODUCT........................................................................................................................... 6
+1.1. PRESENTATION OF THE PRODUCT........................................................................................... 6
+1.2. EVALUATED PRODUCT DESCRIPTION ..................................................................................... 6
+1.2.1. Product identification.................................................................................................... 6
+1.2.2. Security services............................................................................................................ 6
+1.2.3. Architecture................................................................................................................... 7
+1.2.4. Life cycle ....................................................................................................................... 8
+1.2.5. Evaluated configuration................................................................................................ 9
+2. THE EVALUATION.................................................................................................................. 10
+2.1. EVALUATION REFERENTIAL................................................................................................. 10
+2.2. EVALUATION WORK............................................................................................................. 10
+2.3. CRYPTOGRAPHIC MECHANISMS ROBUSTNESS ANALYSIS..................................................... 10
+3. CERTIFICATION...................................................................................................................... 11
+3.1. CONCLUSION........................................................................................................................ 11
+3.2. RESTRICTIONS...................................................................................................................... 11
+3.3. RECOGNITION OF THE CERTIFICATE..................................................................................... 11
+3.3.1. European recognition (SOG-IS).................................................................................. 11
+3.3.2. International common criteria recognition (CCRA)................................................... 12
+ANNEX 1. EVALUATION LEVEL OF THE PRODUCT.......................................................... 13
+ANNEX 2. EVALUATED PRODUCT REFERENCES.............................................................. 14
+ANNEX 3. CERTIFICATION REFERENCES ........................................................................... 16Certification report 2006/30
+ATMEL Secure Microcontroller
+AT90SC25672RCT-USB rev. D
+Page 6 out 16 CER/F/07.5
+1. The product
+1.1. Presentation of the product
+The evaluated product is the secure microcontroller AT90SC9618RCT, reference AT58823
+revision D, with Cryptographic software library Toolbox 3.x revision: 00.03.01.04, developed
+by ATMEL Smart Card ICs. This certification report covers the product with and without the
+cryptographic software library.
+The microcontroller aims to host one or several software applications and can be embedded in
+a plastic support to create a Smartcard with multiple possible usages (secure identity
+documents, banking, health card, pay-TV or transport applications…) depending on the
+Embedded Software applications. However, only the microcontroller is evaluated. The
+software applications are not in the scope of this evaluation.
+1.2. Evaluated product description
+The security target [ST] defines the evaluated product, its evaluated security functionalities
+and its operation environment.
+This security target is compliant to [PP9806] protection profile.
+1.2.1. Product identification
+The configuration list [CONF] identifies the product’s constituent elements.
+The certified version of the product can be identified by the following elements:
+- Product name: AT90SC25672RCT-USB, and product identification number:
+AT58829. This information can be checked using Serial number register SN_0, which
+content should be hexadecimal 0x23 (see [GUIDES], “AT90SC25672RCT-USB
+Technical Data Sheet” section 21.1.1.),
+- Silicon revision: D. Contrary to the specifications described in the technical datasheet,
+This information cannot be checked using Serial number register SN_1, which was not
+properly updated. So ATMEL proposed the following process:
+Customers will contact ATMEL with batch number information (Registers SN_2 to
+SN_8),
+ATMEL reply with required identification information (silicon revision).
+- Toolbox revision: 00.03.01.04. This information can be checked using Tool-box 3.x
+"Selftest" command, which answer should be hexadecimal 0x00030104 (see [TBX],
+section 4.1).
+- The TOE can be physically identified by the mask numbers visible on the metal layer,
+and listed in the “Patern and mask list” document (cf. [CONF]).
+1.2.2. Security services
+The product provides mainly the following security services:
+- Test Mode Entry,
+- Protected Test Memory Access,
+- Test Mode Disable,
