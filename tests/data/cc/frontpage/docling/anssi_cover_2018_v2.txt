@@ -1,0 +1,120 @@
+Agence nationale de la sécurité des systèmes d'information
+
+## Rapport de certification ANSSI-CC-2018/37v2
+
+Annule et remplace le rapport de certification ANSSI-CC-2018/37 pour en réduire la portée
+
+## eTravel 2.4 en configuration EAC BAC sur plateforme ID Motion V2.0
+
+Paris, le 7 juin 2022
+
+Le directeur général de l'Agence nationale de la sécurité des systèmes d'information
+
+Guillaume POUPARD
+
+[ORIGINAL SIGNE]
+
+Secrétariat général de la défense et de la sécurité nationale
+
+5 1   b o u l e v a r d   d e   L a   T o u r - M a u b o u r g   -   7 5 7 0 0   P A R I S   0 7   S P   -   T é l   0 1 . 7 1 . 7 5 . 8 2 . 8 2
+
+Rapport  d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 1 8 / 3 7 v 2
+
+e T r a v e l   2 . 4   e n   c o n f i g u r a t i o n   E A C   B A C   s u r   p l a t e f o r m e   I D   M o t i o n   V 2 . 0 ( V e r s i o n   d e   l ' a p p l i c a t i o n   e T r a v e l   :   2 . 4 )
+
+## AVERTISSEMENT
+
+Ce rapport est destiné à fournir aux commanditaires un document leur permettant d'attester du niveau de sécurité offert par le produit dans les conditions d'utilisation ou d'exploitation définies dans ce rapport pour la version qui a été évaluée. Il est destiné également à fournir à l'acquéreur potentiel  du  produit  les  conditions  dans  lesquelles  il  pourra  exploiter  ou  utiliser  le  produit  de manière  à  se  trouver  dans  les  conditions  d'utilisation  pour  lesquelles  le  produit  a  été  évalué  et certifié  ;  c'est  pourquoi  ce  rapport  de  certification  doit  être  lu  conjointement  aux  guides d'utilisation  et  d'administration  évalués  ainsi  qu'à  la  cible  de  sécurité  du  produit  qui  décrit  les menaces,  les  hypothèses  sur  l'environnement  et  les  conditions  d'emploi  présupposées  afin  que l'utilisateur puisse juger de l'adéquation du produit à son besoin en termes d'objectifs de sécurité.
+
+La certification ne constitue pas en soi une recommandation du produit par l'Agence nationale de la  sécurité  des  systèmes  d'information  (ANSSI)  et  ne  garantit  pas  que  le  produit  certifié  soit totalement exempt de vulnérabilités exploitables.
+
+Toute correspondance relative à ce rapport doit être adressée au :
+
+Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'information Centre de certification 51, boulevard de la Tour Maubourg 75700 Paris cedex 07 SP
+
+certification@ssi.gouv.fr
+
+La reproduction de ce document sans altération ni coupure est autorisée.
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 2
+
+P a g e 2 s u r 1 6
+
+e T r a v e l   2 . 4   e n   c o n f i g u r a t i o n   E A C   B A C   s u r   p l a t e f o r m e   I D   M o t i o n   V 2 . 0 ( V e r s i o n   d e   l ' a p p l i c a t i o n   e T r a v e l   :   2 . 4 )
+
+Rapport  d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 1 8 / 3 7 v 2
+
+Référence du rapport de certification
+
+Nom du produit
+
+## eTravel 2.4 en configuration EAC BAC sur plateforme ID Motion V2.0
+
+Référence/version du produit
+
+Version de l'application eTravel : 2.4
+
+Version de la plateforme ID Motion : 2.0
+
+Conformité à un profil de protection
+
+## Machine Readable Travel Document with guillemetleft ICAO Application guillemetright , Extended Access Control, version 1.10
+
+Certifié BSI-CC-PP-0056
+
+Critère d'évaluation et version
+
+## Critères Communs version 3.1 révision 5
+
+## EAL 5 augmenté
+
+ALC_DVS.2, AVA_VAN.5
+
+## INFINEON TECHNOLOGIES AG
+
+Niveau d'évaluation
+
+Développeurs
+
+## THALES DIS FRANCE SAS
+
+6, rue de la verrerie 92190 Meudon, France
+
+Commanditaire
+
+Centre d'évaluation Am Campeon 1-12 85579 Neubiger, Allemagne
+
+## THALES DIS FRANCE SAS
+
+6, rue de la verrerie 92190 Meudon, France
+
+## THALES (TCS - CNES)
+
+290 allée du Lac, 31670 Labège, France
+
+Accords de reconnaissance applicables
+
+Ce certificat est reconnu au niveau EAL2.
+
+## ANSSI-CC-2018/37v2
+
+SOG-IS
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 2
+
+P a g e 3 s u r 1 6
+
+Rapport  d e   c e r t i f i c a t i o n A N S S I - C C - 2 0 1 8 / 3 7 v 2
+
+e T r a v e l   2 . 4   e n   c o n f i g u r a t i o n   E A C   B A C   s u r   p l a t e f o r m e   I D   M o t i o n   V 2 . 0 ( V e r s i o n   d e   l ' a p p l i c a t i o n   e T r a v e l   :   2 . 4 )
+
+## PREFACE
+
+La  certification  de  la  sécurité  offerte  par  les  produits  et  les  systèmes  des  technologies  de l'information est régie par le décret 2002-535 du 18 avril 2002 modifié. Ce décret indique que :
+
+- -l'Agence  nationale  de  la  sécurité  des  systèmes  d'information  élabore  les  rapports  de certification. Ces rapports précisent les caractéristiques des objectifs de sécurité proposés. Ils peuvent comporter tout avertissement que ses rédacteurs estiment utile de mentionner pour des raisons de sécurité. Ils sont, au choix des commanditaires, communiqués ou non à des tiers ou rendus publics (article 7) ;
+- -les  certificats  délivrés  par  le  directeur  général  de  l'Agence  nationale  de  la  sécurité  des systèmes  d'information  attestent  que  l'exemplaire  des  produits  ou  systèmes  soumis  à évaluation répond aux caractéristiques de sécurité spécifiées. Ils attestent également que les  évaluations ont été conduites conformément aux règles et normes en vigueur, avec la compétence et l'impartialité requises (article 8).
+
+Les procédures de certification sont disponibles sur le site Internet www.ssi.gouv.fr.
+
+A N S S I - C C - C E R - F - 0 7 _ v 3 1 . 2

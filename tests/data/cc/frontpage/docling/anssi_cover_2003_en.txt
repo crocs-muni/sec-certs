@@ -1,0 +1,120 @@
+## PREMIER MINISTRE
+
+## Secrétariat général de la défense nationale Direction centrale de la sécurité des systèmes d'information
+
+## Certification report 2003/12
+
+ICitizen Tachograph :
+
+Tachograph card version 0.9.0
+
+(reference : M256LFCHRON_SI_A5_05_01)
+
+Courtesy Translation
+
+Certification report 2003/12
+
+ICitizen Tachograph tachograph card version 0.9.0
+
+## Warning
+
+This  report  is  designed  to  provide  principals  with  a  document  enabling  them  to  certify  the level of security offered by a product under the conditions of use or operation laid down in this report for the version evaluated. It is also designed to provide the potential purchaser of the product with the conditions under which he may operate or use the product so as to meet the conditions of use for which the product has been evaluated and certified; that is why this certification  report  must  be  read  alongside  the  user  and  administration  guides  evaluated,  as well as with the product security target, which presents threats, environmental scenarios and presupposed  conditions  of  use  so  that  the  user  can  judge  for  himself  whether  the  product meets his needs in terms of security objectives.
+
+Certification does not, however, constitute in and of itself a product recommendation from the certifying organization, and does not guarantee that the certified product is totally free of all exploitable vulnerabilities.
+
+Page 2 / 32
+
+15 juillet 2003
+
+ICitizen Tachograph tachograph card version 0.9.0
+
+Certification report 2003/12
+
+## Certification
+
+Security certification for information technology products and systems is governed by decree number  2002-535  dated  18  April,  2002,  and  published  in  the  "Journal  Officiel  de  la République Française". This decree stipulates that:
+
+- The central information system security department draws up certification  reports . These reports indicate the features of the proposed security targets. They may include any warnings that the authors feel the need to mention for security reasons. They may or  may  not  be  transmitted  to  third  parties  or  made  public,  as  the  principals  desire (article 7).
+- The certificates issued by the Prime Minister certify that the copies of the products or systems  submitted  for  evaluation  fulfill  the  specified  security  features.  They  also certify that the evaluations have been carried out in compliance with applicable rules and standards, with the required degrees of skill and impartiality (article 8).
+
+The  ITSEC  and  Common  Criteria  certification  procedures  have  been  published  and  are available in French on the following Internet site:
+
+## www.ssi.gouv.fr
+
+The  international  site  concerning  Common  Criteria  certification  can  be  accessed  at  the following Internet address:
+
+## www.commoncriteria.org
+
+## Certificate Recognition Arrangement
+
+The SOG-IS European Recognition Arrangement of 1999 enables all the States which have signed the agreement 1 to  recognize  the  certificates  issued  by  their  certifying  authority.  The European  mutual  arrangement  applies  up  to  ITSEC  E6  and  CC  EAL7.    Certificates recognized within the framework of this agreement are issued with the following label:
+
+The central information system security department also signs recognition agreements with approved foreign organizations whose head offices are located outside the Member States of the European Community. These agreements may allow for certificates issued by France to be recognized by the signatory countries. They may also stipulate that certificates issued by any one  party  are  to  be  recognized  by  all  parties.  The  recognition  of  certificates  may  also  be limited to a predetermined assurance level.
+
+1 As of April 1999, the following countries had signed the SOG-IS agreement: the United Kingdom, Germany, France, Spain, Italy, Switzerland, the Netherlands, Finland, Norway, Sweden and Portugal.
+
+## Foreword
+
+15 juillet 2003
+
+Page 3 / 32
+
+Certification report 2003/12
+
+ICitizen Tachograph tachograph card version 0.9.0
+
+The Common Criteria Recognition Arrangement enables the countries that have signed the agreement 1 to  recognize  certificates  issued  within  the  framework  of  the  Common  Criteria program  The  mutual  recognition  applies  up  to  level  EAL4  and  to  ALC_FLR  family. Certificates recognized within the framework of this agreement are issued with the following label:
+
+The following table presents the web sites of the national certification organizations of the countries which have signed the Common Criteria Recognition Arrangement:
+
+| Country               | Certifying organization   | Web site               |
+|-----------------------|---------------------------|------------------------|
+| France                | DCSSI                     | www.ssi.gouv.fr        |
+| United Kingdom        | CESG                      | www.cesg.gov.uk        |
+| Germany               | BSI                       | www.bsi.bund.de        |
+| Canada                | CSE                       | www.cse-cst.gc.ca      |
+| Australia-New Zealand | AISEP                     | www.dsd.gov.au/infosec |
+| United States         | NIAP                      | www.niap.nist.gov      |
+
+Page 4 / 32
+
+15 juillet 2003
+
+ICitizen Tachograph tachograph card version 0.9.0
+
+Certification report 2003/12
+
+## Contents
+
+| 1. EVALUATED PRODUCT...........................................................................................................      | 1. EVALUATED PRODUCT...........................................................................................................         | 7     |
+|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|-------|
+| 1.1.                                                                                                                                 | CONTEXT................................................................................................................................ | 7     |
+| 1.2.                                                                                                                                 | PRODUCT IDENTIFICATION .....................................................................................................            | 7     |
+| 1.3.                                                                                                                                 | DEVELOPERS ..........................................................................................................................   | 7     |
+| 1.4.                                                                                                                                 | EVALUATED PRODUCT DESCRIPTION .....................................................................................                     | 8     |
+| 1.4.1.                                                                                                                               | Architecture...................................................................................................................         | 8     |
+| 1.4.2.                                                                                                                               | Life-cycle.......................................................................................................................       | 8     |
+| 1.4.3. Evaluated product scope.............................................................................................          | 1.4.3. Evaluated product scope.............................................................................................             | 10    |
+| 1.5. USAGE AND ADMINISTRATION .............................................................................................          | 1.5. USAGE AND ADMINISTRATION .............................................................................................             | 10    |
+| 1.5.1.                                                                                                                               | Usage...........................................................................................................................        | 10    |
+| 1.5.2.                                                                                                                               | Administration.............................................................................................................             | 10    |
+| THE EVALUATION................................................................................................................... 11 | THE EVALUATION................................................................................................................... 11    |       |
+| 2.1.                                                                                                                                 | EVALUATION FACILITY ........................................................................................................            | 11    |
+| 2.2.                                                                                                                                 | EVALUATION SPONSOR ........................................................................................................             | 11    |
+| 2.3.                                                                                                                                 | EVALUATION REFERENTIAL .................................................................................................                | 11    |
+| 2.4.                                                                                                                                 | SECURITY TARGET EVALUATION .........................................................................................                    | 11    |
+| 2.5.                                                                                                                                 | PRODUCT EVALUATION........................................................................................................              | 11    |
+| 2.5.1. Product development...................................................................................................        | 2.5.1. Product development...................................................................................................           | 12    |
+| 2.5.2.                                                                                                                               | Documentation ............................................................................................................              | 12    |
+| 2.5.3.                                                                                                                               | Delivery and installation.............................................................................................                  | 12    |
+| 2.5.4.                                                                                                                               | Development environment...........................................................................................                      | 13    |
+| 2.5.5.                                                                                                                               | Functional testing........................................................................................................              | 13    |
+| 2.5.6.                                                                                                                               | Vulnerability assessment.............................................................................................                   | 13    |
+| 3. CONCLUSIONS OF THE EVALUATION..............................................................................                       | 3. CONCLUSIONS OF THE EVALUATION..............................................................................                          | 14    |
+| 3.1.                                                                                                                                 | EVALUATION TECHNICAL REPORT .......................................................................................                     | 14    |
+| 3.2.                                                                                                                                 | EVALUATION LEVEL.............................................................................................................           | 14    |
+| 3.3.                                                                                                                                 | FUNCTIONAL REQUIREMENTS ..............................................................................................                  | 15    |
+| 3.4.                                                                                                                                 | STRENGTH OF FUNCTIONS....................................................................................................               | 16    |
+| 3.5.                                                                                                                                 | CRYPTOGRAPHIC MECHANISMS ANALYSIS ..........................................................................                            | 16    |
+| 3.6.                                                                                                                                 | REGULATION EC 1360/2002 COMPLIANCE .........................................................................                            | 17    |
+| 3.7.                                                                                                                                 | PROTECTION PROFILE CLAIM ...............................................................................................                | 17    |

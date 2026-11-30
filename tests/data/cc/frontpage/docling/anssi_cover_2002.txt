@@ -1,0 +1,120 @@
+P R E M I E R   M I N I S T R E
+
+## Secrétariat général de la défense nationale Direction centrale de la sécurité des systèmes d'information
+
+d'évaluation et de certification de la sécurité des technologies de l'information Schéma français
+
+## Rapport de certification 2002/25
+
+SAMSUNG S3CC9PB microcontroller
+
+(Référence S3CC9PBX01)
+
+Décembre 2002
+
+Le 9 décembre 2002,
+
+Ce certificat est émis conformément au décret 2002-535 du 18 avril 2002 relatif à l'évaluation et à la certification de la sécurité offerte par les produits et systèmes des technologies de l'information publié au journal officiel de la République française le 19 avril 2002.
+
+Ce produit a été évalué par un centre d'évaluation de la sécurité des TI conformément aux Critères Communs pour l'évaluation de la sécurité des TI version 2.1 et à la méthodologie commune pour l'évaluation de la sécurité des TI version 1.0.
+
+Ce certificat ne s'applique qu'à la version évaluée du produit dans sa configuration d'évaluation et selon les modalités décrites dans le rapport de certification associé. L'évaluation a été conduite en conformité avec les dispositions du Schéma français d'évaluation et de certification de la sécurité des TI. Les conclusions du centre d'évaluation enregistrées dans le rapport technique d'évaluation sont cohérentes avec les éléments de preuve fournis.
+
+Ce certificat ne constitue pas en soi une recommandation du produit par l'organisme de certification ou par toute autre organisation qui le reconnaît ou l'utilise. Ce certificat n'exprime directement ou indirectement aucune caution du produit par l'organisme de certification ou par toute autre organisation qui le reconnaît ou l'utilise.
+
+Secrétariat général de la défense nationale, Direction centrale de la sécurité des systèmes d'information 51, boulevard de La Tour-Maubourg, 75700 PARIS 07 SP
+
+## P R E M I E R   M I N I S T R E
+
+## Schéma Français d'Évaluation et de Certification de la Sécurité des Technologies de l'Information
+
+## CERTIFICAT 2002/25
+
+## SAMSUNG S3CC9PB microcontroller
+
+(Référence S3CC9PBX01)
+
+Développeur : Samsung Electronics
+
+## Critères Communs
+
+## EAL4 Augmenté
+
+(ADV_IMP.2, ALC_DVS.2, AVA_VLA.4)
+
+Conforme au profil de protection PP/9806
+
+Commanditaire : Samsung Electronics
+
+Centre d'évaluation : Serma Technologies
+
+Le Directeur central de la sécurité des systèmes d'information Henri Serres
+
+Rapport de certification 2002/25
+
+4
+
+## Chapitre 1
+
+## Présentation
+
+Executive Summary
+
+## 1.1 Objet
+
+## Purpose
+
+- 1 Ce document est le rapport de certification du micro-circuit S3CC9PB (Référence S3CC9PBX01).
+
+This document is the certification report of the S3CC9PB microcontroller (reference S3CC9PBX01).
+
+- 2 Ce produit est développé par Samsung Electronics :
+
+The developer of the product is Samsung Electronics:
+
+- -Samsung Electronics 449-711, San#24 Nongseo-Ri,Giheung-Eup Yongin-City, Gyeonggi-Do
+- Corée.
+- 3 Ce produit est fabriqué sur le site Samsung de Kiheung :
+
+The product is manufactured in the Samsung Kiheung site:
+
+- -Samsung Electronics 449-711, San#24 Nongseo-Ri,Giheung-Eup Yongin-City, Gyeonggi-Do
+
+Corée.
+
+L'évaluation  a  été  menée  conformément  aux  Critères  Communs [CC]  et  à  la
+
+méthodologie définie dans le manuel CEM [CEM].
+
+This  evaluation  has  been  performed  in  conformance  with  Common  Criteria  [CC]  and  with  the methodology defined in the CEM [CEM].
+
+- 5 La cible d'évaluation atteint le niveau d'assurance EAL 4  augmenté  des composants d'assurance suivants tirés de la partie 3 des Critères Communs :
+
+The  target  of  the  evaluation  reaches  the  EAL 4  assurance  level  augmented  with  the  following Common Criteria Part 3 components:
+
+- -ADV_IMP.2 'Implementation of the TSF',
+- -ALC_DVS.2 'Sufficiency of security measures',
+- -AVA_VLA.4 'Highly resistant'.
+- 6 La cible d'évaluation est conforme au profil de protection «Smartcard Integrated Circuit» enregistré auprès de la DCSSI sous la référence PP/9806 [PP/9806].
+- The target of the evaluation is compliant with the protection profile «Smartcard Integrated Circuit»
+
+registered by the DCSSI with the reference PP/9806 [PP/9806].
+
+12
+
+Décembre 2002
+
+Page 3
+
+Rapport de certification 2002/25
+
+1 - Présentation
+
+## 1.2 Contexte de l'évaluation
+
+## Evaluation Context
+
+- 7 L'évaluation s'est déroulée de décembre 2001 à novembre 2002. The evaluation has been carried out from december 2001 to november 2002.
+- 8 Le commanditaire de l'évaluation est Samsung Electronics :
+- The sponsor of the evaluation is Samsung Electronics:
+- -Samsung Electronics 449-711, San#24 Nongseo-Ri,Giheung-Eup Yongin-City, Gyeonggi-Do Corée.

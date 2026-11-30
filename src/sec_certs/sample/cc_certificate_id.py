@@ -42,6 +42,8 @@ def FR(meta) -> str:
     if type:
         cert_id += f"{type}-"
     cert_id += f"{year}/{counter}"
+    if base_version := meta.get("base_version"):
+        cert_id += f"v{base_version}"
     if doc:
         cert_id += f"-{doc}"
     if version:

@@ -1,0 +1,120 @@
+## PREMIER MINISTRE
+
+Secrétariat général de la défense et de la sécurité nationale Agence nationale de la sécurité des systèmes d'info rmation
+
+## Rapport de maintenance
+
+## ANSSI-CC-2014/07-M01
+
+## Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11
+
+(Version du patch : 7.0)
+
+Certificat de référence : ANSSI-CC-2014/07
+
+Paris, le 23 mai 2016
+
+Le directeur général de l'agence nationale de la sécurité des systèmes d'information
+
+Guillaume POUPARD [ O R I G I N A L   S I G N E ]
+
+Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11
+
+## 1. Références
+
+| [CER]    | Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11 (version du patc h : 1.5), certificat ANSSI-CC-2014/07 du 3 février 2014.   |
+|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [MAI]    | Procédure MAI/P/01 Continuité de l'assurance.                                                                                                                                      |
+| [IAR]    | Rapport d'analyse d'impact « IMPACT ANALYSIS Report - MAV3.0 Maintenance », référence D1361892, version 1.3 du 1 4/12/2015.                                                        |
+| [RM-Lab] | ETR Addendum - CYLLENE3 Project référenc e CYLLENE3_ETR_ADD_v1.2 / 1.2 du 29 avril 2016.                                                                                           |
+| [SOG-IS] | Mutual Recognition Agreement of Information Technology Security Evaluation Certificates, version 3.0, 8 janvier 2010, Management Committee.                                        |
+| [CC RA]  | Arrangement on the Recognition of Common Criteria certificates in the field of information Technology Security, juillet 2014.                                                      |
+
+## 2. Identification du produit maintenu
+
+Le  produit  maintenu  est  l'« Application  eTravel  EAC  v2.0  sur  la  carte  à  puce  fermée MultiApp V3 masquée sur le composant M7820 A11 », version du patch 7.0, développé par la société GEMALTO .
+
+Le produit « Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur  le  composant  M7820  A11 »,  v ersion  du  patch  1.5 a  été  initialement  certifié  sous  la référence ANSSI-CC-2014/07 (référence [CER]).
+
+La version maintenue du produit modifié par rapport  à [CER] est identifiable par les éléments présents dans la réponse que donne le produit suite à  la  commande GET DATA pour le tag '9F 7F' (voir [GUIDES]) :
+
+- -IC FABRICATOR = 40 90 ( INFINEON ) ;
+- -IC TYPE = 71 64 (SLE78CLX1600P) ;
+- -OPERATING SYSTEM IDENTIFIER = D0 01 9D ;
+- -CONFIGURATION = 00 (configuration fermée) ;
+- -OPERATING SYSTEM RELEASE LEVEL = 07 00 .
+
+Cette  nouvelle  version  contenant  le  patch  version  7.0,  apparait  au  travers  de  la  réponse précédente, paramètre « OPERATING SYSTEM RELEASE LEVEL » égal à 07 00 au lieu de 01 05 dans le produit initialement certifié.
+
+ANSSI-CC-MAI-F-02/008
+
+Page 2 sur 5
+
+Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11
+
+## 3. Description des évolutions
+
+Le rapport d'analyse d'impact de sécurité (référenc e [IAR]) fourni par GEMALTO ,  mentionne que les modifications suivantes ont été opérées :
+
+- Développement d'un filtre :
+- o pour éviter la perte des paramètres de clé et des p aramètres de clé invalide si arrachage durant la génération de clé ;
+- o pour éviter des entrées invalides lors de la généra tion de la clé publique ELC ;
+- o pour supporter l'octet CLA existant des productions précédentes et être encore conforme à la spécification «Java Card TM application programming interface, version 2.2.2» ;
+- o pour corriger un bug lors de la création d'EF.CardA ccess avec l'applet eTravel en production ;
+- o pour  garantir  la  commutation  sur  le  protocole  T=1  lorsque  la  réponse  PSS l'indique ;
+- o pour garantir une CGT correcte suite à deux caractè res consécutifs durant la transmission T=1 ;
+- Développement d'un patch pour éviter le problème de padding dans les lecteurs Pin Pad utilisant GCR5500 for ZZZS (SLOVENIE ).
+
+Dans le rapport d'analyse d'impact [IAR], il est ég alement mentionné que le cycle de vie du produit (composant d'assurance ALC) est modifié pui sque trois nouveaux sites GEMALTO ont été ajoutés à savoir VANTAA, MONTGOMERY et CURITIBA.
+
+Le CESTI en charge de l'évaluation initiale a émis un rapport d'évaluation partielle  (référence [RM-Lab]) pour réévaluer les composants d'assurance ALC impactés par l'évolution du cycle de vie du produit.
+
+## 4. Fournitures applicables
+
+Le  tableau  ci-dessous  liste  les  fournitures,  notamment  les  guides  applicables,  du  produit évalué et sont applicables au produit maintenu. La dernière colonne identifie l'origine de la prise en compte par l'ANSSI du document correspondant. En particulier, [R-M01] référence la présente maintenance.
+
+Les guides contenant de nouvelles recommandations sécuritaires obligatoires par rapport au certificat initial apparaissent en gras.
+
+ANSSI-CC-MAI-F-02/008
+
+Page 3 sur 5
+
+Rapport de maintenance ANSSI-CC-2014/07-M01
+
+Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11
+
+| [GUIDES]   | Guide d'utilisation du produit : - eTravel v2.x EAC - CC Certified - Reference Manual, Référence : D1280261B, version du 9 décembre 2015,                   | [R-M01]   |
+|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| [ST]       | Cible de sécurité de référence pour l'évaluation : - Cyllene3: eTravel EAC Security Target, Référence : D1288855, Version 1.2 du 8 décembre 2015, GEMALTO . | [R-M01]   |
+| [CONF]     | - Référence D1288949-LIS-MRTD-ALONE-                                                                                                                        | [R-M01]   |
+| [CONF]     | - LIS: Configuration List for MRTD ALONE,                                                                                                                   | [R-M01]   |
+| [CONF]     | - MultiApp ID V3.0 Software for FilterV7.0 -                                                                                                                | [R-M01]   |
+| [CONF]     | - LIS_ filter-dev.txt, build/project.pj (1.35.3.13), GEMALTO.                                                                                               | [R-M01]   |
+
+## 5. Conclusions
+
+Les évolutions listées ci-dessus sont considérées c omme ayant un impact mineur. Le niveau de confiance dans cette nouvelle version du produit est donc identique à celui de la version certifiée, à la date de certification.
+
+Les évolutions mineures du présent produit ne remet tent pas en cause les évaluations menées en composition sur ce produit.
+
+## 6. Avertissement
+
+Le  niveau  de  résistance  d'un  produit  certifié  se  dé grade  au  cours  du  temps.  L'analyse  de vulnérabilité  de  cette  version  du  produit  au  regard des  nouvelles  attaques  apparues  depuis l'émission du certificat  n'a  pas  été  conduite  dans le  cadre  de  cette  maintenance.  Seule  une réévaluation ou une surveillance de la nouvelle ver sion du produit permettrait de maintenir le niveau de confiance dans le temps.
+
+ANSSI-CC-MAI-F-02/008
+
+Page 4 sur 5
+
+Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11
+
+## 7. Reconnaissance du certificat
+
+Ce rapport de maintenance est émis en accord avec l e document : « Assurance Continuity : CCRA Requirements, version 2.1, June 2012 ».
+
+## Reconnaissance européenne (SOG-IS)
+
+Le certificat initial a été émis dans les condition s de l'accord du SOG-IS [SOG-IS].
+
+L'accord de reconnaissance européen du SOG-IS de 20 10 permet la reconnaissance, par les pays signataires de l'accord 1 , des certificats ITSEC et Critères Communs. La rec onnaissance européenne s'applique, pour les cartes  à puces  et l es  dispositifs  similaires,  jusqu'au  niveau ITSEC E6 Elevé et CC EAL7. Les certificats reconnus  dans le cadre de cet accord sont émis avec la marque suivante :
+
+## Reconnaissance internationale critères communs (CCR A)

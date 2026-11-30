@@ -1,0 +1,120 @@
+## PREMIER MINISTRE
+
+## Secretariat General for National Defence Central Directorate for Information Systems Security
+
+## Certification Report DCSSI-2007/24
+
+## E-passport (MRTD) configuration of the XaicaAlpha64K platform embedded on the ST19WR66I secure microcontroller
+
+Paris, 14 th of December 2007
+
+Courtesy Translation
+
+Certification report DCSSI-2007/24
+
+E-passport (MRTD) configuration of the Xaica-Alpha6 platform embedded on the ST19WR66I secure microcontroller
+
+## Warning
+
+This  report  is  designed  to  provide  sponsors  with  a  document  enabling  them  to  assess  the security level of a product under the conditions of use and operation defined in this report for the evaluated version. It is also designed to provide the potential purchaser of the product with the conditions under which he may operate or use the product so as to meet the conditions of use for which the product has been evaluated and certified; that is why this certification report must be read alongside the evaluated user and administration guidance, as well as with the product security target, which presents threats, environmental assumptions and the supposed conditions of use so that the user can judge for himself whether the product meets his needs in terms of security objectives.
+
+Certification does not, however, constitute a recommendation product from DCSSI (Central Directorate  for  Information  Systems  Security),  and  does  not  guarantee  that  the  certified product is totally free of all exploitable vulnerabilities.
+
+Any correspondence about this report has to be addressed to:
+
+Secrétariat Général de la Défense Nationale Direction Centrale de la Sécurité des Systèmes d'Information Centre de certification 51, boulevard de la Tour Maubourg 75700 PARIS cedex 07 SP France
+
+certification.dcssi@sgdn.pm.gouv.fr
+
+Reproduction of this document without any change or cut is authorised.
+
+Page 2 out 19
+
+CER/F/07.5
+
+E-passport (MRTD) configuration of the Xaica-Alpha64K platform embedded on the ST19WR66I secure microcontroller
+
+Certification report DCSSI-2007/24
+
+Certification report reference
+
+Product name
+
+## E-passport (MRTD) configuration of the Xaica-Alpha64K platform embedded on the ST19WR66I secure microcontroller
+
+Product reference
+
+Reference of the application: SPEC5 V014
+
+Reference of the microcontroller with embedded software: ST19WR66I PQH
+
+Protection profile conformity
+
+Evaluation criteria and version
+
+## Common Criteria version 2.3
+
+compliant with ISO 15408:2005
+
+EAL 4 augmented
+
+ACM_SCP.3, ADV_IMP.2, ADV_SPM.3, ALC_DVS.2, ALC_LCD.2, ALC_TAT.2, AVA_VLA.3
+
+Developers
+
+## NTTDATA Corporation
+
+Toyosu Center Bldg Annex, 3-3-9 Toyosu, Koto-ku, Tokyo 135-8671, Japan
+
+Sponsor
+
+Evaluation facility
+
+Evaluation level
+
+## DCSSI-2007/24
+
+None
+
+## STMicroelectronics
+
+Smartcard IC division, ZI de Rousset, BP2, 13106 Rousset Cedex, France
+
+## NTTDATA Corporation
+
+Toyosu Center Bldg Annex, 3-3-9 Toyosu, Koto-ku, Tokyo 135-8671, Japan
+
+## Serma Technologies
+
+30 avenue Gustave Eiffel, 33608 Pessac, France
+
+Phone: +33 (0)5 57 26 08 75, email : e.francois@serma.com
+
+Recognition arrangements
+
+CCRA
+
+The product is recognised at EAL4 level.
+
+Page 3 out 19
+
+Certification report DCSSI-2007/24
+
+E-passport (MRTD) configuration of the Xaica-Alpha6 platform embedded on the ST19WR66I secure microcontroller
+
+## The Certification
+
+Security certification for information technology products and systems is governed by decree number  2002-535  dated  April,  18th  2002,  and  published  in  the  "Journal  Officiel  de  la République Française". This decree stipulates that:
+
+- The central  information  system  security  department  draws  up certification  reports . These reports indicate the features of the proposed security targets. They may include any warnings that the authors feel the need to mention for security reasons. They may or  may  not  be  transmitted  to  third  parties  or  made  public,  as  the  principals  desire (article 7).
+- The certificates issued by the Prime Minister certify that the copies of the products or systems  submitted  for  evaluation  fulfil  the  specified  security  features.  They  also certify that the evaluations have been carried out in compliance with applicable rules and standards, with the required degrees of skill and impartiality (article 8).
+
+The procedures are available on the Internet site www.ssi.gouv.fr.
+
+## Introduction
+
+Page 4 out 19
+
+CER/F/07.5
+
+E-passport (MRTD) configuration of the Xaica-Alpha64K

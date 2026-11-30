@@ -1,0 +1,17 @@
+Secrétariat général de la
+défense
+et de la sécurité nationale
+Agence nationale de la sécurité
+des systèmes d’information
+5 1 b o u l e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2
+Rapport de certification
+ANSSI-CC-2018/37v2
+Annule et remplace le rapport de certification ANSSI-CC-2018/37 pour en
+réduire la portée
+eTravel 2.4 en configuration EAC BAC sur plateforme
+ID Motion V2.0
+Paris, le 7 juin 2022
+Le directeur général de l’Agence nationale de la
+sécurité des systèmes d'information
+Guillaume POUPARD
+[ORIGINAL SIGNE]

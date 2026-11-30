@@ -7,7 +7,12 @@ import tests.data.cc.frontpage
 
 from sec_certs import constants
 from sec_certs.configuration import config
-from sec_certs.utils.frontpage import BSIFrontpageParser, CanadaFrontpageParser, NSCIBFrontpageParser
+from sec_certs.utils.frontpage import (
+    AnssiFrontpageParser,
+    BSIFrontpageParser,
+    CanadaFrontpageParser,
+    NSCIBFrontpageParser,
+)
 from sec_certs.utils.frontpage.nscib import _organization_of
 
 
@@ -685,3 +690,581 @@ def test_bsi_report_without_cert_id_yields_nothing(bsi_parser: BSIFrontpageParse
     items = bsi_parser.parse(anssi_report)
 
     assert items == {}
+
+
+@pytest.fixture(scope="module")
+def anssi_parser() -> AnssiFrontpageParser:
+    return AnssiFrontpageParser()
+
+
+# Values are read off the cover pages. Like the other schemes' values, they lose a trailing ")" to the
+# shared identity cleaning, so "(Référence X)" ends up as "(Référence X".
+ANSSI_COVER_2000_EXPECTED = {
+    constants.TAG_CERT_ID: "Rapport de certification 2000/14",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: (
+        "Application GemVision Smart D/C masquée sur le composant ST19SF08AC (Référence ST19SF08AC/RMY"
+    ),
+    constants.TAG_REPORT_DATE: "Décembre 2000",
+}
+
+ANSSI_COVER_2002_EXPECTED = {
+    constants.TAG_CERT_ID: "Rapport de certification 2002/25",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "SAMSUNG S3CC9PB microcontroller (Référence S3CC9PBX01",
+    constants.TAG_REPORT_DATE: "Décembre 2002",
+}
+
+# A courtesy translation without a date or signer
+ANSSI_COVER_2003_EN_EXPECTED = {
+    constants.TAG_CERT_ID: "Certification report 2003/12",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: (
+        "ICitizen Tachograph : Tachograph card version 0.9.0 (reference : M256LFCHRON_SI_A5_05_01"
+    ),
+}
+
+ANSSI_COVER_2004_EXPECTED = {
+    constants.TAG_CERT_ID: "Rapport de certification 2004/36",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "Micro-circuit ATMEL AT90SC6404R rev. I",
+    constants.TAG_REPORT_DATE: "15 décembre 2004",
+    constants.TAG_AUTHOR: "Henri Serres",
+}
+
+ANSSI_COVER_2007_EN_EXPECTED = {
+    constants.TAG_CERT_ID: "DCSSI-2007/24",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: (
+        "E-passport (MRTD) configuration of the Xaica-Alpha64K platform embedded on the "
+        "ST19WR66I secure microcontroller"
+    ),
+    constants.TAG_REPORT_DATE: "14th of December 2007",
+}
+
+ANSSI_COVER_2012_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2011/80",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: (
+        "Mécanisme SAC de l'application eTravel EAC v1.3 chargée sur la carte à puce MultiApp V2 SAC (PACE) "
+        "masquée sur le composant SLE66CLX1440PE m2091/a13"
+    ),
+    constants.TAG_REPORT_DATE: "7 février 2012",
+    constants.TAG_AUTHOR: "Patrick Pailloux",
+}
+
+ANSSI_COVER_2019_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2019/62",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "P73N2M0B0.2C2/2C6 Version B0.2",
+    constants.TAG_REPORT_DATE: "24 décembre 2019",
+    constants.TAG_AUTHOR: "Guillaume POUPARD",
+}
+
+ANSSI_COVER_2022_EN_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC 2022/05",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: (
+        "Strong Customer Authentication for Apple Pay on iPhone with iPhone SE (2nd generation) running iOS 14.5.1 "
+        "Version 18E212"
+    ),
+    constants.TAG_REPORT_DATE: "January 19th 2022",
+}
+
+ANSSI_COVER_2024_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2024/04",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "Trusted Platform Modules ST33KTPM2XSPI & ST33KTPM2X (TPM Firmware 9.257",
+    constants.TAG_REPORT_DATE: "04 Avril 2024",
+    constants.TAG_AUTHOR: "Vincent STRUBEL",
+}
+
+# A re-issue: the "Annule et remplace ..." note between the id and the product is not part of the product
+ANSSI_COVER_2018_V2_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2018/37v2",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "eTravel 2.4 en configuration EAC BAC sur plateforme ID Motion V2.0",
+    constants.TAG_REPORT_DATE: "7 juin 2022",
+    constants.TAG_AUTHOR: "Guillaume POUPARD",
+}
+
+# Signed with DocuSign: the date is the stamp's, the signature an image
+ANSSI_COVER_2025_DOCUSIGN_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2020/24-R02",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "ST33G1M2A1 including optional cryptographic library NesLib and optional library SFM (C05",
+    constants.TAG_REPORT_DATE: "12/8/2025",
+}
+
+# An EUCC cover carries no ANSSI id, so the EUCC id is also the cert id
+ANSSI_COVER_2026_EUCC_EXPECTED = {
+    constants.TAG_CERT_ID: "EUCC-3090-2026-02",
+    constants.TAG_EUCC_CERT_ID: "EUCC-3090-2026-02",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: (
+        "CombICAO v3.1 on Cosmo X² (BAC and CA Configuration) (Applet Code Versions : ’20 38 21 FF’;Applet Internal "
+        "Version : ’01 03 04 11’"
+    ),
+    constants.TAG_REPORT_DATE: "18/2/2026",
+}
+
+# Maintenance reports: the cert id is the report's own -Mnn id, not the "Certificat de référence"
+ANSSI_MAINTENANCE_2016_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2014/07-M01",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: (
+        "Application eTravel EAC v2.0 sur la carte à puce fermée MultiApp V3 masquée sur le composant M7820 A11 "
+        "(Version du patch : 7.0"
+    ),
+    constants.TAG_REPORT_DATE: "23 mai 2016",
+    constants.TAG_AUTHOR: "Guillaume POUPARD",
+}
+
+# The id is broken over two lines ("ANSSI-CC-2010/01-" / "M03"); Docling glues it without the hyphen
+ANSSI_MAINTENANCE_2013_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2010/01-M03",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "Microcontrôleurs sécurisés ST23YR48B et ST23YR80B",
+    constants.TAG_REPORT_DATE: "26 février 2013",
+    constants.TAG_AUTHOR: "Patrick Pailloux",
+}
+
+ANSSI_MAINTENANCE_2022_EXPECTED = {
+    constants.TAG_CERT_ID: "ANSSI-CC-2017/22-M01",
+    constants.TAG_CERT_LAB: "ANSSI",
+    constants.TAG_CERT_ITEM: "IAS Classic V4.4 with MOC Server 1.1 on MultiApp V4",
+    constants.TAG_REPORT_DATE: "21 octobre 2022",
+    constants.TAG_AUTHOR: "Guillaume POUPARD",
+}
+
+ANSSI_REPORTS = [
+    ("anssi_cover_2000", ANSSI_COVER_2000_EXPECTED),
+    ("anssi_cover_2002", ANSSI_COVER_2002_EXPECTED),
+    ("anssi_cover_2003_en", ANSSI_COVER_2003_EN_EXPECTED),
+    ("anssi_cover_2004", ANSSI_COVER_2004_EXPECTED),
+    ("anssi_cover_2007_en", ANSSI_COVER_2007_EN_EXPECTED),
+    ("anssi_cover_2012", ANSSI_COVER_2012_EXPECTED),
+    ("anssi_cover_2019", ANSSI_COVER_2019_EXPECTED),
+    ("anssi_cover_2022_en", ANSSI_COVER_2022_EN_EXPECTED),
+    ("anssi_cover_2024", ANSSI_COVER_2024_EXPECTED),
+    ("anssi_cover_2018_v2", ANSSI_COVER_2018_V2_EXPECTED),
+    ("anssi_cover_2025_docusign", ANSSI_COVER_2025_DOCUSIGN_EXPECTED),
+    ("anssi_cover_2026_eucc", ANSSI_COVER_2026_EUCC_EXPECTED),
+    ("anssi_maintenance_2016", ANSSI_MAINTENANCE_2016_EXPECTED),
+    ("anssi_maintenance_2013", ANSSI_MAINTENANCE_2013_EXPECTED),
+    ("anssi_maintenance_2022", ANSSI_MAINTENANCE_2022_EXPECTED),
+]
+
+# Where Docling itself loses something printed on the page
+ANSSI_STRUCTURED_OVERRIDES = {
+    # Docling drops the hyphen of a name broken over two lines ("Xaica-" / "Alpha64K")
+    "anssi_cover_2007_en": {
+        constants.TAG_CERT_ITEM: (
+            "E-passport (MRTD) configuration of the XaicaAlpha64K platform embedded on the "
+            "ST19WR66I secure microcontroller"
+        ),
+    },
+    # Docling turns the typographic apostrophes into ASCII ones, which the identity cleaning then strips at the end
+    "anssi_cover_2026_eucc": {
+        constants.TAG_CERT_ITEM: (
+            "CombICAO v3.1 on Cosmo X² (BAC and CA Configuration) (Applet Code Versions : '20 38 21 FF';Applet "
+            "Internal Version : '01 03 04 11"
+        ),
+    },
+}
+
+ANSSI_STRUCTURED_REPORTS = [
+    *[(name, expected | ANSSI_STRUCTURED_OVERRIDES.get(name, {})) for name, expected in ANSSI_REPORTS],
+    # A scanned report: Docling finds no text on page one
+    ("anssi_scan_2009", {constants.TAG_CERT_LAB: "ANSSI"}),
+]
+
+
+@pytest.mark.parametrize(("name", "expected"), ANSSI_REPORTS)
+def test_anssi_text(anssi_parser: AnssiFrontpageParser, frontpage_dir: Path, name: str, expected: dict[str, str]):
+    items = anssi_parser.parse(frontpage_dir / "pdftotext" / f"{name}.txt")
+
+    assert items.pop(constants.TAG_PARSE_STRATEGY) == "text"
+    assert items == expected
+
+
+@pytest.mark.parametrize(("name", "expected"), ANSSI_STRUCTURED_REPORTS)
+@pytest.mark.usefixtures("docling_converter")
+def test_anssi_structured(anssi_parser: AnssiFrontpageParser, frontpage_dir: Path, name: str, expected: dict[str, str]):
+    items = anssi_parser.parse(frontpage_dir / "docling" / f"{name}.txt", frontpage_dir / "docling" / f"{name}.json")
+
+    assert items.pop(constants.TAG_PARSE_STRATEGY) == "structured"
+    assert items == expected
+
+
+def test_anssi_text_ocr_scan(anssi_parser: AnssiFrontpageParser, frontpage_dir: Path):
+    # The pdftotext converter OCRs the scanned cover; the product is as OCR read it ("STDII I1" as "STDII 11")
+    items = anssi_parser.parse(frontpage_dir / "pdftotext" / "anssi_scan_2009.txt")
+
+    assert items[constants.TAG_CERT_LAB] == "ANSSI"
+    assert items[constants.TAG_CERT_ID] == "DCSSI-2005/14-M13"
+    assert items[constants.TAG_CERT_ITEM] == (
+        "Digital Tachographs : SMARTACH ADR DC01 REMOTE AC921872 Ind B SMARTACH ADR TTES OPT REMOTE AC921874 Ind B "
+        "SMARTACH STDII LIGHT REMOTE AC921873 Ind B SMARTACH STDII 11 REMOTE AC921892 Ind A "
+        "SMARTACH STDII 13 REMOTE AC921889 Ind A SMARTACH ADR DCO1 AC921481 Ind E SMARTACH STDII F2 AC921775 Ind D "
+        "SMARTACH STDII LIGHT AC921779 Ind D SMARTACH STDII 11 AC921526 Ind C SMARTACH STDII 12 AC921862 Ind A "
+        "SMARTACH STDII LIGHT EL AC921863 Ind A"
+    )
+
+
+def _parse_anssi_page(parser: AnssiFrontpageParser, page: str | list[str]) -> dict:
+    """A page given as text goes through the text parser, one given as blocks through the structured one."""
+    if isinstance(page, str):
+        return parser.parse_text(page.replace("\n", " "), page)
+    return parser.parse_structured(_docling_document(page))
+
+
+_ANSSI_SIGNER_LINES = [
+    "Le directeur général de l’Agence nationale de la sécurité des systèmes d'information",
+    "Vincent STRUBEL",
+    "[ORIGINAL SIGNE]",
+]
+
+
+@pytest.mark.parametrize(
+    "blocks",
+    [
+        [
+            "PREMIER MINISTRE Agence nationale de la sécurité des systèmes d'information Rapport de certification",
+            "ANSSI-CC-2024/04",
+            "Trusted Platform Modules ST33KTPM2X",
+            "Paris, le 04 Avril 2024",
+            *_ANSSI_SIGNER_LINES,
+        ],
+        [
+            "Agence nationale de la sécurité des systèmes d'information",
+            "Rapport de certification ANSSI-CC-2024/04 Trusted Platform Modules ST33KTPM2X",
+            "Paris, le 04 Avril 2024",
+            *_ANSSI_SIGNER_LINES,
+        ],
+        [
+            "Agence nationale de la sécurité des systèmes d'information Rapport de certification ANSSI-CC-2024/04 "
+            "Trusted Platform Modules ST33KTPM2X",
+            "Paris, le 04 Avril 2024",
+            *_ANSSI_SIGNER_LINES,
+        ],
+        [
+            "Agence nationale de la sécurité des systèmes d'information",
+            "Rapport de certification ANSSI-CC-2024/04",
+            "Trusted Platform Modules ST33KTPM2X",
+            "Paris, le 04 Avril 2024",
+            "Le directeur général de l'Agence nationale de la sécurité des systèmes d'information",
+            "Vincent STRUBEL [ O R I G I N A L   S I G N E ]",
+        ],
+        [
+            "Agence nationale de la sécurité des systèmes d'information",
+            "Rapport de certification ANSSI-CC-2024/04",
+            "Trusted Platform Modules ST33KTPM2X",
+            "Paris, le 04 Avril 2024",
+            *_ANSSI_SIGNER_LINES,
+            "Secrétariat général de la défense et de la sécurité nationale",
+        ],
+    ],
+    ids=[
+        "agency-header-glued-to-title",
+        "id-glued-to-product",
+        "agency-header-title-id-product-in-one-block",
+        "signer-glued-to-spaced-marker",
+        "agency-header-after-signer",
+    ],
+)
+def test_anssi_structured_merged_by_docling(anssi_parser: AnssiFrontpageParser, blocks: list[str]):
+    items = anssi_parser.parse_structured(_docling_document(blocks))
+
+    assert items[constants.TAG_CERT_ID] == "ANSSI-CC-2024/04"
+    assert items[constants.TAG_CERT_ITEM] == "Trusted Platform Modules ST33KTPM2X"
+    assert items[constants.TAG_REPORT_DATE] == "04 Avril 2024"
+    assert items[constants.TAG_AUTHOR] == "Vincent STRUBEL"
+
+
+@pytest.mark.parametrize(
+    "page",
+    [
+        "Rapport de maintenance ANSSI-CC-2010/01-\nM03\nMicrocontrôleurs ST23YR48B\n"
+        "Certificat de référence : ANSSI-CC-2010/01\nParis, le 26 février 2013\n",
+        "Rapport de maintenance\nANSSI-CC-2010/01-\nM03\nMicrocontrôleurs ST23YR48B\n"
+        "Certificat de référence : ANSSI-CC-2010/01\nParis, le 26 février 2013\n",
+        [
+            "Rapport de maintenance ANSSI-CC-2010/01- M03",
+            "Microcontrôleurs ST23YR48B",
+            "Certificat de référence : ANSSI-CC-2010/01",
+            "Paris, le 26 février 2013",
+        ],
+        [
+            "Rapport de maintenance ANSSI-CC-2010/01M03",
+            "Microcontrôleurs ST23YR48B",
+            "Certificat de référence : ANSSI-CC-2010/01",
+            "Paris, le 26 février 2013",
+        ],
+    ],
+    ids=["text-title-and-id", "text-id-alone", "docling-flattened", "docling-hyphen-dropped"],
+)
+def test_anssi_id_broken_across_lines(anssi_parser: AnssiFrontpageParser, page: str | list[str]):
+    items = _parse_anssi_page(anssi_parser, page)
+
+    assert items[constants.TAG_CERT_ID] == "ANSSI-CC-2010/01-M03"
+    assert items[constants.TAG_CERT_ITEM] == "Microcontrôleurs ST23YR48B"
+
+
+def test_anssi_page_without_cert_id(anssi_parser: AnssiFrontpageParser):
+    page = "PREMIER MINISTRE\nRapport de certification\nAcme Card v1.0\nParis, le 3 mars 2015\n"
+
+    items = _parse_anssi_page(anssi_parser, page)
+
+    assert items[constants.TAG_CERT_LAB] == "ANSSI"
+    assert constants.TAG_CERT_ID not in items
+    assert constants.TAG_EUCC_CERT_ID not in items
+    assert items[constants.TAG_REPORT_DATE] == "3 mars 2015"
+
+
+def test_anssi_empty_page_yields_only_cert_lab(anssi_parser: AnssiFrontpageParser):
+    assert _parse_anssi_page(anssi_parser, "\n") == {constants.TAG_CERT_LAB: "ANSSI"}
+    assert _parse_anssi_page(anssi_parser, []) == {constants.TAG_CERT_LAB: "ANSSI"}
+
+
+_ANSSI_PAGE_HEAD = "PREMIER MINISTRE\nRapport de certification ANSSI-CC-2016/20\nAcme Card v1.0\n"
+_ANSSI_PAGE_DATE = (
+    "Paris, le 3 mars 2016\nLe directeur général de l’agence nationale\nde la sécurité des systèmes d’information\n"
+)
+
+
+@pytest.mark.parametrize(
+    ("signer_lines", "author"),
+    [
+        ("Guillaume PO U P A R D\n[ORIGINAL SIGNE]\n", "Guillaume POUPARD"),
+        ("Guillaume PO U PAR D\n[ORIGINAL SIGNE]\n", "Guillaume POUPARD"),
+        ("Emmanuel GE R M A IN\n[ORIGINAL SIGNE]\n", "Emmanuel GERMAIN"),
+        ("Patrick Pailloux \n[ORIGINAL SIGNÉ]\n", "Patrick Pailloux"),
+        ("[Original signé]\nGuillaume POUPARD\n", "Guillaume POUPARD"),
+        # Ranks before the name (anssi-cc-2010_03-M02-fr, ANSSI-CC-2014_20, M-2007_18fr) are not part of it
+        ("[ORIGINAL SIGNE]\nCapitaine de vaisseau Dominique RI B A N\n", "Dominique RIBAN"),
+        ("[Original signé]\nContre-amiral Dominique RIBAN\n", "Dominique RIBAN"),
+        (
+            "Contre-amiral Michel Benedittini\ndirecteur adjoint de la direction centrale\n"
+            "de la sécurité des systèmes d’information,\n[ORIGINAL SIGNE]\n",
+            "Michel Benedittini",
+        ),
+        # No marker, the name follows "Signé :" (ANSSI-CC-2010-37-M01fr)
+        ("Signé : Patrick Pailloux, Directeur général de l’ANSSI\n", "Patrick Pailloux"),
+    ],
+    ids=[
+        "spaced",
+        "partly-spaced",
+        "spaced-other-signer",
+        "trailing-space",
+        "signer-below-marker",
+        "rank-capitaine-de-vaisseau",
+        "rank-contre-amiral",
+        "rank-with-title-lines-before-marker",
+        "signe-prefix-and-title-suffix",
+    ],
+)
+def test_anssi_signer(anssi_parser: AnssiFrontpageParser, signer_lines: str, author: str):
+    items = _parse_anssi_page(anssi_parser, _ANSSI_PAGE_HEAD + _ANSSI_PAGE_DATE + signer_lines)
+
+    assert items[constants.TAG_AUTHOR] == author
+    assert items[constants.TAG_CERT_ITEM] == "Acme Card v1.0"
+
+
+@pytest.mark.parametrize(
+    ("date_lines", "report_date"),
+    [
+        ("Paris, le 1er\noctobre 2010\n", "1er octobre 2010"),
+        ("Paris, le 4 AVR 2012\n", "4 AVR 2012"),
+        ("Paris, le 23 MAI 2023\n", "23 MAI 2023"),
+        ("Décembre 2000\n", "Décembre 2000"),
+        ("Paris, 14th\nof December 2007\n", "14th of December 2007"),
+        ("Paris, January 19th 2022\n", "January 19th 2022"),
+        (
+            "Paris, le\nDocusign Envelope ID: A6B1349D-2CD7-4A2D-9E59-962714A41D78\n12/8/2025 | 10:47 CEST\n",
+            "12/8/2025",
+        ),
+        ("Fait le 18 septembre 2020\n", "18 septembre 2020"),
+    ],
+    ids=[
+        "ordinal-1er",
+        "abbreviated-month",
+        "upper-case-month",
+        "month-year",
+        "english-split",
+        "english",
+        "docusign",
+        "fait-le",
+    ],
+)
+def test_anssi_report_date(anssi_parser: AnssiFrontpageParser, date_lines: str, report_date: str):
+    items = _parse_anssi_page(anssi_parser, _ANSSI_PAGE_HEAD + date_lines)
+
+    assert items[constants.TAG_REPORT_DATE] == report_date
+    assert items[constants.TAG_CERT_ITEM] == "Acme Card v1.0"
+
+
+@pytest.mark.parametrize(
+    "page",
+    [
+        "Rapport de certification\nANSSI-CC-2016/20v2\nAnnule et remplace le rapport de certification ANSSI-CC-2016/20 "
+        "pour en\nréduire la portée\nAcme Card v1.0\nParis, le 3 mars 2016\n",
+        "Rapport de maintenance\nANSSI-CC-2016/20-M01\nAcme Card v1.0\nCertificat de référence : ANSSI-CC-2016/20\n"
+        "Paris, le 3 mars 2016\n",
+        "Certification Report\nANSSI-CC-2016/20\nAcme Card v1.0\nCOURTESY TRANSLATION\n",
+        "Certification report 2003/12\nAcme Card v1.0\nCourtesy Translation\n",
+    ],
+    ids=["annule-et-remplace", "certificat-de-reference", "courtesy-translation", "courtesy-translation-no-date"],
+)
+def test_anssi_product_excludes_notes(anssi_parser: AnssiFrontpageParser, page: str):
+    assert _parse_anssi_page(anssi_parser, page)[constants.TAG_CERT_ITEM] == "Acme Card v1.0"
+
+
+@pytest.mark.parametrize(
+    "page",
+    [
+        "EUCC-3087-2026-0012\nAdministration ID BSI-DSZ-CC-1063-2020\nfor\nc-secure-ident, Version 2.0\nfrom\n"
+        "c-trace GmbH\nBSI - Bundesamt für Sicherheit in der Informationstechnik, Postfach 20 03 63, D-53133 Bonn\n",
+        "Certification Report\nAcme SecureCore\nSponsor and developer: Acme Systems, Inc.\n"
+        "Report number: NSCIB-CC-2400099-01-CR\nDate: 1 January 2025\n",
+    ],
+    ids=["bsi", "nscib"],
+)
+def test_anssi_foreign_page_yields_no_anssi_id(anssi_parser: AnssiFrontpageParser, tmp_path: Path, page: str):
+    report = tmp_path / "foreign.txt"
+    report.write_text(page, encoding="utf-8")
+
+    items = anssi_parser.parse(report)
+
+    assert constants.TAG_CERT_ID not in items
+    assert constants.TAG_EUCC_CERT_ID not in items
+
+
+_ANSSI_T4_AGENCY_HEADER = (
+    "Secrétariat général de la défense\net de la sécurité nationale\nAgence nationale de la sécurité\n"
+    "des systèmes d’information\n"
+    "5 1 b o u l e v a r d d e L a T o u r - M a u b o u r g - 7 5 7 0 0 P A R I S 0 7 S P - "
+    "T é l 0 1 . 7 1 . 7 5 . 8 2 . 8 2\n"
+)
+_ANSSI_T3_AGENCY_HEADER = (
+    "PREMIER MINISTRE\nSecrétariat général de la défense et de la sécurité nationale\n"
+    "Agence nationale de la sécurité des systèmes d’information\n"
+)
+
+# Page ones of reports from the wider FR run, copied from their pdftotext output
+ANSSI_WIDE_PAGES = [
+    (
+        # EUCC-ANSSI-2025_03_01fr: an EUCC id with the ANSSI name in it, no ANSSI-CC id
+        _ANSSI_T4_AGENCY_HEADER + "Rapport de certification\nEUCC-ANSSI-2025-03-01\nST54J / ST54K\n(A07)\n"
+        "Paris, le 31 mars 2025\nLe directeur général de l’Agence\nnationale de la sécurité des systèmes\n"
+        "d’information\nVincent STRUBEL\n[ORIGINAL SIGNE]\n",
+        {
+            constants.TAG_CERT_ID: "EUCC-ANSSI-2025-03-01",
+            constants.TAG_EUCC_CERT_ID: "EUCC-ANSSI-2025-03-01",
+            constants.TAG_CERT_LAB: "ANSSI",
+            constants.TAG_CERT_ITEM: "ST54J / ST54K (A07",
+            constants.TAG_REPORT_DATE: "31 mars 2025",
+            constants.TAG_AUTHOR: "Vincent STRUBEL",
+        },
+    ),
+    (
+        # anssi-cc-2021_20v2-m01: the version comes before the maintenance suffix
+        _ANSSI_T4_AGENCY_HEADER + "Rapport de maintenance\nANSSI-CC-2021/20v2-M01\n"
+        "ChipDoc v3.2 on JCOP 4 P71 in SSCD configuration\n(Version 3.2.0.52)\n"
+        "Certificat de référence : ANSSI-CC-2021/20v2\nParis, le 28 septembre 2022\n"
+        "Le directeur général de l’Agence nationale\nde la sécurité des systèmes d’information\n"
+        "Guillaume POUPARD\n[ORIGINAL SIGNE]\n",
+        {
+            constants.TAG_CERT_ID: "ANSSI-CC-2021/20v2-M01",
+            constants.TAG_CERT_LAB: "ANSSI",
+            constants.TAG_CERT_ITEM: "ChipDoc v3.2 on JCOP 4 P71 in SSCD configuration (Version 3.2.0.52",
+            constants.TAG_REPORT_DATE: "28 septembre 2022",
+            constants.TAG_AUTHOR: "Guillaume POUPARD",
+        },
+    ),
+    (
+        # ANSSI-CC-2020_34: "Fait le" instead of "Paris, le"
+        _ANSSI_T4_AGENCY_HEADER + "Rapport de certification\nANSSI-CC-2020/34\nPEGASUS\nMicrocontroller PEGASUS_CB_05\n"
+        "Fait le 18 septembre 2020\nLe directeur général de l’Agence nationale de la\n"
+        "sécurité des systèmes d'information\nGuillaume POUPARD\n[ORIGINAL SIGNE]\n",
+        {
+            constants.TAG_CERT_ID: "ANSSI-CC-2020/34",
+            constants.TAG_CERT_LAB: "ANSSI",
+            constants.TAG_CERT_ITEM: "PEGASUS Microcontroller PEGASUS_CB_05",
+            constants.TAG_REPORT_DATE: "18 septembre 2020",
+            constants.TAG_AUTHOR: "Guillaume POUPARD",
+        },
+    ),
+    (
+        # anssi-cc-2010_03-M02-fr: the signer's rank is not part of the name
+        _ANSSI_T3_AGENCY_HEADER + "Rapport de maintenance ANSSI-CC-2010/03-M02\nMicrocontrôleurs sécurisés ST23YR18A\n"
+        "Certificat de référence : ANSSI-CC-2010/03\nParis, le 29 aout 2012\n"
+        "Le directeur général adjoint de l’agence nationale de la\nsécurité des systèmes d’information\n"
+        "[ORIGINAL SIGNE]\nCapitaine de vaisseau Dominique RI B A N\n",
+        {
+            constants.TAG_CERT_ID: "ANSSI-CC-2010/03-M02",
+            constants.TAG_CERT_LAB: "ANSSI",
+            constants.TAG_CERT_ITEM: "Microcontrôleurs sécurisés ST23YR18A",
+            constants.TAG_REPORT_DATE: "29 aout 2012",
+            constants.TAG_AUTHOR: "Dominique RIBAN",
+        },
+    ),
+    (
+        # ANSSI-CC-2010-37-M01fr: an id broken over lines and a "Signé :" signer
+        _ANSSI_T3_AGENCY_HEADER
+        + "Rapport de maintenance ANSSI-CC-2010/37-\nM01\nCarte ID-One IAS-ECC v1.0.1 R1, version\n"
+        "compatible RGS : applet (version 1121) chargée\nsur Cosmo v7.0-a (composant Atmel) en\n"
+        "configuration Standard\nCertificat de référence : ANSSI-CC-2010/37\nParis, le 15 novembre 2010\n"
+        "Le directeur général de l’agence nationale\nde la sécurité des systèmes d’information\n"
+        "Signé : Patrick Pailloux, Directeur général de l’ANSSI\n",
+        {
+            constants.TAG_CERT_ID: "ANSSI-CC-2010/37-M01",
+            constants.TAG_CERT_LAB: "ANSSI",
+            constants.TAG_CERT_ITEM: (
+                "Carte ID-One IAS-ECC v1.0.1 R1, version compatible RGS : applet (version 1121) chargée sur "
+                "Cosmo v7.0-a (composant Atmel) en configuration Standard"
+            ),
+            constants.TAG_REPORT_DATE: "15 novembre 2010",
+            constants.TAG_AUTHOR: "Patrick Pailloux",
+        },
+    ),
+]
+
+
+@pytest.mark.parametrize(
+    ("page", "expected"), ANSSI_WIDE_PAGES, ids=["eucc-anssi", "v2-m01", "fait-le", "rank", "signe"]
+)
+@pytest.mark.parametrize("layout", ["lines", "blocks"])
+def test_anssi_wide_pages(anssi_parser: AnssiFrontpageParser, page: str, expected: dict[str, str], layout: str):
+    items = _parse_anssi_page(anssi_parser, page if layout == "lines" else page.splitlines())
+
+    assert items == expected
+
+
+def test_anssi_eucc_anssi_id_is_not_read_as_an_anssi_id(anssi_parser: AnssiFrontpageParser):
+    items = _parse_anssi_page(anssi_parser, ANSSI_WIDE_PAGES[0][0])
+
+    assert "ANSSI-2025-03" not in str(items).replace("EUCC-ANSSI-2025-03-01", "")
+
+
+@pytest.mark.parametrize("layout", ["lines", "blocks"])
+def test_anssi_wrapped_reissue_note(anssi_parser: AnssiFrontpageParser, layout: str):
+    page = (
+        "Rapport de certification\nANSSI-CC-2018/37v2\nAnnule et remplace le rapport de certification\n"
+        "ANSSI-CC-2018/37 du 12 juin 2019\neTravel 2.4\nParis, le 7 juin 2022\n"
+    )
+
+    items = _parse_anssi_page(anssi_parser, page if layout == "lines" else page.splitlines())
+
+    assert items[constants.TAG_CERT_ID] == "ANSSI-CC-2018/37v2"
+    assert items[constants.TAG_CERT_ITEM] == "eTravel 2.4"
+
+
+@pytest.mark.parametrize("layout", ["lines", "blocks"])
+def test_anssi_product_resembling_an_id_fragment_is_kept(anssi_parser: AnssiFrontpageParser, layout: str):
+    page = "Rapport de certification\nANSSI-CC-2016/20\nTPM 2.0 v1/12M10\nParis, le 3 mars 2016\n"
+
+    items = _parse_anssi_page(anssi_parser, page if layout == "lines" else page.splitlines())
+
+    assert items[constants.TAG_CERT_ID] == "ANSSI-CC-2016/20"
+    assert items[constants.TAG_CERT_ITEM] == "TPM 2.0 v1/12M10"
