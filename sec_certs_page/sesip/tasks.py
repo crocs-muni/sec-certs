@@ -1,12 +1,17 @@
-from datetime import datetime
+from datetime import datetime, timedelta
 
+from dramatiq import pipeline
 from flask import current_app
+from sec_certs.cert_rules import sesip_rules
 from sec_certs.dataset.sesip import SESIPDataset
 from tantivy import Document
 
-from .. import runtime_config
+from .. import mongo, runtime_config
 from ..common.tasks.index import Indexer, add_keyword_paths
+from ..common.tasks.utils import actor
 from .index import sesip_index
+
+SFR_GROUPS = {sfr: group for group, sfrs in sesip_rules["sesip_sfr"].items() for sfr in sfrs}
 
 
 class SESIPMixin:  # pragma: no cover
@@ -20,6 +25,15 @@ class SESIPMixin:  # pragma: no cover
         self.cert_schema = "sesip"
         # Mapping from page document directories to dataset
         self.dset_folders = {"cert": "cert", "target": "st"}
+
+
+def claimed_sfr_tree(claimed: list[str]) -> dict:
+    """Claimed SFRs shaped like the keyword tree."""
+    tree: dict = {}
+    for sfr in claimed:
+        if group := SFR_GROUPS.get(sfr):
+            tree.setdefault(group, {})[sfr] = {sfr: 1}
+    return {"sesip_sfr": tree} if tree else {}
 
 
 class SESIPIndexer(Indexer, SESIPMixin):  # pragma: no cover
@@ -39,6 +53,12 @@ class SESIPIndexer(Indexer, SESIPMixin):  # pragma: no cover
         doc.add_text("dgst", dgst)
         doc.add_text("level", index_data["assurance_level"] or "")
         doc.add_text("status", heuristics["status"] or "")
+        for scope, level in (heuristics.get("psa_profile_levels") or {}).items():
+            doc.add_text("psa", f"{scope}:{level}")
+        for profile in (heuristics.get("sesip_profiles") or {}).get("_value", []):
+            doc.add_text("profile", profile["family"])
+        doc.add_text("standard", frontpage.get("standard") or index_data["standard"] or "")
+        doc.add_text("scheme_version", frontpage.get("scheme_version") or "")
 
         issued = (index_data.get("issue_date") or {}).get("_value")
         if issued:
@@ -47,6 +67,8 @@ class SESIPIndexer(Indexer, SESIPMixin):  # pragma: no cover
             doc.add_date("expiry_date", datetime.strptime(frontpage["expiry_date"], "%Y-%m-%d"))
 
         add_keyword_paths(doc, "keywords_target", pdf_data.get("st_keywords"))
+        claimed = (pdf_data.get("st_claimed_sfrs") or {}).get("_value", [])
+        add_keyword_paths(doc, "sfr_claimed", claimed_sfr_tree(claimed))
 
         doc.add_text("name", index_data["product"] or "")
         doc.add_text("vendor", index_data["developer"] or "")
@@ -57,3 +79,20 @@ class SESIPIndexer(Indexer, SESIPMixin):  # pragma: no cover
         doc.add_text("body_target", content["target"])
 
         return doc
+
+
+@actor("sesip_reindex_collection", "sesip_reindex_collection", "updates", timedelta(hours=4))
+def reindex_collection(to_reindex):  # pragma: no cover
+    indexer = SESIPIndexer()
+    indexer.reindex(to_reindex)
+
+
+@actor("sesip_reindex_all", "sesip_reindex_all", "updates", timedelta(hours=1))
+def reindex_all():  # pragma: no cover
+    ids = [doc["_id"] for doc in mongo.db.sesip.find({}, {"_id": 1})]
+    to_reindex = list(ids)
+    tasks = []
+    for i in range(0, len(to_reindex), 1000):
+        j = i + 1000
+        tasks.append(reindex_collection.message_with_options(args=(to_reindex[i:j],), pipe_ignore=True))
+    pipeline(tasks).run()
