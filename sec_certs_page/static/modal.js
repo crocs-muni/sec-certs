@@ -282,6 +282,7 @@ async function streamReply(url, token, data, chat_history) {
 
         let botMd = null;  // created with the first piece of the reply, the loading turn is shown until then
         let raw = "";
+        let truncatedMessage = null;
         let renderScheduled = false;
         try {
             for await (let {event, data: payload} of readSSEFrames(response)) {
@@ -292,6 +293,7 @@ async function streamReply(url, token, data, chat_history) {
                 }
                 if (event === "done") break;
                 if (event === "thinking") showThinking();
+                if (event === "truncated") truncatedMessage = payload.message;
                 if (payload.delta) {
                     botMd ??= appendAssistantTurn();
                     raw += payload.delta;
@@ -319,6 +321,10 @@ async function streamReply(url, token, data, chat_history) {
             chat_history.push({role: "assistant", content: raw});
         } else {
             $("#chat-messages .chat-loading").remove();
+        }
+        if (truncatedMessage) {
+            appendErrorTurn(truncatedMessage);
+            return;
         }
         $("#chat-error").hide();
         reenableSend();
