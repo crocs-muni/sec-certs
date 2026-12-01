@@ -1,4 +1,5 @@
 import json as jsonlib
+import time
 from functools import wraps
 
 import requests
@@ -31,6 +32,7 @@ def sse(event=None, **payload):
 
 
 def stream_completion(result):
+    last_sent = float("-inf")
     try:
         for line in result.iter_lines(decode_unicode=True):
             if not line or not line.startswith("data:"):
@@ -47,9 +49,20 @@ def stream_completion(result):
                 message = error.get("message") if isinstance(error, dict) else str(error)
                 yield sse("error", message=message or "Chat request failed.")
                 return
-            delta = (chunk.get("choices") or [{}])[0].get("delta", {}).get("content")
+            choice = (chunk.get("choices") or [{}])[0]
+            delta = choice.get("delta", {}).get("content")
             if delta:
                 yield sse(delta=delta)
+                last_sent = time.monotonic()
+            elif time.monotonic() - last_sent >= 10:
+                yield sse("thinking")
+                last_sent = time.monotonic()
+            if choice.get("finish_reason") == "length":
+                yield sse(
+                    "truncated",
+                    message="The response was cut off because it reached the model's token limit. "
+                    "Start a new chat, select fewer documents or use another model.",
+                )
     except requests.RequestException as e:
         yield sse("error", message=str(e))
         return
@@ -97,8 +110,14 @@ def query_full():
     metrics.count("ai.query", 1, attributes={"model": model, "type": "full", "collection": collection})
 
     if result.status_code != 200:
+        message = "Chat request failed."
+        if result.status_code == 400 and "context length" in result.text:
+            message = (
+                "The documents and chat are too long for the selected model. "
+                "Start a new chat, select fewer documents or use another model."
+            )
         result.close()
-        return {"status": "error", "message": "Chat request failed."}, result.status_code
+        return {"status": "error", "message": message}, result.status_code
 
     return Response(
         stream_with_context(stream_completion(result)),

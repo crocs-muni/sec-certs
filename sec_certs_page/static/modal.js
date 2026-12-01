@@ -177,6 +177,10 @@ function appendLoadingTurn() {
     $("#chat-messages").append(assistantTurn("fa-wand-magic-sparkles", '<span class="chat-dots"><i></i><i></i><i></i></span>', "chat-loading"));
 }
 
+function showThinking() {
+    $("#chat-messages .chat-loading .chat-dots").replaceWith('<span class="chat-thinking">Thinking…</span>');
+}
+
 function appendAssistantTurn() {
     $("#chat-messages .chat-loading").remove();
     let turn = assistantTurn("fa-wand-magic-sparkles", '<div class="chat-md"></div>');
@@ -276,18 +280,22 @@ async function streamReply(url, token, data, chat_history) {
             return;
         }
 
-        let botMd = appendAssistantTurn();
+        let botMd = null;  // created with the first piece of the reply, the loading turn is shown until then
         let raw = "";
+        let truncatedMessage = null;
         let renderScheduled = false;
         try {
             for await (let {event, data: payload} of readSSEFrames(response)) {
                 if (event === "error") {
-                    botMd.closest(".chat-turn").remove();
+                    botMd?.closest(".chat-turn").remove();
                     appendErrorTurn(payload.message);
                     return;
                 }
                 if (event === "done") break;
+                if (event === "thinking") showThinking();
+                if (event === "truncated") truncatedMessage = payload.message;
                 if (payload.delta) {
+                    botMd ??= appendAssistantTurn();
                     raw += payload.delta;
                     if (!renderScheduled) {
                         renderScheduled = true;
@@ -301,7 +309,7 @@ async function streamReply(url, token, data, chat_history) {
             }
         } catch (e) {
             if (!signal.aborted) {
-                botMd.closest(".chat-turn").remove();
+                botMd?.closest(".chat-turn").remove();
                 appendErrorTurn();
                 return;
             }
@@ -312,7 +320,11 @@ async function streamReply(url, token, data, chat_history) {
             renderMarkdown(botMd, raw);
             chat_history.push({role: "assistant", content: raw});
         } else {
-            botMd.closest(".chat-turn").remove();
+            $("#chat-messages .chat-loading").remove();
+        }
+        if (truncatedMessage) {
+            appendErrorTurn(truncatedMessage);
+            return;
         }
         $("#chat-error").hide();
         reenableSend();

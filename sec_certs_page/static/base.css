@@ -257,6 +257,20 @@
     }
 }
 
+.chat-thinking {
+    color: var(--bs-secondary-color);
+    animation: chat-pulse 2s infinite ease-in-out;
+}
+
+@keyframes chat-pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
 /* ===== Chat: composer ===== */
 .chat-composer {
     display: flex;
@@ -355,6 +369,7 @@
 
 @media (prefers-reduced-motion: reduce) {
     .chat-dots i,
+    .chat-thinking,
     .chat-sug {
         animation: none;
         transition: none;
