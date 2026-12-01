@@ -1,4 +1,5 @@
 import json as jsonlib
+import time
 from functools import wraps
 
 import requests
@@ -31,6 +32,7 @@ def sse(event=None, **payload):
 
 
 def stream_completion(result):
+    last_sent = float("-inf")
     try:
         for line in result.iter_lines(decode_unicode=True):
             if not line or not line.startswith("data:"):
@@ -50,6 +52,10 @@ def stream_completion(result):
             delta = (chunk.get("choices") or [{}])[0].get("delta", {}).get("content")
             if delta:
                 yield sse(delta=delta)
+                last_sent = time.monotonic()
+            elif time.monotonic() - last_sent >= 10:
+                yield sse("thinking")
+                last_sent = time.monotonic()
     except requests.RequestException as e:
         yield sse("error", message=str(e))
         return
