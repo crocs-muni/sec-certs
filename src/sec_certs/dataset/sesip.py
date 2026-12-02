@@ -110,6 +110,36 @@ class SESIPDataset(Dataset[SESIPCertificate], ComplexSerializableType):
 
     @property
     @only_backed(throw=False)
+    def cert_pdf_dir(self) -> Path:
+        return self.cert_dir / "pdf"
+
+    @property
+    @only_backed(throw=False)
+    def cert_txt_dir(self) -> Path:
+        return self.cert_dir / "txt"
+
+    @property
+    @only_backed(throw=False)
+    def cert_json_dir(self) -> Path:
+        return self.cert_dir / "json"
+
+    @property
+    @only_backed(throw=False)
+    def st_pdf_dir(self) -> Path:
+        return self.st_dir / "pdf"
+
+    @property
+    @only_backed(throw=False)
+    def st_txt_dir(self) -> Path:
+        return self.st_dir / "txt"
+
+    @property
+    @only_backed(throw=False)
+    def st_json_dir(self) -> Path:
+        return self.st_dir / "json"
+
+    @property
+    @only_backed(throw=False)
     def index_path(self) -> Path:
         return self.web_dir / self.INDEX_HTML
 
