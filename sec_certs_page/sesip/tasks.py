@@ -7,7 +7,9 @@ from sec_certs.dataset.sesip import SESIPDataset
 from tantivy import Document
 
 from .. import mongo, runtime_config
+from ..common.diffs import DiffRenderer
 from ..common.tasks.index import Indexer, add_keyword_paths
+from ..common.tasks.notify import Notifier
 from ..common.tasks.utils import actor
 from .index import sesip_index
 
@@ -25,6 +27,33 @@ class SESIPMixin:  # pragma: no cover
         self.cert_schema = "sesip"
         # Mapping from page document directories to dataset
         self.dset_folders = {"cert": "cert", "target": "st"}
+
+
+class SESIPRenderer(DiffRenderer, SESIPMixin):  # pragma: no cover
+    def __init__(self):
+        super().__init__()
+        self.templates = {
+            "new": "sesip/notifications/diff_new.html.jinja2",
+            "change": "sesip/notifications/diff_change.html.jinja2",
+            "remove": "sesip/notifications/diff_remove.html.jinja2",
+            "back": "sesip/notifications/diff_back.html.jinja2",
+        }
+        self.k2map = {
+            "index_data": ("TrustCB listing data", False),
+            "pdf_data": ("PDF extraction data", False),
+            "state": ("state of the certificate object", False),
+            "heuristics": ("computed heuristics", True),
+        }
+
+
+class SESIPNotifier(Notifier, SESIPRenderer):
+    pass
+
+
+@actor("sesip_notify", "sesip_notify", "updates", timedelta(hours=1))
+def notify(run_id):  # pragma: no cover
+    notifier = SESIPNotifier()
+    notifier.notify(run_id)
 
 
 def claimed_sfr_tree(claimed: list[str]) -> dict:
