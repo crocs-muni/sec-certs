@@ -1,4 +1,8 @@
+import logging
+import subprocess
 from datetime import datetime, timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from dramatiq import pipeline
 from flask import current_app
@@ -8,10 +12,13 @@ from tantivy import Document
 
 from .. import mongo, runtime_config
 from ..common.diffs import DiffRenderer
+from ..common.tasks.archive import Archiver
 from ..common.tasks.index import Indexer, add_keyword_paths
 from ..common.tasks.notify import Notifier
 from ..common.tasks.utils import actor
 from .index import sesip_index
+
+logger = logging.getLogger(__name__)
 
 SFR_GROUPS = {sfr: group for group, sfrs in sesip_rules["sesip_sfr"].items() for sfr in sfrs}
 
@@ -125,3 +132,51 @@ def reindex_all():  # pragma: no cover
         j = i + 1000
         tasks.append(reindex_collection.message_with_options(args=(to_reindex[i:j],), pipe_ignore=True))
     pipeline(tasks).run()
+
+
+class SESIPArchiver(Archiver, SESIPMixin):  # pragma: no cover
+    """
+    SESIP Dataset
+    =============
+
+    ├── auxiliary_datasets
+    │   └── sesip_profiles.json
+    ├── certs
+    │   ├── cert
+    │   │   ├── pdf
+    │   │   ├── txt
+    │   │   └── json
+    │   └── st
+    │       ├── pdf
+    │       ├── txt
+    │       └── json
+    └── dataset.json
+    """
+
+    def archive(self, ids, path, paths):
+        with TemporaryDirectory() as tmpdir:
+            logger.info(f"Archiving {path}")
+            tmpdir = Path(tmpdir)
+
+            profiles = Path(paths["dset_path"]) / "auxiliary_datasets" / "sesip_profiles.json"
+            if profiles.exists():
+                auxdir = tmpdir / "auxiliary_datasets"
+                auxdir.mkdir()
+                (auxdir / "sesip_profiles.json").symlink_to(profiles)
+
+            (tmpdir / "dataset.json").symlink_to(paths["output_path"])
+
+            certs = tmpdir / "certs"
+            certs.mkdir()
+            self.map_artifact_dir(ids, paths["cert"], certs / "cert")
+            self.map_artifact_dir(ids, paths["target"], certs / "st")
+
+            logger.info("Running tar...")
+            subprocess.run(["tar", "-hczvf", path, "."], cwd=tmpdir)
+            logger.info(f"Finished archiving {path}")
+
+
+@actor("sesip_archive", "sesip_archive", "archive", timedelta(hours=4))
+def archive(ids, paths):  # pragma: no cover
+    archiver = SESIPArchiver()
+    archiver.archive(ids, Path(current_app.instance_path) / current_app.config["DATASET_PATH_SESIP_ARCHIVE"], paths)
