@@ -15,6 +15,7 @@ from ..common.diffs import DiffRenderer
 from ..common.tasks.archive import Archiver
 from ..common.tasks.index import Indexer, add_keyword_paths
 from ..common.tasks.notify import Notifier
+from ..common.tasks.update import Updater
 from ..common.tasks.utils import actor
 from .index import sesip_index
 
@@ -180,3 +181,31 @@ class SESIPArchiver(Archiver, SESIPMixin):  # pragma: no cover
 def archive(ids, paths):  # pragma: no cover
     archiver = SESIPArchiver()
     archiver.archive(ids, Path(current_app.instance_path) / current_app.config["DATASET_PATH_SESIP_ARCHIVE"], paths)
+
+
+@actor("sesip_archive_all", "sesip_archive_all", "archive", timedelta(hours=1))
+def archive_all():  # pragma: no cover
+    ids = [doc["_id"] for doc in mongo.db.sesip.find({}, {"_id": 1})]
+    updater = SESIPUpdater()
+    paths = updater.make_dataset_paths()
+    archive.send(ids, {name: str(path) for name, path in paths.items()})
+
+
+class SESIPUpdater(Updater, SESIPMixin):  # pragma: no cover
+    def dataset_state(self, dset):
+        return dset.state.to_dict()
+
+    def notify(self, run_id):
+        notify.send(str(run_id))
+
+    def reindex(self, to_reindex):
+        reindex_collection.send(list(to_reindex))
+
+    def archive(self, ids, paths):
+        archive.send(ids, paths)
+
+
+@actor("sesip_update", "sesip_update", "updates", timedelta(hours=16))
+def update_data():  # pragma: no cover
+    updater = SESIPUpdater()
+    updater.update()
