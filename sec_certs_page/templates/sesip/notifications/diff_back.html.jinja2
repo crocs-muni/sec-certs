@@ -1,0 +1,10 @@
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">Certificate reappeared</h5>
+        <p class="card-text">A SESIP certificate {{ cert["index_data"]["cert_id"] }} for a product named
+            <b>{{ cert["index_data"]["product"] }}</b> is available again.</p>
+        {% if linkback %}
+            <a href="{{ url_for("sesip.entry", hashid=hashid) }}" class="card-link">Certificate page</a>
+        {% endif %}
+    </div>
+</div>

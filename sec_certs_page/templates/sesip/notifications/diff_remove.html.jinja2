@@ -1,0 +1,11 @@
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">Certificate removed</h5>
+        <p class="card-text">A SESIP certificate {{ cert["index_data"]["cert_id"] }} for a product named
+            <b>{{ cert["index_data"]["product"] }}</b> is not available. This means that its entry was removed
+            from the TrustCB certificate list (or that it was replaced by a new entry).</p>
+        {% if linkback %}
+            <a href="{{ url_for("sesip.entry", hashid=hashid) }}" class="card-link">Certificate page</a>
+        {% endif %}
+    </div>
+</div>
