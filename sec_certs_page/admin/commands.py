@@ -9,6 +9,7 @@ from ..common.mongo import init_collections as init_collections_func
 from ..eucc.tasks import reindex_collection as reindex_eucc
 from ..fips.tasks import reindex_collection as reindex_fips
 from ..pp.tasks import reindex_collection as reindex_pp
+from ..sesip.tasks import reindex_collection as reindex_sesip
 from ..user.models import User, hash_password
 from ..vuln.tasks import cpe_reindex_collection, cve_reindex_collection
 
@@ -59,13 +60,14 @@ def init_collections():  # pragma: no cover
         click.echo(f"Collections already present: {', '.join(existed)}")
 
 
-@app.cli.command("index-collections", help="Index the CC, FIPS, EUCC, PP, CVE and CPE collections into Tantivy.")
+@app.cli.command("index-collections", help="Index the CC, FIPS, EUCC, PP, SESIP, CVE and CPE collections into Tantivy.")
 def index_collections():  # pragma: no cover
     for name, collection, reindex in (
         ("CC", mongo.db.cc, reindex_cc),
         ("FIPS", mongo.db.fips, reindex_fips),
         ("EUCC", mongo.db.eucc, reindex_eucc),
         ("PP", mongo.db.pp, reindex_pp),
+        ("SESIP", mongo.db.sesip, reindex_sesip),
         ("CVE", mongo.db.cve, cve_reindex_collection),
         ("CPE", mongo.db.cpe, cpe_reindex_collection),
     ):
@@ -88,12 +90,12 @@ DIFF_TYPE_STATS = {
     "--scheme",
     "schemes",
     multiple=True,
-    type=click.Choice(("cc", "fips", "pp", "eucc")),
+    type=click.Choice(("cc", "fips", "pp", "eucc", "sesip")),
     help="Scheme to process, repeatable. Defaults to all of them.",
 )
 @click.option("--dry-run", is_flag=True, help="Report what would change without writing.")
 def backfill_update_stats(schemes, dry_run):  # pragma: no cover
-    for scheme in schemes or ("cc", "fips", "pp", "eucc"):
+    for scheme in schemes or ("cc", "fips", "pp", "eucc", "sesip"):
         diffs = mongo.db[f"{scheme}_diff"]
         logs = mongo.db[f"{scheme}_log"]
         counted: dict = {}
