@@ -1,0 +1,14 @@
+{% extends "common/base.html.jinja2" %}
+{% set canonical = True %}
+
+{% block content %}
+    <main>
+        <div class="home-container px-3 px-md-4 pt-4">
+            <div class="d-flex align-items-baseline gap-2 mb-3">
+                <h1 class="h2">SESIP</h1>
+                <span class="text-secondary fs-4">Search</span>
+            </div>
+        </div>
+        {% include "sesip/search/_search_table.html.jinja2" %}
+    </main>
+{% endblock %}

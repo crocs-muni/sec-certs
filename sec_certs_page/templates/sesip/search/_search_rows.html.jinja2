@@ -1,0 +1,40 @@
+{% from "cc/include.html.jinja2" import render_status %}
+{% if result %}
+    {% for cert in result %}
+        {% set idd = cert["cert_id"]|default("", true) %}
+        {% set name = cert["name"] %}
+        {% set status = cert["status"] %}
+        {% set issue_date = cert["issue_date"] %}
+        {% set expiry_date = cert["expiry_date"] %}
+        <tr class="search-result{% if cert.get('snippets') %} has-snippets{% endif %}">
+            <td data-col="cert_id" class="text-nowrap">
+                <span class="result-id">{{ idd }}</span>
+            </td>
+            <td data-col="name">
+                <span class="result-clamp fw-medium">{{ name }}</span>
+                {% if cert.get("snippets") %}
+                {% set doc_type_labels = {"cert": "Certificate", "target": "Security Target"} %}
+                <div class="d-flex flex-column gap-1">
+                    {% for doc_type, snippet_html in cert["snippets"].items() %}
+                    <div>
+                        <div class="snippet-label">[{{ doc_type_labels.get(doc_type, doc_type) }}]</div>
+                        <div class="snippet-text">{{ snippet_html|safe }}</div>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% endif %}
+            </td>
+            <td data-col="level" class="text-nowrap">{{ cert.get("level") or "" }}</td>
+            <td data-col="status">{{ render_status(status) }}</td>
+            <td data-col="issue_date" class="text-nowrap">{{ issue_date|strftime("%d.%m.%Y") if issue_date else "" }}</td>
+            <td data-col="expiry_date" class="text-nowrap">{{ expiry_date|strftime("%d.%m.%Y") if expiry_date else "" }}</td>
+        </tr>
+    {% endfor %}
+{% else %}
+    <tr>
+        <td colspan="6" class="text-center text-muted py-5">
+            <i class="fas fa-search fa-2x mb-2 d-block opacity-25"></i>
+            No results found.
+        </td>
+    </tr>
+{% endif %}
