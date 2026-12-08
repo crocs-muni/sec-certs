@@ -1,12 +1,13 @@
 from __future__ import annotations
 
-import random
+import re
 import time
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import unquote_plus, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from tqdm import tqdm
 
 from sec_certs import constants
 from sec_certs.converter import PDFConverter
@@ -22,20 +23,31 @@ from sec_certs.dataset.auxiliary_dataset_handling import (
 from sec_certs.dataset.cc_eucc_common import (
     compute_heuristics_body,
     convert_all_pdfs_body,
-    download_all_artifacts_body,
     extract_all_data,
 )
 from sec_certs.dataset.dataset import Dataset, logger
 from sec_certs.sample.eucc import EUCCCertificate
 from sec_certs.serialization.json import ComplexSerializableType, only_backed, serialize
+from sec_certs.utils import helpers
 from sec_certs.utils.profiling import staged
 
-FETCH_DELAY_RANGE = (2, 5)
+# NOTE(jakub): ENISA starts answering 429 at around 8 requests a minute, and the Retry-After
+# it sends is always 0.0, so we can't rely on it. We retry with our own waits, and on top of
+# that every ENISA request goes through here and waits until 7 s have passed since the last one.
+# The global variable is a little ugly, but the alternatives seemed uglier.
+_last_enisa_request = 0.0
 
-BASE_HEADERS = {"User-Agent": "sec-certs.org"}
 
-SESSION = requests.Session()
-SESSION.headers.update(BASE_HEADERS)
+def _get_from_enisa(url: str) -> requests.Response:
+    global _last_enisa_request
+    min_interval = 7
+    wait = _last_enisa_request + min_interval - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
+    try:
+        return helpers.get_with_retries(url)
+    finally:
+        _last_enisa_request = time.monotonic()
 
 
 class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
@@ -227,61 +239,41 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
         """
         return self.certificates_dir / "json"
 
-    def _fetch_delay(self) -> None:
-        """
-        Random delay to avoid overloading the server.
-        """
-        time.sleep(random.uniform(*FETCH_DELAY_RANGE))
-
     def _get_soup(self, url: str) -> BeautifulSoup:
         """
         Fetch a URL and return a BeautifulSoup object.
         """
-        resp = SESSION.get(url)
-        resp.raise_for_status()
-        return BeautifulSoup(resp.content, "html.parser")
-
-    def _parse_certificate_links(self, soup: BeautifulSoup, page_url: str) -> set[str]:
-        """
-        Extracts URLs pointing to individual certificate detail pages from a single EUCC listing page.
-        """
-        links: set[str] = set()
-
-        for anchor in soup.select("main a"):
-            href = anchor.get("href")
-            if not href:
-                continue
-
-            text = anchor.get_text(strip=True)
-
-            is_certificate_link = "certificate" in href.lower()
-            is_eucc_id_link = text.startswith("EUCC-")
-
-            if not (is_certificate_link or is_eucc_id_link):
-                continue
-
-            full_url = urljoin(page_url, href)
-            links.add(full_url)
-
-        return links
+        return BeautifulSoup(_get_from_enisa(url).content, "html.parser")
 
     def _download_certificates_links(self) -> list[str]:
         """
-        Walks all pages of the EUCC listing by following the pager's "Next" link and extracts URLs
-        pointing to individual certificate detail pages.
+        Walks all pages of the EUCC listing and returns the URLs of the certificate pages.
+        Fails if a page can't be fetched, or if the number of links differs from the count the listing shows.
         """
-        links: set[str] = set()
-        page_url: str | None = constants.EUCC_BASE_URL
+        current_page = constants.EUCC_BASE_URL
+        soup = self._get_soup(current_page)
 
-        while page_url:
-            soup = self._get_soup(page_url)
-            links |= self._parse_certificate_links(soup, page_url)
+        match = re.search(r"EU Cybersecurity Certificates\s*\((\d+)\)", soup.get_text(" "))
+        if not match:
+            raise RuntimeError(f"No certificate count found on {current_page}")
+        total = int(match.group(1))
 
-            next_anchor = soup.select_one("nav.ecl-pagination li.ecl-pagination__item--next a[href]")
-            page_url = urljoin(page_url, next_anchor["href"]) if next_anchor else None
-            self._fetch_delay()
+        links: list[str] = []
+        while True:
+            for anchor in soup.select("article.ecl-card .ecl-content-block__title a[href]"):
+                links.append(urljoin(current_page, str(anchor["href"])))
 
-        return sorted(links)
+            next_page = soup.select_one("nav.ecl-pagination li.ecl-pagination__item--next a[href]")
+            if not next_page:
+                break
+
+            current_page = urljoin(current_page, str(next_page["href"]))
+            soup = self._get_soup(current_page)
+
+        if len(links) != total:
+            raise RuntimeError(f"The EUCC listing shows {total} certificates, but {len(links)} links were found.")
+
+        return links
 
     def _extract_product_description(self, cert_soup: BeautifulSoup) -> str:
         """
@@ -325,11 +317,13 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
 
         return metadata
 
-    def _parse_certificate_document_urls(self, cert_soup: BeautifulSoup) -> dict[str, str]:
+    def _parse_certificate_document_urls(self, cert_soup: BeautifulSoup, page_url: str) -> dict[str, str]:
         """
         Extract URLs of certificate-related documents from a certificate detail page.
 
         Supported documents include the certificate, security target, and certification report.
+        Files in other sections, and every file after the first in a section, are logged as not recognized.
+        Supported documents that the page doesn't have are logged as missing.
         """
         document_urls: dict[str, str] = {}
         document_type_map = {
@@ -337,24 +331,33 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             "Security Target": "security_target",
             "Certification Report": "certificate_report",
         }
+        not_recognized: list[str] = []
 
-        for label, key in document_type_map.items():
-            label_div = cert_soup.find("div", string=lambda t: t and label in t)
-            if not label_div:
-                continue
+        documents_heading = cert_soup.select_one('h2:-soup-contains("Certification Documents")')
+        if not documents_heading:
+            logger.error(f"{page_url}: no Certification Documents section")
+            return {}
 
-            file_container = label_div.find_next("div", class_="ecl-file")
-            if not file_container:
-                continue
+        for section in documents_heading.find_next_siblings("div"):
+            section_heading = section.select_one(":scope > div > div")
+            label = section_heading.get_text(strip=True) if section_heading else "?"
+            key = document_type_map.get(label)
 
-            download_link = file_container.select_one("a.ecl-file__download")
-            if not download_link or not download_link.get("href"):
-                continue
+            for i, file in enumerate(section.select("div.ecl-file")):
+                download = file.select_one("a.ecl-file__download[href]")
+                if key and i == 0 and download:
+                    document_urls[key] = urljoin(page_url, str(download["href"]))
+                    continue
 
-            document_urls[key] = urljoin(
-                constants.EUCC_BASE_URL,
-                download_link["href"],
-            )
+                title = file.select_one(".ecl-file__title")
+                not_recognized.append(f"{label}: {title.get_text(strip=True) if title else '?'}")
+
+        if not_recognized:
+            logger.warning(f"{page_url}: documents not recognized:\n  " + "\n  ".join(not_recognized))
+
+        missing = [label for label, key in document_type_map.items() if key not in document_urls]
+        if missing:
+            logger.warning(f"{page_url}: documents missing: {', '.join(missing)}")
 
         return document_urls
 
@@ -367,20 +370,16 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
         certificates: dict[str, EUCCCertificate] = {}
 
         for link in links:
-            try:
-                soup = self._get_soup(link)
+            soup = self._get_soup(link)
 
-                metadata = self._parse_page_metadata(soup)
-                document_urls = self._parse_certificate_document_urls(soup)
-                certificate_id = metadata.get("certificate_id")
-                if not certificate_id:
-                    return {}
+            metadata = self._parse_page_metadata(soup)
+            document_urls = self._parse_certificate_document_urls(soup, link)
+            certificate_id = metadata.get("certificate_id")
+            if not certificate_id:
+                raise RuntimeError(f"No certificate ID found on {link}")
 
-                cert = EUCCCertificate._from_metadata_dict(certificate_id, metadata, document_urls)
-                certificates[cert.dgst] = cert
-
-            finally:
-                self._fetch_delay()
+            cert = EUCCCertificate._from_metadata_dict(certificate_id, metadata, document_urls)
+            certificates[cert.dgst] = cert
 
         return certificates
 
@@ -452,7 +451,36 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             )
 
     def _download_all_artifacts_body(self, fresh: bool = True) -> None:
-        download_all_artifacts_body(self, fresh)
+        """
+        Downloads the reports, security targets and certificates one at a time, pausing between requests
+        to stay under ENISA's rate limit. Documents without a link are skipped.
+        """
+        for cert in tqdm(self, desc="Downloading EUCC PDFs"):
+            for doc in ("report", "st", "cert"):
+                link = getattr(cert, f"{doc}_link")
+                doc_state = getattr(cert.state, doc)
+                if not link or not doc_state.is_ok_to_download(fresh):
+                    continue
+
+                try:
+                    resp = _get_from_enisa(link)
+                except requests.RequestException as e:
+                    logger.error(f"Cert dgst: {cert.dgst} failed to download {doc} from {link}: {e}")
+                    doc_state.download_ok = False
+                else:
+                    doc_state.source_path.parent.mkdir(parents=True, exist_ok=True)
+
+                    tmp = doc_state.source_path.with_name(f"{doc_state.source_path.name}.tmp")
+                    tmp.write_bytes(resp.content)
+                    tmp.replace(doc_state.source_path)
+                    doc_state.download_ok = True
+
+                    source_hash = helpers.get_sha256_filepath(doc_state.source_path)
+                    if source_hash != doc_state.source_hash:
+                        doc_state.reset_conversion()
+                    doc_state.source_hash = source_hash
+
+                    setattr(cert.pdf_data, f"{doc}_filename", unquote_plus(urlparse(link).path.split("/")[-1]))
 
     def _convert_all_pdfs_body(self, converter_cls: type[PDFConverter], fresh: bool = True) -> None:
         convert_all_pdfs_body(self, converter_cls, fresh)
