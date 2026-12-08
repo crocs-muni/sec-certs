@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-import random
+import re
 import time
 from pathlib import Path
 from urllib.parse import urljoin
@@ -30,12 +30,29 @@ from sec_certs.sample.eucc import EUCCCertificate
 from sec_certs.serialization.json import ComplexSerializableType, only_backed, serialize
 from sec_certs.utils.profiling import staged
 
-FETCH_DELAY_RANGE = (2, 5)
-
 BASE_HEADERS = {"User-Agent": "sec-certs.org"}
 
 SESSION = requests.Session()
 SESSION.headers.update(BASE_HEADERS)
+
+
+def _get(url: str) -> requests.Response:
+    """
+    GET with 3 retries on 429, 5xx and network errors, waiting 2, 4 and 8 s.
+    """
+    attempt = 1
+    while True:
+        try:
+            resp = SESSION.get(url, timeout=60)
+            resp.raise_for_status()
+            return resp
+        except requests.RequestException as e:
+            logger.warning(f"Attempt {attempt} of 3 for {url} failed: {e}")
+            retryable = e.response is None or e.response.status_code in (429, 500, 502, 503, 504)
+            if not retryable or attempt == 3:
+                raise
+            time.sleep(2**attempt)
+            attempt += 1
 
 
 class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
@@ -227,61 +244,42 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
         """
         return self.certificates_dir / "json"
 
-    def _fetch_delay(self) -> None:
-        """
-        Random delay to avoid overloading the server.
-        """
-        time.sleep(random.uniform(*FETCH_DELAY_RANGE))
-
     def _get_soup(self, url: str) -> BeautifulSoup:
         """
         Fetch a URL and return a BeautifulSoup object.
         """
-        resp = SESSION.get(url)
-        resp.raise_for_status()
-        return BeautifulSoup(resp.content, "html.parser")
-
-    def _parse_certificate_links(self, soup: BeautifulSoup, page_url: str) -> set[str]:
-        """
-        Extracts URLs pointing to individual certificate detail pages from a single EUCC listing page.
-        """
-        links: set[str] = set()
-
-        for anchor in soup.select("main a"):
-            href = anchor.get("href")
-            if not href:
-                continue
-
-            text = anchor.get_text(strip=True)
-
-            is_certificate_link = "certificate" in href.lower()
-            is_eucc_id_link = text.startswith("EUCC-")
-
-            if not (is_certificate_link or is_eucc_id_link):
-                continue
-
-            full_url = urljoin(page_url, href)
-            links.add(full_url)
-
-        return links
+        return BeautifulSoup(_get(url).content, "html.parser")
 
     def _download_certificates_links(self) -> list[str]:
         """
-        Walks all pages of the EUCC listing by following the pager's "Next" link and extracts URLs
-        pointing to individual certificate detail pages.
+        Walks all pages of the EUCC listing and returns the URLs of the certificate pages.
+        Fails if a page can't be fetched, or if the number of links differs from the count the listing shows.
         """
-        links: set[str] = set()
-        page_url: str | None = constants.EUCC_BASE_URL
+        current_page = constants.EUCC_BASE_URL
+        soup = self._get_soup(current_page)
 
-        while page_url:
-            soup = self._get_soup(page_url)
-            links |= self._parse_certificate_links(soup, page_url)
+        match = re.search(r"EU Cybersecurity Certificates\s*\((\d+)\)", soup.get_text(" "))
+        if not match:
+            raise ValueError(f"No certificate count found on {current_page}")
+        total = int(match.group(1))
 
-            next_anchor = soup.select_one("nav.ecl-pagination li.ecl-pagination__item--next a[href]")
-            page_url = urljoin(page_url, next_anchor["href"]) if next_anchor else None
-            self._fetch_delay()
+        links: list[str] = []
+        while True:
+            for anchor in soup.select("article.ecl-card .ecl-content-block__title a[href]"):
+                links.append(urljoin(current_page, str(anchor["href"])))
 
-        return sorted(links)
+            next_page = soup.select_one("nav.ecl-pagination li.ecl-pagination__item--next a[href]")
+            if not next_page:
+                break
+            time.sleep(3)
+
+            current_page = urljoin(current_page, str(next_page["href"]))
+            soup = self._get_soup(current_page)
+
+        if len(links) != total:
+            raise ValueError(f"The EUCC listing shows {total} certificates, but {len(links)} links were found.")
+
+        return links
 
     def _extract_product_description(self, cert_soup: BeautifulSoup) -> str:
         """
@@ -367,20 +365,18 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
         certificates: dict[str, EUCCCertificate] = {}
 
         for link in links:
-            try:
-                soup = self._get_soup(link)
+            soup = self._get_soup(link)
 
-                metadata = self._parse_page_metadata(soup)
-                document_urls = self._parse_certificate_document_urls(soup)
-                certificate_id = metadata.get("certificate_id")
-                if not certificate_id:
-                    return {}
+            metadata = self._parse_page_metadata(soup)
+            document_urls = self._parse_certificate_document_urls(soup)
+            certificate_id = metadata.get("certificate_id")
+            if not certificate_id:
+                raise ValueError(f"No certificate ID found on {link}")
 
-                cert = EUCCCertificate._from_metadata_dict(certificate_id, metadata, document_urls)
-                certificates[cert.dgst] = cert
+            cert = EUCCCertificate._from_metadata_dict(certificate_id, metadata, document_urls)
+            certificates[cert.dgst] = cert
 
-            finally:
-                self._fetch_delay()
+            time.sleep(3)
 
         return certificates
 
