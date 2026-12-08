@@ -31,30 +31,23 @@ from sec_certs.serialization.json import ComplexSerializableType, only_backed, s
 from sec_certs.utils import helpers
 from sec_certs.utils.profiling import staged
 
-BASE_HEADERS = {"User-Agent": "sec-certs.org"}
+# NOTE(jakub): ENISA starts answering 429 at around 8 requests a minute, and the Retry-After
+# it sends is always 0.0, so we can't rely on it. We retry with our own waits, and on top of
+# that every ENISA request goes through here and waits until 7 s have passed since the last one.
+# The global variable is a little ugly, but the alternatives seemed uglier.
+_last_enisa_request = 0.0
 
-SESSION = requests.Session()
-SESSION.headers.update(BASE_HEADERS)
 
-
-def _get(url: str) -> requests.Response:
-    """
-    GET with 3 retries on 429, 5xx and network errors, waiting 10, 30 and 60 s.
-    """
-    waits = (5, 15, 30)
-    attempt = 0
-    while True:
-        try:
-            resp = SESSION.get(url, timeout=60)
-            resp.raise_for_status()
-            return resp
-        except requests.RequestException as e:
-            logger.warning(f"Attempt {attempt + 1} of {len(waits) + 1} for {url} failed: {e}")
-            retryable = e.response is None or e.response.status_code in (429, 500, 502, 503, 504)
-            if not retryable or attempt > len(waits):
-                raise
-            time.sleep(waits[attempt])
-            attempt += 1
+def _get_from_enisa(url: str) -> requests.Response:
+    global _last_enisa_request
+    min_interval = 7
+    wait = _last_enisa_request + min_interval - time.monotonic()
+    if wait > 0:
+        time.sleep(wait)
+    try:
+        return helpers.get_with_retries(url)
+    finally:
+        _last_enisa_request = time.monotonic()
 
 
 class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
@@ -250,7 +243,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
         """
         Fetch a URL and return a BeautifulSoup object.
         """
-        return BeautifulSoup(_get(url).content, "html.parser")
+        return BeautifulSoup(_get_from_enisa(url).content, "html.parser")
 
     def _download_certificates_links(self) -> list[str]:
         """
@@ -273,7 +266,6 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             next_page = soup.select_one("nav.ecl-pagination li.ecl-pagination__item--next a[href]")
             if not next_page:
                 break
-            time.sleep(7)
 
             current_page = urljoin(current_page, str(next_page["href"]))
             soup = self._get_soup(current_page)
@@ -389,8 +381,6 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             cert = EUCCCertificate._from_metadata_dict(certificate_id, metadata, document_urls)
             certificates[cert.dgst] = cert
 
-            time.sleep(7)
-
         return certificates
 
     def _download_metadata(self) -> None:
@@ -473,7 +463,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
                     continue
 
                 try:
-                    resp = _get(link)
+                    resp = _get_from_enisa(link)
                 except requests.RequestException as e:
                     logger.error(f"Cert dgst: {cert.dgst} failed to download {doc} from {link}: {e}")
                     doc_state.download_ok = False
@@ -491,8 +481,6 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
                     doc_state.source_hash = source_hash
 
                     setattr(cert.pdf_data, f"{doc}_filename", unquote_plus(urlparse(link).path.split("/")[-1]))
-
-                time.sleep(7)
 
     def _convert_all_pdfs_body(self, converter_cls: type[PDFConverter], fresh: bool = True) -> None:
         convert_all_pdfs_body(self, converter_cls, fresh)
