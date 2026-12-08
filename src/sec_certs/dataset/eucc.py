@@ -255,7 +255,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
 
         match = re.search(r"EU Cybersecurity Certificates\s*\((\d+)\)", soup.get_text(" "))
         if not match:
-            raise ValueError(f"No certificate count found on {current_page}")
+            raise RuntimeError(f"No certificate count found on {current_page}")
         total = int(match.group(1))
 
         links: list[str] = []
@@ -271,7 +271,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             soup = self._get_soup(current_page)
 
         if len(links) != total:
-            raise ValueError(f"The EUCC listing shows {total} certificates, but {len(links)} links were found.")
+            raise RuntimeError(f"The EUCC listing shows {total} certificates, but {len(links)} links were found.")
 
         return links
 
@@ -376,7 +376,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             document_urls = self._parse_certificate_document_urls(soup, link)
             certificate_id = metadata.get("certificate_id")
             if not certificate_id:
-                raise ValueError(f"No certificate ID found on {link}")
+                raise RuntimeError(f"No certificate ID found on {link}")
 
             cert = EUCCCertificate._from_metadata_dict(certificate_id, metadata, document_urls)
             certificates[cert.dgst] = cert
