@@ -38,20 +38,21 @@ SESSION.headers.update(BASE_HEADERS)
 
 def _get(url: str) -> requests.Response:
     """
-    GET with 3 retries on 429, 5xx and network errors, waiting 2, 4 and 8 s.
+    GET with 3 retries on 429, 5xx and network errors, waiting 10, 30 and 60 s.
     """
-    attempt = 1
+    waits = (5, 15, 30)
+    attempt = 0
     while True:
         try:
             resp = SESSION.get(url, timeout=60)
             resp.raise_for_status()
             return resp
         except requests.RequestException as e:
-            logger.warning(f"Attempt {attempt} of 3 for {url} failed: {e}")
+            logger.warning(f"Attempt {attempt + 1} of {len(waits) + 1} for {url} failed: {e}")
             retryable = e.response is None or e.response.status_code in (429, 500, 502, 503, 504)
-            if not retryable or attempt == 3:
+            if not retryable or attempt > len(waits):
                 raise
-            time.sleep(2**attempt)
+            time.sleep(waits[attempt])
             attempt += 1
 
 
@@ -271,7 +272,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             next_page = soup.select_one("nav.ecl-pagination li.ecl-pagination__item--next a[href]")
             if not next_page:
                 break
-            time.sleep(3)
+            time.sleep(7)
 
             current_page = urljoin(current_page, str(next_page["href"]))
             soup = self._get_soup(current_page)
@@ -382,7 +383,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             cert = EUCCCertificate._from_metadata_dict(certificate_id, metadata, document_urls)
             certificates[cert.dgst] = cert
 
-            time.sleep(3)
+            time.sleep(7)
 
         return certificates
 
