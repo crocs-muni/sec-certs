@@ -3,10 +3,11 @@ from __future__ import annotations
 import re
 import time
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import unquote_plus, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
+from tqdm import tqdm
 
 from sec_certs import constants
 from sec_certs.converter import PDFConverter
@@ -22,12 +23,12 @@ from sec_certs.dataset.auxiliary_dataset_handling import (
 from sec_certs.dataset.cc_eucc_common import (
     compute_heuristics_body,
     convert_all_pdfs_body,
-    download_all_artifacts_body,
     extract_all_data,
 )
 from sec_certs.dataset.dataset import Dataset, logger
 from sec_certs.sample.eucc import EUCCCertificate
 from sec_certs.serialization.json import ComplexSerializableType, only_backed, serialize
+from sec_certs.utils import helpers
 from sec_certs.utils.profiling import staged
 
 BASE_HEADERS = {"User-Agent": "sec-certs.org"}
@@ -330,6 +331,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
 
         Supported documents include the certificate, security target, and certification report.
         Files in other sections, and every file after the first in a section, are logged as not recognized.
+        Supported documents that the page doesn't have are logged as missing.
         """
         document_urls: dict[str, str] = {}
         document_type_map = {
@@ -341,7 +343,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
 
         documents_heading = cert_soup.select_one('h2:-soup-contains("Certification Documents")')
         if not documents_heading:
-            logger.warning(f"{page_url}: no Certification Documents section")
+            logger.error(f"{page_url}: no Certification Documents section")
             return {}
 
         for section in documents_heading.find_next_siblings("div"):
@@ -360,6 +362,10 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
 
         if not_recognized:
             logger.warning(f"{page_url}: documents not recognized:\n  " + "\n  ".join(not_recognized))
+
+        missing = [label for label, key in document_type_map.items() if key not in document_urls]
+        if missing:
+            logger.warning(f"{page_url}: documents missing: {', '.join(missing)}")
 
         return document_urls
 
@@ -455,7 +461,38 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             )
 
     def _download_all_artifacts_body(self, fresh: bool = True) -> None:
-        download_all_artifacts_body(self, fresh)
+        """
+        Downloads the reports, security targets and certificates one at a time, pausing between requests
+        to stay under ENISA's rate limit. Documents without a link are skipped.
+        """
+        for cert in tqdm(self, desc="Downloading EUCC PDFs"):
+            for doc in ("report", "st", "cert"):
+                link = getattr(cert, f"{doc}_link")
+                doc_state = getattr(cert.state, doc)
+                if not link or not doc_state.is_ok_to_download(fresh):
+                    continue
+
+                try:
+                    resp = _get(link)
+                except requests.RequestException as e:
+                    logger.error(f"Cert dgst: {cert.dgst} failed to download {doc} from {link}: {e}")
+                    doc_state.download_ok = False
+                else:
+                    doc_state.source_path.parent.mkdir(parents=True, exist_ok=True)
+
+                    tmp = doc_state.source_path.with_name(f"{doc_state.source_path.name}.tmp")
+                    tmp.write_bytes(resp.content)
+                    tmp.replace(doc_state.source_path)
+                    doc_state.download_ok = True
+
+                    source_hash = helpers.get_sha256_filepath(doc_state.source_path)
+                    if source_hash != doc_state.source_hash:
+                        doc_state.reset_conversion()
+                    doc_state.source_hash = source_hash
+
+                    setattr(cert.pdf_data, f"{doc}_filename", unquote_plus(urlparse(link).path.split("/")[-1]))
+
+                time.sleep(7)
 
     def _convert_all_pdfs_body(self, converter_cls: type[PDFConverter], fresh: bool = True) -> None:
         convert_all_pdfs_body(self, converter_cls, fresh)
