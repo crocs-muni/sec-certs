@@ -323,11 +323,12 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
 
         return metadata
 
-    def _parse_certificate_document_urls(self, cert_soup: BeautifulSoup) -> dict[str, str]:
+    def _parse_certificate_document_urls(self, cert_soup: BeautifulSoup, page_url: str) -> dict[str, str]:
         """
         Extract URLs of certificate-related documents from a certificate detail page.
 
         Supported documents include the certificate, security target, and certification report.
+        Files in other sections, and every file after the first in a section, are logged as not recognized.
         """
         document_urls: dict[str, str] = {}
         document_type_map = {
@@ -335,24 +336,29 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             "Security Target": "security_target",
             "Certification Report": "certificate_report",
         }
+        not_recognized: list[str] = []
 
-        for label, key in document_type_map.items():
-            label_div = cert_soup.find("div", string=lambda t: t and label in t)
-            if not label_div:
-                continue
+        documents_heading = cert_soup.select_one('h2:-soup-contains("Certification Documents")')
+        if not documents_heading:
+            logger.warning(f"{page_url}: no Certification Documents section")
+            return {}
 
-            file_container = label_div.find_next("div", class_="ecl-file")
-            if not file_container:
-                continue
+        for section in documents_heading.find_next_siblings("div"):
+            section_heading = section.select_one(":scope > div > div")
+            label = section_heading.get_text(strip=True) if section_heading else "?"
+            key = document_type_map.get(label)
 
-            download_link = file_container.select_one("a.ecl-file__download")
-            if not download_link or not download_link.get("href"):
-                continue
+            for i, file in enumerate(section.select("div.ecl-file")):
+                download = file.select_one("a.ecl-file__download[href]")
+                if key and i == 0 and download:
+                    document_urls[key] = urljoin(page_url, str(download["href"]))
+                    continue
 
-            document_urls[key] = urljoin(
-                constants.EUCC_BASE_URL,
-                download_link["href"],
-            )
+                title = file.select_one(".ecl-file__title")
+                not_recognized.append(f"{label}: {title.get_text(strip=True) if title else '?'}")
+
+        if not_recognized:
+            logger.warning(f"{page_url}: documents not recognized:\n  " + "\n  ".join(not_recognized))
 
         return document_urls
 
@@ -368,7 +374,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
             soup = self._get_soup(link)
 
             metadata = self._parse_page_metadata(soup)
-            document_urls = self._parse_certificate_document_urls(soup)
+            document_urls = self._parse_certificate_document_urls(soup, link)
             certificate_id = metadata.get("certificate_id")
             if not certificate_id:
                 raise ValueError(f"No certificate ID found on {link}")
