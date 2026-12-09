@@ -63,7 +63,7 @@ TOMORROW, TODAY = ((date.today() + timedelta(days=days)).isoformat() for days in
     "product, table_status, expiry, expected",
     [
         ("P", None, TOMORROW, "active"),
-        ("P", "Issued", TODAY, "archived"),  # same rule as EUCC
+        ("P", "Issued", TODAY, "expired"),
         ("P", "TERMINATED", TOMORROW, "terminated"),
         ("Withdrawn (2022-01-18)", None, TOMORROW, "withdrawn"),
         ("P", None, None, None),
@@ -153,7 +153,7 @@ def test_heuristics_on_the_dataset_survive_json(dset):
     first.pdf_data.cert_frontpage = {"sesip_profile": f"Profile for {MCU} v1.0 Profile for {PSA3} v1.0 REL 02"}
     dset.compute_heuristics()
     assert any(c.heuristics.cert_lab for c in dset)
-    assert {c.heuristics.status for c in dset} <= {"active", "archived", "withdrawn", "terminated", None}
+    assert {c.heuristics.status for c in dset} <= {"active", "expired", "withdrawn", "terminated", None}
     assert first.heuristics.sesip_profiles == {SESIPProfile(MCU, "1.0"), SESIPProfile(PSA3, "1.0", "REL 02")}
     assert first.heuristics.psa_profile_levels == {"psa_whole": 3}
     restored = SESIPDataset.from_json(dset.json_path)
