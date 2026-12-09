@@ -63,13 +63,15 @@ jobs:
     secrets:
       registry-auths: |
         - registry: docker.io
-          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_PASSWORD }}
 
   dockerhub_description:
     name: Update Docker Hub description
     if: github.repository == 'crocs-muni/sec-certs'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     timeout-minutes: 15
     steps:
       - name: Check out README for the description
@@ -77,9 +79,10 @@ jobs:
         with:
           sparse-checkout: README.md
           sparse-checkout-cone-mode: false
+          persist-credentials: false
       - name: Update dockerhub description
         uses: peter-evans/dockerhub-description@1b9a80c056b620d92cedb9d9b5a223409c68ddfa # v5.0.0
         with:
-          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_PASSWORD }}
           repository: ${{ env.IMAGE }}
