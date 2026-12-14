@@ -1,12 +1,38 @@
+import shutil
+from collections.abc import Generator
 from importlib.resources import as_file, files
+from pathlib import Path
+from typing import Any
 
 import pytest
+import requests
 import tests.data.fips.dataset
+import tests.data.fips.modules
 
+from sec_certs import constants
 from sec_certs.dataset import CPEDataset, CVEDataset, FIPSDataset
 from sec_certs.dataset.auxiliary_dataset_handling import CPEDatasetHandler, CPEMatchDictHandler, CVEDatasetHandler
 from sec_certs.heuristics.common import compute_cpe_heuristics, compute_related_cves, compute_transitive_vulnerabilities
 from sec_certs.heuristics.fips import compute_references
+from sec_certs.utils import helpers
+
+
+@pytest.fixture(scope="module")
+def offline_module_pages() -> Generator[None, None, None]:
+    """Give FIPS module pages from test data, so if NIST isn't reachable it doesn't matter"""
+    real_download = helpers.download_file
+    module_url = constants.FIPS_MODULE_URL.format("")
+
+    def download_file(url: str, output: Path, *args: Any, **kwargs: Any) -> int | None:
+        if not url.startswith(module_url):
+            return real_download(url, output, *args, **kwargs)
+        with as_file(files(tests.data.fips.modules) / f"{url.removeprefix(module_url)}.html") as page:
+            shutil.copyfile(page, output)
+        return requests.codes.ok
+
+    with pytest.MonkeyPatch.context() as mp:
+        mp.setattr(helpers, "download_file", download_file)
+        yield
 
 
 @pytest.fixture(scope="module")
@@ -17,7 +43,7 @@ def toy_dataset() -> FIPSDataset:
 
 @pytest.fixture(scope="module")
 def processed_dataset(
-    toy_dataset: FIPSDataset, cpe_dataset: CPEDataset, cve_dataset: CVEDataset, tmp_path_factory
+    toy_dataset: FIPSDataset, cpe_dataset: CPEDataset, cve_dataset: CVEDataset, tmp_path_factory, offline_module_pages
 ) -> FIPSDataset:
     tmp_dir = tmp_path_factory.mktemp("fips_dset")
     toy_dataset.copy_dataset(tmp_dir)
