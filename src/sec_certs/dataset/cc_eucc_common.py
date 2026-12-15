@@ -71,11 +71,13 @@ def download_pdfs(
     pdf_dir = getattr(obj, f"{doc_type.name.lower()}s_pdf_dir")
     pdf_dir.mkdir(parents=True, exist_ok=True)
 
-    certs_to_process = [
-        x
-        for x in obj
-        if getattr(x.state, doc_type.short).is_ok_to_download(fresh) and (doc_type != DocType.REPORT or x.report_link)
-    ]
+    certs_to_process = []
+    for x in obj:
+        doc_state = getattr(x.state, doc_type.short)
+        if not getattr(x, f"{doc_type.short}_link"):
+            doc_state.reset_download()
+        elif doc_state.is_ok_to_download(fresh):
+            certs_to_process.append(x)
 
     if not certs_to_process:
         return

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from bisect import insort
 from dataclasses import dataclass
 from datetime import date, datetime
@@ -208,22 +209,20 @@ class CCCertificate(
         """
         Merges with other CC sample. Assuming they come from different sources, e.g., csv and html.
         Assuming that html source has better protection profiles, they overwrite CSV info.
-        On other values the sanity checks are made.
+        On other values the sanity checks are made, ignoring differences in whitespace.
         """
-        if self != other:
-            logger.warning(
-                f"Attempting to merge divergent certificates: self[dgst]={self.dgst}, other[dgst]={other.dgst}"
-            )
-
-        # Prefer some values from the HTML
-        # Links in CSV are currently (13.08.2024) broken.
+        # Prefer some values from the HTML. The report and ST links stay from the CSV: the HTML drops
+        # double spaces in some file names, and those links then don't work.
         html_preferred_attrs = {
             "protection_profile_links",
             "maintenance_updates",
             "cert_link",
-            "report_link",
-            "st_link",
         }
+        # The links always differ in the URL form (/files/epfiles/ vs /nfs/ccpfiles/files/epfiles/).
+        not_compared_attrs = {"report_link", "st_link"}
+
+        def without_whitespace(value):
+            return re.sub(r"\s+", "", value) if isinstance(value, str) else value
 
         for att, val in vars(self).items():
             if (
@@ -232,11 +231,12 @@ class CCCertificate(
                 or (att in ["state", "heuristics", "pdf_data"])
             ):
                 setattr(self, att, getattr(other, att))
-            else:
-                if getattr(self, att) != getattr(other, att):
-                    logger.warning(
-                        f"When merging certificates with dgst {self.dgst}, the following mismatch occured: Attribute={att}, self[{att}]={getattr(self, att)}, other[{att}]={getattr(other, att)}"
-                    )
+            elif att not in not_compared_attrs and without_whitespace(getattr(self, att)) != without_whitespace(
+                getattr(other, att)
+            ):
+                logger.warning(
+                    f"When merging certificates with dgst {self.dgst}, the following mismatch occured: Attribute={att}, self[{att}]={getattr(self, att)}, other[{att}]={getattr(other, att)}"
+                )
 
     @classmethod
     def from_dict(cls, dct: dict) -> CCCertificate:

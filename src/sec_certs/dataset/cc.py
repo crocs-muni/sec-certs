@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import locale
+import re
 import shutil
 from collections.abc import Iterator
 from datetime import datetime
 from pathlib import Path
 from typing import TYPE_CHECKING, ClassVar, cast
+from urllib.parse import unquote
 
 import numpy as np
 import pandas as pd
@@ -346,35 +348,52 @@ class CCDataset(Dataset[CCCertificate], ComplexSerializableType):
 
     def _merge_certs_from_other_source(self, certs: dict[str, CCCertificate], cert_source: str | None = None) -> None:
         """
-        Merges dictionary of certificates into the dataset. Assuming they all are CommonCriteria certificates
+        Merges dictionary of certificates into the dataset. Assuming they all are CommonCriteria certificates.
+        A certificate that differs from one in the dataset only in whitespace is merged into it.
         """
-        new_certs = {x.dgst: x for x in certs.values() if x not in self}
-        certs_to_merge = [x for x in certs.values() if x in self]
-        self.certs.update(new_certs)
 
-        for crt in certs_to_merge:
-            self[crt.dgst].merge_from_other_source(crt, cert_source)
+        def key_without_whitespace(cert: CCCertificate) -> tuple[str, ...]:
+            # The HTML drops some spaces that the CSV has, both in names and in file names.
+            parts = (
+                cert.category,
+                cert.name,
+                unquote(sanitization.sanitize_link_fname(cert.report_link) or ""),
+                unquote(sanitization.sanitize_link_fname(cert.st_link) or ""),
+            )
+            return tuple(re.sub(r"\s+", "", part or "") for part in parts)
 
-        logger.info(f"Added {len(new_certs)} new and merged further {len(certs_to_merge)} certificates to the dataset.")
+        by_key = {key_without_whitespace(x): x for x in self}
+        n_new = n_merged = n_whitespace = 0
+        for crt in certs.values():
+            existing = self.certs.get(crt.dgst)
+            if existing is None:
+                existing = by_key.get(key_without_whitespace(crt))
+                if existing is not None:
+                    n_whitespace += 1
+            if existing is None:
+                self.certs[crt.dgst] = crt
+                n_new += 1
+            else:
+                existing.merge_from_other_source(crt, cert_source)
+                n_merged += 1
+
+        logger.info(
+            f"Added {n_new} new and merged further {n_merged} certificates to the dataset, "
+            f"{n_whitespace} of them differ only in whitespace."
+        )
 
     def _download_csv_html_resources(self, get_active: bool = True, get_archived: bool = True) -> None:
         self.web_dir.mkdir(parents=True, exist_ok=True)
 
-        html_items = []
-        csv_items = []
-        if get_active is True:
-            html_items.extend(self.active_html_tuples)
-            csv_items.extend(self.active_csv_tuples)
-        if get_archived is True:
-            html_items.extend(self.archived_html_tuples)
-            csv_items.extend(self.archived_csv_tuples)
-
-        html_urls, html_paths = [x[0] for x in html_items], [x[1] for x in html_items]
-        csv_urls, csv_paths = [x[0] for x in csv_items], [x[1] for x in csv_items]
+        items = []
+        if get_active:
+            items.extend(self.active_html_tuples + self.active_csv_tuples)
+        if get_archived:
+            items.extend(self.archived_html_tuples + self.archived_csv_tuples)
 
         logger.info("Downloading required csv and html files.")
-        helpers.download_parallel(html_urls, html_paths)
-        helpers.download_parallel(csv_urls, csv_paths)
+        for url, path in items:
+            helpers.write_atomically(path, helpers.get_with_retries(url).content)
 
     @serialize
     @staged(logger, "Downloading and processing CSV and HTML files of certificates.")
@@ -410,7 +429,6 @@ class CCDataset(Dataset[CCCertificate], ComplexSerializableType):
         csv_certs = self._get_all_certs_from_csv(get_active, get_archived)
         self._merge_certs_from_other_source(csv_certs, cert_source="csv")
 
-        # Someway along the way, 3 certificates get lost.
         logger.info("Adding HTML certificates to CommonCriteria dataset.")
         html_certs = self._get_all_certs_from_html(get_active, get_archived)
         self._merge_certs_from_other_source(html_certs, cert_source="html")
@@ -449,8 +467,9 @@ class CCDataset(Dataset[CCCertificate], ComplexSerializableType):
         """
 
         def map_ip_to_hostname(url: str) -> str:
-            if not url:
-                return url
+            # Some rows have just the directory (".../files/epfiles/") instead of a document.
+            if not url or url.endswith("/"):
+                return ""
             tokens = url.split("/")
             relative_path = "/" + "/".join(tokens[3:])
             return constants.CC_PORTAL_BASE_URL + relative_path
