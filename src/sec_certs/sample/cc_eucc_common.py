@@ -400,13 +400,18 @@ def convert_pdf(
 def download_pdf(cert: CCCertificate | EUCCCertificate, doc_type: DocType):
     link = getattr(cert, f"{doc_type.short}_link")
     doc_state = getattr(cert.state, doc_type.short)
-    exit_code = helpers.download_file(link, doc_state.source_path, proxy=config.cc_use_proxy) if link else "No link"
+    if not link:
+        logger.error(f"Cert dgst: {cert.dgst} failed to download {doc_type.short}: no link")
+        doc_state.download_ok = False
+        return cert
 
-    if exit_code != requests.codes.ok:
-        error_msg = f"failed to download {doc_type.short} from {link}, code: {exit_code}"
-        logger.error(f"Cert dgst: {cert.dgst} " + error_msg)
+    try:
+        resp = helpers.get_with_retries(helpers.proxied_url(link) if config.cc_use_proxy else link)
+    except requests.RequestException as e:
+        logger.error(f"Cert dgst: {cert.dgst} failed to download {doc_type.short} from {link}: {e}")
         doc_state.download_ok = False
     else:
+        helpers.write_atomically(doc_state.source_path, resp.content)
         doc_state.download_ok = True
         source_hash = helpers.get_sha256_filepath(doc_state.source_path)
         if source_hash != doc_state.source_hash:

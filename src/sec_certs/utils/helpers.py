@@ -125,6 +125,16 @@ def write_atomically(path: Path, content: bytes) -> None:
     tmp.replace(path)
 
 
+def proxied_url(url: str) -> str:
+    """
+    Returns the URL on the sec-certs.org proxy, or the URL itself if the proxy doesn't cover it.
+    """
+    for upstream, proxy in _PROXIES.items():
+        if upstream in url:
+            return url.replace(upstream, proxy)
+    return url
+
+
 def download_file(  # noqa: C901
     url: str,
     output: Path,
@@ -134,14 +144,9 @@ def download_file(  # noqa: C901
     proxy: bool = False,
 ) -> int | None:
     try:
-        proxied = False
-        if proxy:
-            for upstream in _PROXIES:
-                if upstream in url:
-                    proxied = True
-                    url = url.replace(upstream, _PROXIES[upstream])
-                    break
-        if not proxied:
+        if proxy and proxied_url(url) != url:
+            url = proxied_url(url)
+        else:
             time.sleep(delay)
         # See https://github.com/psf/requests/issues/3953 for header justification
         r = requests.get(
