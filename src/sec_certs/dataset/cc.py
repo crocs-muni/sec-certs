@@ -360,21 +360,15 @@ class CCDataset(Dataset[CCCertificate], ComplexSerializableType):
     def _download_csv_html_resources(self, get_active: bool = True, get_archived: bool = True) -> None:
         self.web_dir.mkdir(parents=True, exist_ok=True)
 
-        html_items = []
-        csv_items = []
-        if get_active is True:
-            html_items.extend(self.active_html_tuples)
-            csv_items.extend(self.active_csv_tuples)
-        if get_archived is True:
-            html_items.extend(self.archived_html_tuples)
-            csv_items.extend(self.archived_csv_tuples)
-
-        html_urls, html_paths = [x[0] for x in html_items], [x[1] for x in html_items]
-        csv_urls, csv_paths = [x[0] for x in csv_items], [x[1] for x in csv_items]
+        items = []
+        if get_active:
+            items.extend(self.active_html_tuples + self.active_csv_tuples)
+        if get_archived:
+            items.extend(self.archived_html_tuples + self.archived_csv_tuples)
 
         logger.info("Downloading required csv and html files.")
-        helpers.download_parallel(html_urls, html_paths)
-        helpers.download_parallel(csv_urls, csv_paths)
+        for url, path in items:
+            helpers.write_atomically(path, helpers.get_with_retries(url).content)
 
     @serialize
     @staged(logger, "Downloading and processing CSV and HTML files of certificates.")
