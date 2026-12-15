@@ -116,6 +116,15 @@ def get_with_retries(url: str) -> requests.Response:
             attempt += 1
 
 
+def write_atomically(path: Path, content: bytes) -> None:
+    """
+    Writes the content to a temporary file next to the path and then replaces the path with it.
+    """
+    tmp = path.with_name(f"{path.name}.tmp")
+    tmp.write_bytes(content)
+    tmp.replace(path)
+
+
 def download_file(  # noqa: C901
     url: str,
     output: Path,

@@ -469,10 +469,7 @@ class EUCCDataset(Dataset[EUCCCertificate], ComplexSerializableType):
                     doc_state.download_ok = False
                 else:
                     doc_state.source_path.parent.mkdir(parents=True, exist_ok=True)
-
-                    tmp = doc_state.source_path.with_name(f"{doc_state.source_path.name}.tmp")
-                    tmp.write_bytes(resp.content)
-                    tmp.replace(doc_state.source_path)
+                    helpers.write_atomically(doc_state.source_path, resp.content)
                     doc_state.download_ok = True
 
                     source_hash = helpers.get_sha256_filepath(doc_state.source_path)
