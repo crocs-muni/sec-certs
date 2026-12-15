@@ -400,11 +400,6 @@ def convert_pdf(
 def download_pdf(cert: CCCertificate | EUCCCertificate, doc_type: DocType):
     link = getattr(cert, f"{doc_type.short}_link")
     doc_state = getattr(cert.state, doc_type.short)
-    if not link:
-        logger.error(f"Cert dgst: {cert.dgst} failed to download {doc_type.short}: no link")
-        doc_state.download_ok = False
-        return cert
-
     try:
         resp = helpers.get_with_retries(helpers.proxied_url(link) if config.cc_use_proxy else link)
     except requests.RequestException as e:
