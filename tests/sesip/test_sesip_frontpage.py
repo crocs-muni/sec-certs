@@ -8,7 +8,7 @@ import tests.data.sesip.frontpage
 
 from sec_certs.configuration import config
 from sec_certs.sample.sesip import SESIPCertificate
-from sec_certs.utils.frontpage import parse_sesip_frontpage
+from sec_certs.utils.frontpage.sesip import parse_sesip_frontpage
 
 FRONTPAGE = files(tests.data.sesip.frontpage)
 EXPECTED = json.loads((FRONTPAGE / "expected.json").read_text(encoding="utf-8"))

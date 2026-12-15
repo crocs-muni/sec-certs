@@ -23,7 +23,7 @@ from sec_certs.sample.document_state import DocumentState
 from sec_certs.serialization.json import ComplexSerializableType
 from sec_certs.utils import helpers
 from sec_certs.utils.extract import extract_keywords
-from sec_certs.utils.frontpage import parse_sesip_frontpage, strip_legal_form
+from sec_certs.utils.frontpage.sesip import parse_sesip_frontpage, strip_legal_form
 from sec_certs.utils.helpers import get_first_16_bytes_sha256
 from sec_certs.utils.pdf import extract_pdf_metadata
 

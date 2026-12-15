@@ -95,6 +95,7 @@ SESIP_PROFILES_GP_URL = "https://globalplatform.org/wp-content/themes/globalplat
 SESIP_PROFILES_PSA_URL = "https://www.psacertified.org/development-resources/certification-resources/"
 
 TAG_CERT_ID = "cert_id"
+TAG_EUCC_CERT_ID = "eucc_cert_id"
 TAG_CC_SECURITY_LEVEL = "cc_security_level"
 TAG_CC_VERSION = "cc_version"
 TAG_CERT_LAB = "cert_lab"

@@ -96,6 +96,26 @@ def query_file_size(url: str) -> int | None:
     return None
 
 
+def get_with_retries(url: str) -> requests.Response:
+    """
+    GET with 3 retries on 429, 5xx and network errors, waiting 5, 15 and 30 s.
+    """
+    waits = (5, 15, 30)
+    attempt = 0
+    while True:
+        try:
+            resp = requests.get(url, headers={"User-Agent": "sec-certs.org"}, timeout=60)
+            resp.raise_for_status()
+            return resp
+        except requests.RequestException as e:
+            logger.warning(f"Attempt {attempt + 1} of {len(waits) + 1} for {url} failed: {e}")
+            retryable = e.response is None or e.response.status_code in (429, 500, 502, 503, 504)
+            if not retryable or attempt >= len(waits):
+                raise
+            time.sleep(waits[attempt])
+            attempt += 1
+
+
 def download_file(  # noqa: C901
     url: str,
     output: Path,
