@@ -23,7 +23,7 @@ def data_dir() -> Generator[Path, None, None]:
 
 
 @pytest.fixture
-def certificate(tmp_path_factory) -> FIPSCertificate:
+def certificate(tmp_path_factory, offline_module_pages) -> FIPSCertificate:
     tmp_dir = tmp_path_factory.mktemp("dset")
 
     with as_file(files(tests.data.fips.dataset)) as dataset_path:
