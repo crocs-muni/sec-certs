@@ -1056,6 +1056,10 @@ os_name:
     - "STARCOS(?: [0-9\\.]+?|)"
   JCOP:
     - "JCOP[ ]*[0-9]"
+  FreeRTOS:
+    - "FreeRTOS(?: v[0-9]+(?:\\.[0-9]+)*)?"
+  Zephyr:
+    - "Zephyr(?: RTOS)?"
 
 #####
 # CPLC data name..
@@ -1087,6 +1091,8 @@ standard_id:
     - "FIPS ?(?:PUB )?[0-9]+(-[0-9]+)?"
   NIST:
     - "(NIST )?SP [0-9]+-[0-9]+?[a-zA-Z]?"
+    - "NIST ?IR ?[0-9]{4}[A-Z]?"
+    - "NIST ?8[0-9]{3}[A-Z]?"
   PKCS:
     - "PKCS[ #]*[1-9]+"
   BSI:
@@ -1098,6 +1104,13 @@ standard_id:
     - "ISO/IEC[ ]*[0-9]+[-]*[0-9]*"
     - "ISO/IEC[ ]*[0-9]+:[ 0-9]+"
     - "ISO/IEC[ ]*[0-9]+"
+    - "ISO/SAE ?[0-9]{4,5}(?::[0-9]{4})?"
+    - "ISO ?[0-9]{4,5}(?:-[0-9]+)*(?::[0-9]{4})?"
+  EN:
+    - "(?:ETSI )?EN ?[0-9]{5,6}(?:-[0-9]+)*(?::[0-9]{4})?"
+    - "ETSI EN [0-9]{3} [0-9]{3}(?:-[0-9]+)*"
+  IEC:
+    - "IEC ?[0-9]{5}(?:-[0-9]+)*(?::[0-9]{4})?"
   ICAO:
     - "ICAO(?:-SAC|)"
   X509:
@@ -1254,6 +1267,140 @@ fips_certlike:
 
 
 #####
+# SESIP security functional requirement
+#####
+sesip_sfr:
+  identification:
+    verification_of_platform_identity:
+      - "(?i:verification\\sof\\s(?:the\\s)?platform\\sidentity)"
+      - "(?i:identification\\sof\\splatform\\stype)"  # old name, before SESIP v1.1
+    verification_of_platform_instance_identity:
+      - "(?i:verification\\sof\\s(?:the\\s)?platform\\sinstance\\sidentity)"
+      - "(?i:identification\\sof\\sindividual\\splatform)"  # old name, before SESIP v1.1
+    attestation_of_platform_genuineness:
+      - "(?i:attestation\\sof\\s(?:the\\s)?platform\\sgenui(?:ne)?ness)"
+      - "(?i:genuine\\splatform\\sinstantiation)"  # old name, before SESIP v1.1
+    secure_initialization_of_platform:
+      - "(?i:secure\\sinitiali[sz]ation\\sof\\s(?:the\\s)?platform)"
+    attestation_of_platform_state:
+      - "(?i:attestation\\sof\\s(?:the\\s)?platform\\sstate)"
+      - "(?i:attested\\ssecure\\sstate\\sof\\splatform)"  # old name, before SESIP v1.1
+    attestation_of_application_genuineness:
+      - "(?i:attestation\\sof\\s(?:the\\s)?application\\sgenuineness)"
+    attestation_of_application_state:
+      - "(?i:attestation\\sof\\s(?:the\\s)?application\\sstate)"
+  lifecycle:
+    secure_update_of_platform:
+      - "(?i:secure\\supdate\\sof\\s(?:the\\s)?platform)"
+    secure_update_of_application:
+      - "(?i:secure\\supdate\\sof\\s(?:the\\s)?application)"
+    secure_installation_of_application:
+      - "(?i:secure\\sinstall(?:ation)?\\sof\\s(?:the\\s)?application)"
+    secure_uninstall_of_application:
+      - "(?i:secure\\suninstall(?:ation)?\\sof\\s(?:the\\s)?application)"
+    decommission_of_platform:
+      - "(?i:decommission(?:ing)?\\sof\\s(?:the\\s)?platform)"
+    field_return_of_platform:
+      - "(?i:field\\sreturn\\sof\\s(?:the\\s)?platform)"
+    factory_reset_of_platform:
+      - "(?i:factory\\sreset\\sof\\s(?:the\\s)?platform)"
+  communication:
+    secure_communication_support:
+      - "(?i:secure\\scommunication\\ssupport)"
+    secure_communication_enforcement:
+      - "(?i:secure\\scommunication\\senforcement)"
+  attacker_resistance:
+    isolation_of_platform:
+      - "(?i:software\\sattacker\\sresistance\\s?:\\s?isolation\\sof\\s(?:the\\s)?platform(?!\\s?parts))"
+    isolation_of_platform_parts:
+      - "(?i:software\\sattacker\\sresistance\\s?:\\s?isolation\\sof\\s(?:the\\s)?platform\\s?parts)"
+    isolation_of_application_parts:
+      - "(?i:software\\sattacker\\sresistance\\s?:\\s?isolation\\sof\\s(?:the\\s)?application\\s?parts)"
+    physical_attacker_resistance:
+      - "(?i:(?<!limited\\s)physical\\sattack(?:er)?\\sresistance)"
+    limited_physical_attacker_resistance:
+      - "(?i:limited\\sphysical\\sattack(?:er)?\\sresistance)"
+  cryptography:
+    cryptographic_operation:
+      - "(?i:cryptographic\\soperation)"
+    cryptographic_random_number_generation:
+      - "(?i:cryptographic\\srandom\\snumber\\sgeneration)"
+    cryptographic_keystore:
+      - "(?i:cryptographic\\skey\\s?store)"
+    cryptographic_key_generation:
+      - "(?i:cryptographic\\skey\\sgeneration)"
+  compliance:
+    secure_trusted_storage:
+      - "(?i:secure\\strusted\\sstorage)"
+    secure_confidential_storage:
+      - "(?i:secure\\sconfidential\\sstorage)"
+    secure_encrypted_storage:
+      - "(?i:secure\\sencrypted\\sstorage)"
+    secure_external_storage:
+      - "(?i:secure\\sexternal\\sstorage)"
+    secure_storage:
+      - "(?i:secure\\sstorage(?=\\s\\(internal\\sstorage\\)))"
+    secure_data_serialization:
+      - "(?i:secure\\sdata\\sserialization)"
+    residual_information_purging:
+      - "(?i:residual\\sinformation\\spurging)"
+    audit_log_generation_and_storage:
+      - "(?i:audit\\slog\\sgeneration(?:\\sand\\sstorage)?)"
+    reliable_index:
+      - "(?i:reliable\\sindex)"
+    secure_debugging:
+      - "(?i:secure\\sdebugging)"
+    secure_recovery:
+      - "(?i:secure\\srecovery)"
+    secure_backup_and_restore:
+      - "(?i:secure\\sbackup(?:\\sand\\srestore)?)"
+    generic_security_platform_feature:
+      - "(?i:generic\\ssecurity\\splatform\\sfeature)"
+  access_control:
+    privileged_access_control:
+      - "(?i:privileged\\saccess\\scontrol)"
+    authenticated_access_control:
+      - "(?i:authenticated\\saccess\\scontrol)"
+  availability:
+    constrained_demands_on_the_environment:
+      - "(?i:constrained\\sdemands\\son\\sthe\\senvironment(?:\\scapability)?)"
+    availability_support:
+      - "(?i:availability\\ssupport)"
+
+
+#####
+# Document IDs of the SESIP methodology
+#####
+sesip_document_id:
+  GlobalPlatform:
+    - "GP[A-Z]?_[A-Z]{3}_[0-9]{3}"
+  PSA:
+    - "JSADEN0?[0-9]{2,3}"
+  Arm:
+    - "ARM DEN ?[0-9]{4}"
+    - "DEN[0-9]{4}"
+
+#####
+# IDs of mentioned certificates
+#####
+other_certification_id:
+  PSA:
+    - "0716[0-9]{8,9} ?- ?[0-9]{5}"
+  CAVP:
+    - "(?<=Certification\\snumber\\s)(?:A[0-9]{3,5}|(?:AES|SHS|HMAC|DRBG|ECDSA|RSA|KAS|CVL) #?[0-9]{1,5})"
+
+
+#####
+# EU legal acts
+#####
+regulation:
+  RED:
+    - "2014/53/EU"
+  CRA:
+    - "(?<=\\(EU\\)\\s)2024/2847" #CRA
+
+
+#####
 # Common Criteria rules.
 #####
 cc_rules:
@@ -1325,3 +1472,28 @@ fips_rules:
   - "javacard_api_const"
   - "javacard_packages"
   - "certification_process"
+
+#####
+# SESIP rules
+#####
+sesip_rules:
+  - "symmetric_crypto"
+  - "asymmetric_crypto"
+  - "pq_crypto"
+  - "hash_function"
+  - "crypto_scheme"
+  - "crypto_protocol"
+  - "randomness"
+  - "cipher_mode"
+  - "ecc_curve"
+  - "crypto_library"
+  - "side_channel_analysis"
+  - "vulnerability"
+  - "standard_id"
+  - "tee_name"
+  - "os_name"
+  - "cc_sar"
+  - "sesip_sfr"
+  - "sesip_document_id"
+  - "other_certification_id"
+  - "regulation"

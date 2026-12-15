@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import gzip
+import hashlib
 import itertools
 import json
 import logging
@@ -18,6 +19,7 @@ from sec_certs.dataset.cc_scheme import CCSchemeDataset
 from sec_certs.dataset.cpe import CPEDataset
 from sec_certs.dataset.cve import CVEDataset
 from sec_certs.dataset.fips_algorithm import FIPSAlgorithmDataset
+from sec_certs.dataset.sesip_profile import SESIPProfileDataset
 from sec_certs.sample.cc import CCCertificate
 from sec_certs.sample.cc_maintenance_update import CCMaintenanceUpdate
 from sec_certs.utils import helpers
@@ -316,3 +318,51 @@ class ProtectionProfileDatasetHandler(AuxiliaryDatasetHandler):
         self.dset.download_all_artifacts()
         self.dset.convert_all_pdfs()
         self.dset.analyze_certificates()
+
+
+class SESIPProfileDatasetHandler(AuxiliaryDatasetHandler):
+    @property
+    def dset_path(self) -> Path:
+        return self.root_dir / "sesip_profiles.json"
+
+    def load_dataset(self) -> None:
+        self.dset = SESIPProfileDataset.from_bundled(self.dset_path)
+        if self.dset_path.exists():
+            saved = SESIPProfileDataset.from_json(self.dset_path)
+            for family, entry in self.dset.profiles.items():
+                if family in saved:
+                    entry["doc_ids"] += [
+                        doc_id for doc_id in saved[family]["doc_ids"] if doc_id not in entry["doc_ids"]
+                    ]
+            self.dset.profiles = saved.profiles | self.dset.profiles
+            self.dset.page_hashes = saved.page_hashes
+
+    @staged(logger, "Processing SESIP profiles")
+    def _process_dataset_body(self, mode: ProcessingMode = ProcessingMode.LOAD) -> None:
+        if mode == ProcessingMode.REBUILD:
+            self.dset = SESIPProfileDataset.from_bundled(self.dset_path)
+        else:
+            self.load_dataset()
+        if mode != ProcessingMode.LOAD:
+            self._check_profile_pages()
+        self.dset.to_json()
+
+    def _check_profile_pages(self) -> None:
+        try:
+            texts = SESIPProfileDataset.download_page_texts()
+        except requests.RequestException as e:
+            logger.warning(f"Could not download the SESIP profile pages: {e}")
+            return
+        hashes = {name: hashlib.sha256(text.encode()).hexdigest() for name, text in texts.items()}
+        if hashes == self.dset.page_hashes:
+            return
+        if not config.llm_api_key:
+            logger.warning("SESIP profile pages changed since the catalog was last checked, it may miss new profiles.")
+            return
+        try:
+            written = self.dset.update_with_llm(texts)
+        except Exception as e:
+            logger.warning(f"The LLM could not update the SESIP profile catalog: {e}")
+            return
+        self.dset.page_hashes = hashes
+        logger.info(f"SESIP profile catalog checked by {config.llm_model}: {written or 'no change'}")
