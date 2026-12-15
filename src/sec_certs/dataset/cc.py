@@ -443,8 +443,9 @@ class CCDataset(Dataset[CCCertificate], ComplexSerializableType):
         """
 
         def map_ip_to_hostname(url: str) -> str:
-            if not url:
-                return url
+            # Some rows have just the directory (".../files/epfiles/") instead of a document.
+            if not url or url.endswith("/"):
+                return ""
             tokens = url.split("/")
             relative_path = "/" + "/".join(tokens[3:])
             return constants.CC_PORTAL_BASE_URL + relative_path
